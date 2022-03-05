@@ -8,6 +8,7 @@
 ### Team Members
 
 - [Cahid Arda Öz](https://github.com/bounswe/bounswe2022group7/wiki/Cahid-Arda-%C3%96z)
+- [Demet Yayla](https://github.com/bounswe/bounswe2022group7/wiki/Demet-Yayla)
 - ...
 
 ### Research
