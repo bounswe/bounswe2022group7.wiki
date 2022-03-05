@@ -10,6 +10,6 @@ Hello, I'm Ali Can Milani. I am a double major student studying industrial engin
 ### Week 1
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
-| ________ | ____________ | ________________ |
-| ________ | ____________ | ________________ |
-| ________ | ____________ | ________________ |
+| [Preparing the Wiki](https://github.com/bounswe/bounswe2022group7/issues/10)| 1 hour | Documentation |
+| [Creating my Personal Wiki Page](https://github.com/bounswe/bounswe2022group7/issues/3)| 0.5 hour | Documentation |
+| [Meeting of the Group](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%231) | ____________ | Meeting |
