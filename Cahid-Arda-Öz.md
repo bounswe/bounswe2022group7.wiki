@@ -1,5 +1,3 @@
-# Cahid Arda Öz
-
 Computer Engineering student at the Boğaziçi University. Main interest are machine learning and data science.
 
 ## Contacts
