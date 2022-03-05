@@ -1,5 +1,3 @@
-### Communication Plan
-
 | **Who**  | **Where**                                    | **When**                                 | **Purpose**                                                                                                                                                                                                                                                           |
 |----------|----------------------------------------------|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | everyone | hybrid [(lounge, Café Neuro etc.) OR (zoom)] | Sunday at 18.00                          | Opening new issues, deciding efforts for both existing non-touched issues and new ones, selecting the weekly tasks to be done, discussing the previous week’s work (if we finished what we aimed to finish, what were the problems, what could have been better etc.) |
