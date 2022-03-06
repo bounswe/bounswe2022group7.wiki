@@ -7,8 +7,23 @@ Plotly allows data scientists to draw interactive graphs and makes visualising d
 - Readme has quick explanations for installation and usage.
 - Format of the release descrtiptions are simple and effective.
 
+
+
+
 ## [react-native](https://github.com/facebook/react-native/issues) (Cahid Arda Öz)
 
 React Native is a front-end framework maintained by Meta.
 - Wiki page is very informative about the ways of contributing.
 - Issue tags are very descriptive. They summarize the issues very nicely.
+
+
+
+
+## [OpenCV](https://github.com/opencv/opencv) (Erim Erkin Doğan)
+
+OpenCV is an open source library for computer vision and machine learning that contains 2500+ optimized algorithms. OpenCV is backed by corporations like Intel, Microsoft Azure, Google, Huawei via memberships. 
+- It is well documented with in its [wiki page](https://github.com/opencv/opencv/wiki) and [documentation site](https://docs.opencv.org/4.5.5/).
+- It has a very active community with a [forum](https://forum.opencv.org/).
+- It can be used to develop real-time applications that performs identifications of objects, faces or classification of human actions.
+- It is cross platform supporting Windows, Linux, Android and MacOS.
+- Has interfaces for MATLAB, C++, Java and Python.
