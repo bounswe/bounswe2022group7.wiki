@@ -39,7 +39,7 @@ Visual Studio Code is a lightweight code editor by Microsoft.
 - Wiki page is comprehensive and well written.
 
 ## [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) (Aziza Mankenova)
-freeCodeCamp.org is one of the most popular repositories on GitHub. As the name suggests it is a community that allows you to learn coding on your own for free. It is quite useful with high demand for a few reasons:
+freeCodeCamp.org is one of the most popular repositories on GitHub. As the name suggests it is a community that allows you to learn coding on your own for free. It is quite a useful platform with high demand. Some of the advantages are:
 - The repository is well-documented. The README file is very concise and well-structured, including all the necessary information, like certifications, reporting bugs, contribution, license.
 - It provides free certifications(currently has 10 core certifications)
 - In addition to the website, it has a forum, YouTube channel, technical publication, and chat server.
