@@ -1,15 +1,15 @@
 ## About
+Hello. I am an undergraduate computer engineering student. I am interested in modern programming languages, development tools and platforms. I try to follow emerging technologies and techniques closely.
 
-
-## Contacts
-- Email: 
-- [Github]()
+## Contact
+- Email: guneyizol@gmail.com
+- [Github](https://github.com/guneyizol)
 
 ##  Effort Tracking
 
 ### Week 1
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
-|          |              |                  |
-|          |              |                  |
-|          |              |                  |
+| [Setting up our own Slack](https://github.com/bounswe/bounswe2022group7/issues/8) | 4-5 hours | Communication/Collaboration/Workflow infrastructure|
+| Creating a personal wiki page | 30 minutes | Documentation |
+| Researching interesting GitHub Repositories | 1 hour | Research |
