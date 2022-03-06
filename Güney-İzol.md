@@ -1,5 +1,5 @@
 ## About
-Hello. I am an undergraduate computer engineering student. I am interested in modern programming languages, development tools and platforms. I try to follow emerging technologies and techniques closely.
+Hello. I am an undergraduate computer engineering student. I am interested in modern programming languages, development tools and platforms. I try to follow emerging software technologies closely.
 
 ## Contact
 - Email: guneyizol@gmail.com
