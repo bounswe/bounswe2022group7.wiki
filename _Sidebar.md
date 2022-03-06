@@ -1,5 +1,6 @@
 - [Home](https://github.com/bounswe/bounswe2022group7/wiki)
 - [Communication Plan](https://github.com/bounswe/bounswe2022group7/wiki/Communication-Plan)
+- [Meeting Note Template](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Report-Template)
 
 ### Meeting Notes
 
