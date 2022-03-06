@@ -29,6 +29,6 @@ OpenCV is an open source library for computer vision and machine learning that c
 - Has interfaces for MATLAB, C++, Java and Python.
 
 ## [multipass](https://github.com/canonical/multipass) (Güney İzol)
-Multipass is a virtual machine manager developed by Canonical that lets you run VMs from the command line in a very short amount of time.
+Multipass is a virtual machine manager developed by Canonical that lets you run Ubuntu VMs from the command line in a very short amount of time. It is a very handy tool for trying VMs in cloud development tasks.
 - The repository explains how to use the software in a very clear way.
 - Bug issues are well structured to understand the the problem and to help reproduce it.
