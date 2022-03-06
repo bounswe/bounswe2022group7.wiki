@@ -28,7 +28,7 @@ OpenCV is an open source library for computer vision and machine learning that c
 - It is cross platform supporting Windows, Linux, Android and MacOS.
 - Has interfaces for MATLAB, C++, Java and Python.
 
-## [multipass.run](https://github.com/canonical/multipass)
+## [multipass.run](https://github.com/canonical/multipass) (Güney İzol)
 Multipass is a virtual machine manager developed by Canonical that lets you run VMs from the command line in a very short amount of time.
 - The repository explains how to use the software in a very clear way.
 - Bug issues are well structured to understand the the problem and to help reproduce it.
