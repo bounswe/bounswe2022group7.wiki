@@ -26,14 +26,27 @@ OpenCV is an open source library for computer vision and machine learning that c
 - It has a very active community with a [forum](https://forum.opencv.org/).
 - It can be used to develop real-time applications that performs identifications of objects, faces or classification of human actions.
 - It is cross platform supporting Windows, Linux, Android and MacOS.
-- Has interfaces for MATLAB, C++, Java and Python.
+- Has interfaces for MATLAB, C++, Java, and Python.
 
 ## [multipass](https://github.com/canonical/multipass) (Güney İzol)
 Multipass is a virtual machine manager developed by Canonical that lets you run Ubuntu VMs from the command line in a very short amount of time. It is a very handy tool for trying VMs in cloud development tasks.
 - The repository explains how to use the software in a very clear way.
-- Bug issues are well structured to understand the the problem and to help reproduce it.
+- Bug issues are well structured to understand the problem and to help reproduce it.
 
 ## [VS Code](https://github.com/microsoft/vscode) (Atilla Türkmen)
 Visual Studio Code is a lightweight code editor by Microsoft.
 - There are many issue tags. These tags are useful when categorizing issues.
 - Wiki page is comprehensive and well written.
+
+## [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) (Aziza Mankenova)
+freeCodeCamp.org is one of the most popular repositories on GitHub. As the name suggests it is a community that allows you to learn coding on your own for free. It is quite useful with high demand for a few reasons:
+- The repository is well-documented. The README file is very informative and structured.
+- It provides free certifications, currently has 10 core certifications
+- In addition to the website, it has a forum, YouTube channel, technical publication, and chat server.
+- It includes numerous interactive coding challenges
+- Well customized issue tags
+However, it does not have a wiki page that could have been included.
+
+
+
+
