@@ -22,6 +22,8 @@ A junior student from Kazakhstan majoring in computer engineering at Boğaziçi 
 ### Week 1
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
-|          |              |                  |
-|          |              |                  |
-|          |              |                  |
+| Attend the weekly meeting|40 mins|Communication|
+| Create a personal wiki page|30 mins|Documentation|
+| Customize the labels, by changing the colors and adding new labels|30 mins|Documentation|
+| Explore different interesting GitHub repositories|1 hour|Research|
+| Study git as a version management system through videos and other internet resources |1.5 hours|Research|
