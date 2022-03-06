@@ -23,4 +23,4 @@
 ### Research
 
 - [Repository Search](https://github.com/bounswe/bounswe2022group7/wiki/Repository-Research)
-- [Using Github](https://github.com/bounswe/bounswe2022group7/wiki/Using-Github)
+- [Using Git and Github](https://github.com/bounswe/bounswe2022group7/wiki/Using-Git-and-Github)
