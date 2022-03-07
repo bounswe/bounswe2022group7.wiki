@@ -20,7 +20,7 @@ I am currently in my 3rd year studying Computer Engineering in Bogazici Universi
 
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
-| Updating README file         |      15 minutes        |      Documentation            |
-|     Creating personal wiki page      |       15 minutes      |         Documentation         |
-|      Team meeting    |    40 minutes          |    Meeting              |
-| Github repository research | 1 hour | Research |
+| [Updating README file](https://github.com/bounswe/bounswe2022group7/issues/7)         |      15 minutes        |      Documentation            |
+|     [Creating personal wiki page](https://github.com/bounswe/bounswe2022group7/issues/24)      |       15 minutes      |         Documentation         |
+|      [Team meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%231)    |    40 minutes          |    Meeting              |
+| [Github repository research](https://github.com/bounswe/bounswe2022group7/issues/11) | 1 hour | Research |
