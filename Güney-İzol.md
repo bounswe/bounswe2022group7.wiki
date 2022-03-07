@@ -8,6 +8,7 @@ Hello. I am an undergraduate computer engineering student at Boğaziçi Universi
 ##  Effort Tracking
 
 ### Week 1
+This week I got familiar with git and GitHub. I also created our Slack workspace and integrated some useful tools to it in order for our team members to better work with each other. I searched for some interesting open source projects on GitHub.
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
 | [Setting up our own Slack](https://github.com/bounswe/bounswe2022group7/issues/8) | 4-5 hours | Communication/Collaboration/Workflow infrastructure|
