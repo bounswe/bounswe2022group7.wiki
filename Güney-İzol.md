@@ -13,3 +13,4 @@ Hello. I am an undergraduate computer engineering student at Boğaziçi Universi
 | [Setting up our own Slack](https://github.com/bounswe/bounswe2022group7/issues/8) | 4-5 hours | Communication/Collaboration/Workflow infrastructure|
 | Creating a personal wiki page | 30 minutes | Documentation |
 | Researching interesting GitHub Repositories | 1 hour | Research |
+| Writing about git on the [wiki](https://github.com/bounswe/bounswe2022group7/wiki/Using-Git-and-Github) | 30 minutes | Documentation |
