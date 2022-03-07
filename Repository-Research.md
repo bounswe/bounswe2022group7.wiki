@@ -78,3 +78,11 @@ A Python software that can create pseudo-random objects so that the application 
 - The source is divided into small pieces wisely; additions, changes etc can be done easily. 
 - README file describes introduction stage very well.
 - Doesn't have a wiki page.
+
+
+## [FastEndpoints](https://github.com/dj-nitehawk/FastEndpoints)
+A REST API framework prepared for ASP.NET 6.
+- Uses the new technology ([REPR](https://deviq.com/design-patterns/repr-design-pattern)).
+- Performance tests give better results comparing to MVC. It has a modified and improved version of Minimal API concept.
+- It has a really nice documentation page.
+- Does not have a wiki page. 
