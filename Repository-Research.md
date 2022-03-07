@@ -39,14 +39,20 @@ Visual Studio Code is a lightweight code editor by Microsoft.
 - Wiki page is comprehensive and well written.
 
 ## [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) (Aziza Mankenova)
-freeCodeCamp.org is one of the most popular repositories on GitHub. As the name suggests it is a community that allows you to learn coding on your own for free. It is quite a useful platform with high demand. Some of the advantages are:
+freeCodeCamp.org is one of the most popular repositories on GitHub. As the name suggests it is a community that allows you to learn coding on your own for free. It is quite a useful platform with high demand. 
 - The repository is well-documented. The README file is very concise and well-structured, including all the necessary information, like certifications, reporting bugs, contribution, license.
 - It provides free certifications(currently has 10 core certifications)
 - In addition to the website, it has a forum, YouTube channel, technical publication, and chat server.
 - It includes numerous interactive coding challenges
-- Well customized and descriptive issue tags
+- The issue tags are well-customized and descriptive. That is why the tags are used frequently in the issues. 
+- However, it does not have a wiki page that could have been included.
 
-However, it does not have a wiki page that could have been included.
+## [VS Code](https://github.com/microsoft/vscode) (Aziza Mankenova)
+Visual Studio Code(VS Code) is an open-source code editor developed by Microsoft. VS Code supports macOS, Linux, and Windows. Being one of the most popular code editors, it supports hundreds of languages. It has such features as syntax highlighting, auto-indentation, bracket matching, and many others that make coding easier. 
+- The README.md file is concise as it contains necessary information about contribution, feedback, bundled extensions, license, and others. Also, to have a compact README.md file there are hyperlinks to wiki pages that contain more detailed information. 
+- The Wiki page is well-written, having a sidebar to easily navigate among different wiki pages. 
+- There are quite a lot of issue tags that are well-customized. It enables an easier understanding of the issues' nature. However, due to an excess of issue tags, it is probably hard to find the most suitable ones. That is probably the reason why some of the issues do not have any tags.
+
 
 
 
