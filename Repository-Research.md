@@ -54,6 +54,11 @@ Visual Studio Code(VS Code) is an open-source code editor developed by Microsoft
 - There are quite a lot of issue tags that are well-customized. It enables an easier understanding of the issues' nature. However, due to an excess of issue tags, it is probably hard to find the most suitable ones. That is probably the reason why some of the issues do not have any tags.
 
 
-
-
+## [OpenZeppelin](https://github.com/OpenZeppelin/openzeppelin-contracts) (Can Atakan Uğur)
+A popular library for smart contract development. It includes implementations for ERC-20 and ERC-721 token standards.
+- README file is comprehensive. Installation, usage, and examples are included
+- Some explanations about security, bug bounty program and audits are added in README
+- Issues are not that well-organized, labels could be improved. 
+- There are [some reports](https://github.com/OpenZeppelin/openzeppelin-contracts/security/advisories) published in the "Security Advisories" tab.
+- In general, since security is a key factor especially in smart contract development, it is possible to find many elements about the security of this library.
 
