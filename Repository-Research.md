@@ -63,7 +63,7 @@ A popular library for smart contract development. It includes implementations fo
 - In general, since security is a key factor especially in smart contract development, it is possible to find many elements about the security of this library.
 
 
-## [Coffeebuddy](https://github.com/priyankaparikh/Coffeebuddy)
+## [Coffeebuddy](https://github.com/priyankaparikh/Coffeebuddy) (Demet Yayla)
 An application for searching coffee buddy to meet with new people.
 - README file has good headers and the ones that contains information below are well prepared but some headers lack information beneath.
 - Contains a thorough technology an app requires including how to run and how to install requirements. It even contains test cases imitating a profile nicely with info close to real life. 
