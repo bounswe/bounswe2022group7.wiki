@@ -28,4 +28,4 @@ A junior student from Kazakhstan majoring in computer engineering at Boğaziçi 
 | Explore different well-written GitHub repositories, and add the ones I liked the most to the [Repository Research](https://github.com/bounswe/bounswe2022group7/wiki/Repository-Research)|1 hour|Research| [#25](https://github.com/bounswe/bounswe2022group7/issues/25)|
 | Study git as a version management system through videos and other internet resources and add most common git commands to [Using Git and GitHub](https://github.com/bounswe/bounswe2022group7/wiki/Using-Git-and-GitHub) |2.5 hours|Research| [#35](https://github.com/bounswe/bounswe2022group7/issues/35) |
 
-As a result of the first week, I got to know all the members of the team. I learned more about Git and GitHub. We collectively finished all the tasks for this week. 
+As a result of the first week, I got to know all the members of the team. I learned more about Git and GitHub. We collectively finished all the tasks for this week and looking forward to the next week. 
