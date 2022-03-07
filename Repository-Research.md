@@ -18,16 +18,6 @@ React Native is a front-end framework maintained by Meta.
 
 
 
-
-## [OpenCV](https://github.com/opencv/opencv) (Erim Erkin Doğan)
-
-OpenCV is an open source library for computer vision and machine learning that contains 2500+ optimized algorithms. OpenCV is backed by corporations like Intel, Microsoft Azure, Google, Huawei via memberships. 
-- It is well documented with in its [wiki page](https://github.com/opencv/opencv/wiki) and [documentation site](https://docs.opencv.org/4.5.5/).
-- It has a very active community with a [forum](https://forum.opencv.org/).
-- It can be used to develop real-time applications that performs identifications of objects, faces or classification of human actions.
-- It is cross platform supporting Windows, Linux, Android and MacOS.
-- Has interfaces for MATLAB, C++, Java, and Python.
-
 ## [multipass](https://github.com/canonical/multipass) (Güney İzol)
 Multipass is a virtual machine manager developed by Canonical that lets you run Ubuntu VMs from the command line on your local machine in a very short amount of time. It is a very handy tool for trying VMs in cloud development tasks.
 - The repository explains how to use the software in a very clear way.
@@ -72,7 +62,7 @@ An application for searching coffee buddy to meet with new people.
 - Uses many languages which makes me feel like she tried to use the most appropriate language for each seperate task.
 
 
-## [barnum](https://github.com/chris1610/barnum-proj)
+## [barnum](https://github.com/chris1610/barnum-proj) (Musa Şimşek)
 A Python software that can create pseudo-random objects so that the application can be tested by random testcases.
 - The attributes of the generated objects are realistic, which makes debugging easier.
 - The source is divided into small pieces wisely; additions, changes etc can be done easily. 
@@ -80,9 +70,24 @@ A Python software that can create pseudo-random objects so that the application 
 - Doesn't have a wiki page.
 
 
-## [FastEndpoints](https://github.com/dj-nitehawk/FastEndpoints)
+## [FastEndpoints](https://github.com/dj-nitehawk/FastEndpoints) (Musa Şimşek)
 A REST API framework prepared for ASP.NET 6.
 - Uses the new technology ([REPR](https://deviq.com/design-patterns/repr-design-pattern)).
 - Performance tests give better results comparing to MVC. It has a modified and improved version of Minimal API concept.
 - It has a really nice documentation page.
 - Does not have a wiki page. 
+
+## [OpenCV](https://github.com/opencv/opencv) (Erim Erkin Doğan)
+
+OpenCV is an open source library for computer vision and machine learning that contains 2500+ optimized algorithms. OpenCV is backed by corporations like Intel, Microsoft Azure, Google, Huawei via memberships. 
+- It is well documented with in its [wiki page](https://github.com/opencv/opencv/wiki) and [documentation site](https://docs.opencv.org/4.5.5/).
+- It has a very active community with a [forum](https://forum.opencv.org/).
+- It can be used to develop real-time applications that performs identifications of objects, faces or classification of human actions.
+- It is cross platform supporting Windows, Linux, Android and MacOS.
+- Has interfaces for MATLAB, C++, Java, and Python.
+
+## [awesome](https://github.com/sindresorhus/awesome) (Erim Erkin Doğan)
+awesome is a repository that hosts a curated list of links or documentations for frameworks, languages, OS specific curated repositories etc. in its README.
+- Can be very useful when searching for sources or curated lists for specific tools, frameworks, languages.
+- Issue usage is subpar with nearly no label usage
+- Doesn't have a wiki page
