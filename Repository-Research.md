@@ -69,3 +69,4 @@ An application for searching coffee buddy to meet with new people.
 - Contains a thorough technology an app requires including how to run and how to install requirements. It even contains test cases imitating a profile nicely with info close to real life. 
 - It contains design data too, with screen .jpg files.
 - Doesn't have a wiki page.
+- Uses many languages which makes me feel like she tried to use the most appropriate language for each seperate task.
