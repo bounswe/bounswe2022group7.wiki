@@ -70,3 +70,11 @@ An application for searching coffee buddy to meet with new people.
 - It contains design data too, with screen .jpg files.
 - Doesn't have a wiki page.
 - Uses many languages which makes me feel like she tried to use the most appropriate language for each seperate task.
+
+
+## [barnum](https://github.com/chris1610/barnum-proj)
+A Python software that can create pseudo-random objects so that the application can be tested by random testcases.
+- The attributes of the generated objects are realistic, which makes debugging easier.
+- The source is divided into small pieces wisely; additions, changes etc can be done easily. 
+- README file describes introduction stage very well.
+- Doesn't have a wiki page.
