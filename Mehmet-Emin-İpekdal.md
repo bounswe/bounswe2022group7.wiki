@@ -2,7 +2,7 @@
 
 
 ## Contacts
-- Email: 
+- Email: mehmet.ipekdal@boun.edu.tr
 - [Github]()
 
 ##  Effort Tracking
