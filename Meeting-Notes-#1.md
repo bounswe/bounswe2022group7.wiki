@@ -26,9 +26,10 @@ Note Taker: Can Atakan Uğur
 2. Review the meeting template 
 3. Review the Github repository research template
 4. Discuss the format of personal Wiki pages
-5. Review the README file in the pull request and discuss its features
-6. Talk about weekly meeting date and time
-7. Sub-groups who got different responsibilities may give feedback/express their ideas
+5. Review issue labels
+6. Review the README file in the pull request and discuss its features
+7. Talk about weekly meeting date and time
+8. Sub-groups who got different responsibilities may give feedback/express their ideas
 
 ## Discussions
 - All members agreed on that the meeting template is sufficient and could be used for our meeting reports.
@@ -36,6 +37,7 @@ Note Taker: Can Atakan Uğur
 - Afterwards, we reminded that everyone shall add their favorite repository, with these pieces of information added.
 - Also, another page for Git Research shall be created and a link shall be added to the side bar.
 - We decided that the format of personal Wiki pages can be however the owner likes. Also, everyone shall create an issue for creating their own personal Wiki page.
+- We concluded that we were content with our current issue labels.
 - We decided to add our photo taken in the Zoom session to the README file.
 - We decided that the meeting day and time can be changed as every Wednesday, at 20:00. Hence, the communication plan should be changed as well.
 
