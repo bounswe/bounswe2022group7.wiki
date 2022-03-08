@@ -1,5 +1,5 @@
 ## About
-
+I am studying Computer Engineering at Boğaziçi University.
 
 ## Contacts
 - Email: mehmet.ipekdal@boun.edu.tr
@@ -11,6 +11,6 @@
 ### Week 1
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
-|          |              |                  |
+| Taking Meeting Notes |              |                  |
 |          |              |                  |
 |          |              |                  |
