@@ -1,3 +1,2 @@
-## I am hasan I am third grade CMPE Student. 
-
-### I am currently working as Frontend developer intern but my main interests are Multithreaded and Concurrent Programming
+I am hasan I am third grade CMPE Student. 
+I am currently working as Frontend developer intern but my main interests are Multithreaded and Concurrent Programming.
