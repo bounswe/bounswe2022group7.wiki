@@ -7,4 +7,4 @@ I was late for attending the lectures due to add-drop period.
 | -------- | ------------ | ---------------- |
 | Discovering Github | 2 hours | Research|
 | Creating my own wiki page | 30 minutes | Documentation |
-| Finding my favorite open source repo | 20 hour | Research |
+| Finding my favorite open source repo | 20 minutes | Research |
