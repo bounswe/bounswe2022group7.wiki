@@ -11,6 +11,6 @@ I am studying Computer Engineering at Boğaziçi University.
 ### Week 1
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
-| Taking Meeting Notes |              |                  |
-|          |              |                  |
-|          |              |                  |
+| Attending Zoom Meeting | 40 minutes | Communication |
+| Creating ||
+| Discovering Repositories | 40 minutes | Documentation |
