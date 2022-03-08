@@ -6,5 +6,3 @@ I was late for attending the lectures due to add-drop period.
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
 | Discovering Github| 60 min| Research |
-|          |              |                  |
-|          |              |                  |
