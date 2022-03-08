@@ -91,3 +91,10 @@ awesome is a repository that hosts a curated list of links or documentations for
 - Can be very useful when searching for sources or curated lists for specific tools, frameworks, languages.
 - Issue usage is subpar with nearly no label usage
 - Doesn't have a wiki page
+
+## [GOlang](https://github.com/golang/go) (Hasan Bingolbali)
+Golang is an open source programming language that makes it easy to build simple, reliable, and efficient software. 
+- It is mainly used for large and complex programs where you should process 10000 request per second.
+- It shines above the other programming languages due to built-in concurrency support
+
+
