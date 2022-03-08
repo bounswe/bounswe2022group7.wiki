@@ -3,8 +3,9 @@ I am currently working as Frontend developer intern but my main interests are Mu
 
 ### Week 1
 I was late for attending the lectures due to add-drop period.
-| Task | Type of Work | Duration |
-| - | - | - |
-| Discover repositories that I liked and review past CMPE352 repositories | Research | 20 minutes |
-| Discovering github | Research | 60 minutes |
-| Preparing the Wiki | Documentation | 15 minutes |
+### Week 1
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Discovering Github| 60 min| Research |
+|          |              |                  |
+|          |              |                  |
