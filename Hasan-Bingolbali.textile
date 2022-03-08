@@ -2,7 +2,7 @@ I am hasan I am third grade CMPE Student.
 I am currently working as Frontend developer intern but my main interests are Multithreaded and Concurrent Programming.
 
 ### Week 1
-     I was late for attending the lectures due to add-drop period.
+I was late for attending the lectures due to add-drop period.
 | Task | Type of Work | Duration |
 | - | - | - |
 | Discover repositories that I liked and review past CMPE352 repositories | Research | 20 minutes |
