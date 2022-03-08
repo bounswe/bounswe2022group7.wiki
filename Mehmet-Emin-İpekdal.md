@@ -12,5 +12,6 @@ I am studying Computer Engineering at Boğaziçi University.
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
 | Attending Zoom Meeting | 40 minutes | Communication |
-| Creating ||
+| Taking Meeting Notes | 40 minutes | Planning |
+| Creating Wiki Page | 20 minutes | Documentation |
 | Discovering Repositories | 40 minutes | Documentation |
