@@ -3,7 +3,6 @@ I am currently working as Frontend developer intern but my main interests are Mu
 
 ### Week 1
 I was late for attending the lectures due to add-drop period.
-### Week 1
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
 | Discovering Github| 60 min| Research |
