@@ -48,4 +48,4 @@ Note Taker: Cahid Arda Öz
 | Transfer the time tracking information to the new page | Everyone | 14/03/2022, 23:59 |
 | Create the non-functional requirements section | Cahid Arda Öz, Mehmet Emin İpekdal and Aziza Mankenova | 14/03/2022, 23:59 |
 | Create the system requirements section | Hasan Bingölbali, Musa Şimşek and Demet Yayla | 14/03/2022, 23:59 |
-| Create the sing up, sign in and search requirements section | Can Atakan Uğur | 14/03/2022, 23:59 |
+| Create the sign up, sign in and search requirements section | Can Atakan Uğur | 14/03/2022, 23:59 |
