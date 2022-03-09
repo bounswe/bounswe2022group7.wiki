@@ -2,7 +2,7 @@ This page includes some resources which can be used to learn more about Git and 
 
 - [GitHub Cheat Sheet](http://git.io/sheet)
 - [Official GitHub Learning Platform](https://lab.github.com/)
-- [Pro Git book on the official git website](https://git-scm.com/book/en/v2)
+- [Pro Git book on the official Git website](https://git-scm.com/book/en/v2)
 - [Git learning resources by Atlassian](https://www.atlassian.com/git)
 
 Using GitHub integration on Slack:
