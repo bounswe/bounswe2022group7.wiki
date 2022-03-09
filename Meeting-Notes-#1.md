@@ -9,17 +9,18 @@ Note Taker: Can Atakan Uğur
 ```
 
 ## Attendees
-1. Cahid Arda Öz
-2. Demet Yayla
-3. Ali Can Milani
-4. Musa Şimşek
-5. Erim Erkin Doğan
-6. Mehmet Emin İpekdal
-7. Güney İzol
-8. Aziza Mankenova
-9. Rafet Oğuz Pançuk
-10. Atilla Türkmen
-11. Can Atakan Uğur
+- [X] Cahid Arda Öz
+- [X] Demet Yayla
+- [X] Ali Can Milani
+- [X] Musa Şimşek
+- [X] Erim Erkin Doğan
+- [X] Mehmet Emin İpekdal
+- [X] Güney İzol
+- [X] Aziza Mankenova
+- [X] Rafet Oğuz Pançuk
+- [X] Atilla Türkmen
+- [X] Can Atakan Uğur
+- [ ] Hasan Bingölbali
 
 ## Agenda
 1. Meet each other
