@@ -7,8 +7,8 @@ Here you can find weekly effort reports of "Name Surname"
 | Create a communication plan with my pair and document it.|2 hours|Documentation & Planning| [#4](https://github.com/bounswe/bounswe2022group7/issues/4) |
 | Search and report nice github repositories. Document them by providing their references and describing what you liked about them.|2 hours|Documentation & Search| [#29](https://github.com/bounswe/bounswe2022group7/issues/29) | 
 | Weekly group meeting with team mates and discussing topics relevant to the whole group|40 mins|Planning| []() |
-</details>
 | A template distribution of pairs to tasks (which changed later on, just an unofficial starter assignment) and double checking if there were any tasks left not noted down to get distributedi.|30 mins|Planning| []() |
+</details>
 
 <details>
 <summary><strong>Week 2</strong></summary>
