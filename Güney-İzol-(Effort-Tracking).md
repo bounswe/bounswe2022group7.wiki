@@ -16,5 +16,3 @@ This week I got familiar with git and GitHub. I also created our Slack workspace
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| Create a personal wiki page|10 mins|Documentation| [#1](https://github.com/bounswe/bounswe2022group7/issues/1) | 
-</details>
