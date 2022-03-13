@@ -1,6 +1,6 @@
 - [Home](https://github.com/bounswe/bounswe2022group7/wiki)
 - [Communication Plan](https://github.com/bounswe/bounswe2022group7/wiki/Communication-Plan)
-- [Meeting Note Template](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Note-Template)
+- [Weekly Effort Tracking](https://github.com/bounswe/bounswe2022group7/wiki/Weekly-Effort-Tracking)
 
 ### Meeting Notes
 
@@ -26,3 +26,8 @@
 
 - [Repository Search](https://github.com/bounswe/bounswe2022group7/wiki/Repository-Research)
 - [Using Git and Github](https://github.com/bounswe/bounswe2022group7/wiki/Using-Git-and-Github)
+
+### Templates
+
+- [Meeting Note Template](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Note-Template)
+- [Weekly Effort Reports Template](https://github.com/bounswe/bounswe2022group7/wiki/Weekly-Effort-Reports-Template)
