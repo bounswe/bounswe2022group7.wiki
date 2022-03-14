@@ -24,8 +24,8 @@
 
 # Glossary
 * **Guest User**: Visitors with restricted abilities who do not have an account on the platform.
-* **Home Page**: The main page of the platform which welcomes the users. 
 * **Registered User**: Users who have signed in with an email address and password to the platform.
+* **Home Page**: The main page of the platform which welcomes the users. 
 
 # 1. Functional Requirements
 ## 1.1. User Requirements
