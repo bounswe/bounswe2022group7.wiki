@@ -24,7 +24,7 @@
 
 # Glossary
 * **Guest User**: Visitors with restricted abilities who do not have an account on the platform.
-* **example_term**: explanation
+* **Home Page**: The main page of the platform which welcomes the users. 
 
 
 # 1. Functional Requirements
@@ -44,17 +44,20 @@
 
 ### 1.1.3. Guest Users
 * Guest Users shall not be able to update any piece of information on the platform. They can only view some parts of the content.
-* The home page of the platform should highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
 
 ### 1.1.4. Registered Users
-* "Registered Users" refers to the users who has an account, and a username on the platform.
-* Registered Users might have different authorizations over the content available on the platform according to their account type, account status etc.
+* "Registered users" refers to the users who has an account, and a username on the platform.
+* Registered users might have different authorizations over the content available on the platform according to their account type, account status etc.
+* Registered users shall be able to follow other registered users.
 
 ### 1.1.5. Artist Profiles
 ### 1.1.6. General User Profiles
 ### 1.1.7. Communication
 ### 1.1.8. Commenting and Rating Art Galleries
 ### 1.1.9. Artist Panel
+### 1.1.10 Home Page
+* The home page of the platform shall highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
+* The home page shall be customized for registered users with upcoming events and artworks by followed users. It should also display some of the content displayed to the guest users.
 
 ## 1.2. System Requirements
 ### 1.2.1. Searching/Filtering/Sorting Art Galleries
