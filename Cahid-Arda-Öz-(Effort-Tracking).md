@@ -17,5 +17,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| Preparing the Wiki sidebar for seperate personal effort tracking pages, creating my own page for personal effort tracking, writing and issue for other team members to create their own | 40 minutes | Documentation | [#41](https://github.com/bounswe/bounswe2022group7/issues/41) | 
+| Preparing the Wiki sidebar for seperate personal effort tracking pages, creating my own page for personal effort tracking, writing and issue for other team members to create their own | 40 minutes | Documentation | [#41](https://github.com/bounswe/bounswe2022group7/issues/41) |
+| Review requirements pages from the past years. Working on the [Non-functional requirements](https://docs.google.com/document/d/1NGibMXZMf8aAyCiVXT8a_oKjVlsaaZQ-He6By9bBtlc/edit) for our project. Transfering these requirements to our [requirements page draft](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) | 40 minutes | Research | [#43](https://github.com/bounswe/bounswe2022group7/issues/43) |
+| Team Meeting | 50 minutes | Meeting | - |
 </details>
