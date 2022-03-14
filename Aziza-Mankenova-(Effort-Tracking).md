@@ -20,6 +20,9 @@ As a result of the first week, I got to know all the members of the team. I lear
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Create a template for weekly efforts |30 mins|Documentation| [#31](https://github.com/bounswe/bounswe2022group7/issues/31) | 
 | Remove weekly effort section from personal wiki page, and transfer to a new page according to a template |10 mins|Documentation| [#41](https://github.com/bounswe/bounswe2022group7/issues/41) | 
-| Do research on non-functional requirements, and look at non-functional requirements of previous years, come up with the requirements for our platform  |2 hours|Documentation| [#43](https://github.com/bounswe/bounswe2022group7/issues/43) | 
+| Do research on requirements, and look at requirements pages of previous years, document our non-functional requirements  |2 hours|Research,Documentation| [#43](https://github.com/bounswe/bounswe2022group7/issues/43) | 
 | Attend weekly meeting |50 mins|Documentation| -| 
+| Document weekly efforts for this week |10 mins|Documentation| -|
+
+This week we have worked on requirements for our project. I have mainly worked on non-functional requirements after doing some research.  
 </details>
