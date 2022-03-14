@@ -74,7 +74,7 @@
 # 2\. Non-Functional Requirements
 ## 2.1 Annotations
 ## 2.2 Accessibility
-* The user interface of the platform (color theme, design etc.) shall not obscure the artworks displayed on the screen. The design shall bring the displayed artworks into the forefront.
+* The user interface of the platform (color theme, design etc.) shall not obscure the artworks displayed on the screen. The design shall emphasize and bring the displayed artworks into the forefront.
 ## 2.3 Performance and Reliability
 ## 2.4 Security
 ## 2.5 Legal and Ethical Issues
