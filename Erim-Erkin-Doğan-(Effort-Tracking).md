@@ -4,7 +4,13 @@ Here you can find weekly effort reports of Erim Erkin Doğan
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| TO BE FILLED |X mins|Documentation| [Example Issue](https://github.com/bounswe/bounswe2022group7/issues/1) | 
+| Updating [README file]() | 15 minutes | Documentation| [#7](https://github.com/bounswe/bounswe2022group7/issues/7) |
+| Creating personal wiki [page](https://github.com/bounswe/bounswe2022group7/wiki/Erim-Erkin-Do%C4%9Fan) | 15 minutes | Documentation | [#24](https://github.com/bounswe/bounswe2022group7/issues/24)
+| Researching [interesting GitHub repositories](https://github.com/bounswe/bounswe2022group7/wiki/Repository-Research#opencv-erim-erkin-do%C4%9Fan) | 1 hour | Research | [#30](https://github.com/bounswe/bounswe2022group7/issues/30) |
+| Researching about git/GitHub | 30 minutes | Research | -
+| [Team meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%231) on Zoom | 40 minutes | Meeting | - |
+
+
 </details>
 
 <details>
@@ -12,5 +18,6 @@ Here you can find weekly effort reports of Erim Erkin Doğan
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| TO BE FILLED |X mins|Documentation| [Example Issue](https://github.com/bounswe/bounswe2022group7/issues/1) | 
+| Migrating and adding new effort tracking data to a [new page](https://github.com/bounswe/bounswe2022group7/wiki/Erim-Erkin-Do%C4%9Fan-(Effort-Tracking)) | 15 minutes| Documentation | - | 
+| [Team meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%232) on Zoom | 50 minutes | Meeting | - |
 </details>
