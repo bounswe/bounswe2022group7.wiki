@@ -25,7 +25,7 @@
 # Glossary
 * **Guest User**: Visitors with restricted abilities who do not have an account on the platform.
 * **Home Page**: The main page of the platform which welcomes the users. 
-
+* **Registered User**: Users who have signed in with an email address and password to the platform.
 
 # 1. Functional Requirements
 ## 1.1. User Requirements
@@ -46,7 +46,6 @@
 * Guest Users shall not be able to update any piece of information on the platform. They can only view some parts of the content.
 
 ### 1.1.4. Registered Users
-* "Registered users" refers to the users who has an account, and a username on the platform.
 * Registered users might have different authorizations over the content available on the platform according to their account type, account status etc.
 * Registered users shall be able to follow other registered users.
 
