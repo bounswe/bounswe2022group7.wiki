@@ -9,10 +9,12 @@ This week I got familiar with git and GitHub. I also created our Slack workspace
 | Creating a personal [wiki](https://github.com/bounswe/bounswe2022group7/wiki/G%C3%BCney-%C4%B0zol)  page | 30 minutes | Documentation |
 | Researching interesting [GitHub Repositories](https://github.com/bounswe/bounswe2022group7/wiki/Repository-Research#multipass-g%C3%BCney-%C4%B0zol) | 1 hour | Research |
 | Writing about git on the [wiki](https://github.com/bounswe/bounswe2022group7/wiki/Using-Git-and-Github#what-is-git-and-github) | 30 minutes | Documentation |
+| Team meeting | 40 minutes | Collaboration & Planning |
 </details>
 
 <details>
 <summary><strong>Week 2</strong></summary>
 
-| **Task** | **Duration** | **Type of Work** | **Issues** |
-| -------- | ------------ | ---------------- |  ---------------- | 
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Team meeting | 50 minutes | Collaboration & Planning |
