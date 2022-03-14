@@ -30,11 +30,26 @@
 # 1. Functional Requirements
 ## 1.1. User Requirements
 ### 1.1.1. Sign Up
+* Guest users shall be able to register for an account by providing an email address and a password.
+* Duplicate email addresses shall not be accepted.
+* Guest users who are trying to sign up shall also pick a unique username to complete the registration process.
+* Duplicate usernames shall not be accepted.
+* Guest users could provide extra information while signing up, like name, surname, location, age.
+* Guest users shall choose their account type, "Artist" or a "Regular User" _(this statement may subject to change, and it is open for discussion)_.
+* Users shall be able to delete their accounts without any requisites, anytime.
 
 ### 1.1.2. Sign In
+* Users shall be able to sign in using their email and password combination, or username and password combination.
+* Users shall be able to sign out without a restriction.
 
 ### 1.1.3. Guest Users
+* There will be visitors who do not have an account on the platform, namely "Guest Users", with the restricted abilities on the platform.
+* Guest Users shall not be able to update any piece of information on the platform. They can only view some parts of the content.
+
 ### 1.1.4. Registered Users
+* "Registered Users" refers to the users who has an account, and a username on the platform.
+* Registered Users might have different authorizations over the content available on the platform according to their account type, account status etc.
+
 ### 1.1.5. Artist Profiles
 ### 1.1.6. General User Profiles
 ### 1.1.7. Communication
@@ -43,6 +58,12 @@
 
 ## 1.2. System Requirements
 ### 1.2.1. Searching/Filtering/Sorting Art Galleries
+* Users shall be able to search an art event according to different features. It shall be possible to search an art gallery/event according to whether it is online or offline, its location, the date and time that it's happening, the artist/curator of it.
+* Users shall be able to look for art galleries in the map.
+* Users shall be able to search for the art galleries that are close to them.
+* Users shall be able to view all art galleries that are curated by a specific artist.
+* Users shall be able to search for the art galleries that their friends or the users that they follow are attending.
+
 ### 1.2.2. Recommendations
 ### 1.2.3. Notifications
 
