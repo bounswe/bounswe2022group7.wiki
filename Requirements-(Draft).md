@@ -23,7 +23,7 @@
   * 2.5 Legal and Ethical Issues
 
 # Glossary
-* **example_term**: explanation
+* **Guest User**: Visitors with restricted abilities who do not have an account on the platform.
 * **example_term**: explanation
 
 
@@ -43,7 +43,6 @@
 * Users shall be able to sign out without a restriction.
 
 ### 1.1.3. Guest Users
-* There will be visitors who do not have an account on the platform, namely "Guest Users", with the restricted abilities on the platform.
 * Guest Users shall not be able to update any piece of information on the platform. They can only view some parts of the content.
 * The home page of the platform should highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
 
