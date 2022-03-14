@@ -45,6 +45,7 @@
 ### 1.1.3. Guest Users
 * There will be visitors who do not have an account on the platform, namely "Guest Users", with the restricted abilities on the platform.
 * Guest Users shall not be able to update any piece of information on the platform. They can only view some parts of the content.
+* The home page of the platform should highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
 
 ### 1.1.4. Registered Users
 * "Registered Users" refers to the users who has an account, and a username on the platform.
@@ -71,6 +72,7 @@
 # 2\. Non-Functional Requirements
 ## 2.1 Annotations
 ## 2.2 Accessibility
+* The user interface of the platform (color theme, design etc.) shall not obscure the artworks displayed on the screen. The design shall bring the displayed artworks into the forefront.
 ## 2.3 Performance and Reliability
 ## 2.4 Security
 ## 2.5 Legal and Ethical Issues
