@@ -4,7 +4,10 @@ Here you can find weekly effort reports of Atilla Türkmen
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| TO BE FILLED |X mins|Documentation| [Example Issue](https://github.com/bounswe/bounswe2022group7/issues/1) | 
+|Making the communication plan|40 minutes|Planning - Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/4)|
+|Discover repositories|30 minutes|Research|[Issue](https://github.com/bounswe/bounswe2022group7/issues/11)|
+|Meeting|40 minutes|Meeting|-|
+|Creating personal wiki|20 minutes|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/37)|
 </details>
 
 <details>
@@ -12,5 +15,6 @@ Here you can find weekly effort reports of Atilla Türkmen
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| TO BE FILLED |X mins|Documentation| [Example Issue](https://github.com/bounswe/bounswe2022group7/issues/1) | 
+|Team meeting|50 mins|Meeting|-| 
+|Moving time tracking table to new page|15 mins|Documentation|-| 
 </details>
