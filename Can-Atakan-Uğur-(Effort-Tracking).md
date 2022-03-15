@@ -32,9 +32,9 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 |Reporting the results of the research, and contributing to the collaborative Google document with my ideas about requirements using the results | 1.5 hours | Planning | The results are reported under the same issue, [here](https://github.com/bounswe/bounswe2022group7/issues/40), and this is the [link to the Google document](https://docs.google.com/document/d/1NGibMXZMf8aAyCiVXT8a_oKjVlsaaZQ-He6By9bBtlc/edit). |
 |Creating a draft page for our Requirements | 1 hour | Documentation |According to the ideas shared on the Google document, I created [a template](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) for our Requirement page. The relevant issue can be found [here](https://github.com/bounswe/bounswe2022group7/issues/42) as well. |
 |Completing the sign up, sign in and search requirements in addition to describing user types | 1 hour | Documentation |[Details](https://github.com/bounswe/bounswe2022group7/issues/42) |
-|Weekly Meeting #2 | 40 minutes | Meeting | |
+|Weekly Meeting #2 | 50 minutes | Meeting | |
 
-**Total Time:** 5h 30m
+**Total Time:** 5h 40m
 
 **Summary:** I mostly made research on the features of well-described requirements and individually studied this topic by both reviewing the slides and looking for implemented examples this week. I contributed to the ideas for our requirements page significantly and created the template for it. Also, completed some parts in the requirements with my current knowledge. I can say that I played a crucial role this week, and both me and my team are keeping track of everything and completing the tasks even before we should.
 
