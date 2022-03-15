@@ -12,9 +12,23 @@
     * 1.1.8. Commenting and Rating Art Galleries
     * 1.1.9. Artist Panel
   * 1.2. System Requirements
-    * 1.2.1. Searching/Filtering/Sorting Art Galleries
-    * 1.2.2. Recommendations
-    * 1.2.3. Notifications
+    * 1.2.1. Recommendation
+    * 1.2.2. Homepage
+    * 1.2.3. Profile Page
+    * 1.2.4 Notifications
+    * 1.2.5 Events
+    * 1.2.6 Forum and Discussions
+    * 1.2.7 Exhibitions Page
+    * 1.2.8 Features
+    * 1.2.9 Verification
+    * 1.2.10 Transaction
+    * 1.2.11 Geotagging
+    * 1.2.12 Copyright
+    * 1.2.13 History
+    * 1.2.14 Search
+    * 1.2.15 User Ranks
+    * 1.2.16 Security
+
 * 2\. Non-Functional Requirements
   * 2.1 Annotations
   * 2.2 Accessibility
@@ -66,8 +80,59 @@
 * Users shall be able to view all art galleries that are curated by a specific artist.
 * Users shall be able to search for the art galleries that their friends or the users that they follow are attending.
 
-### 1.2.2. Recommendations
-### 1.2.3. Notifications
+### 1.2.2 HomePage
+
+### 1.2.3 ProfilePage
+
+### 1.2.4 Notifications
+* System shall notify the followers of an artist of the artist’s events.
+
+### 1.2.5. Events
+* System shall provide artist to create art event
+    * Events include exhibitions in physical world.
+
+### 1.2.6. Forum and Discussions
+* System shall provide text editor for discussing and commenting on art items.
+* System shall provide text editor for writing discussion posts and tracking them.
+
+### 1.2.7. Exhibitions Page
+* System shall provide sharing art items for users.
+* System shall provide two options for exhibiting items in 7.1: single user exhibition or collaborative exhibition
+
+### 1.2.8. Features
+
+### 1.2.9. Verification
+* System shall verify the account in case of a verification claim
+    * System shall verify the account in case of a verification claim
+
+### 1.2.10. Transaction
+* System shall provide selling copyrighted artwork for art
+    * System shall provide selling copyrighted artwork for art
+* System shall provide buying copyrighted artwork for clients
+    * System shall provide client offering price for a copyrighted artwork.
+* System shall provide bidding system for the transaction between 10.1 and 10.2.
+
+### 1.2.11 Geotagging
+* System should record the location of a user - which is the location of the event - when s/he attends an event s/he has been notified of.
+
+### 1.2.12 Copyright
+* System should issue copyright on artist’s demand to his/her art piece.
+* System should provide report mechanism to query on copyright given in 12.1 for collective precision.
+
+### 1.2.13 History
+* System should keep logs of user activities and geotags.
+
+### 1.2.14 Search
+* System should provide semantic search on text items in 6.2 (including the main body of the discussion posts and titles of the discussions).
+
+### 1.2.15 User Ranks
+* System shall calculate a level value for each user, the calculation method considering number of comments, number of shares on the platform.
+
+### 1.2.16 Security
+* System should provide protection for personal data.
+* System should provide protection for users’ contact information.
+* System should guard copyrights for an art item.
+* System should guard licensing considerations for an art item.
 
 
 # 2\. Non-Functional Requirements
