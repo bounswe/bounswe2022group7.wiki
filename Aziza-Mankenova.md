@@ -15,3 +15,5 @@ A junior student from Kazakhstan majoring in computer engineering at Boğaziçi 
 - Email: aziza.mankenova@boun.edu.tr
 - Github: [azizamankenova](https://github.com/azizamankenova)
 - Linkedin: [azizama](https://linkedin.com/in/azizama)
+
+## [Effort Tracking](https://github.com/bounswe/bounswe2022group7/wiki/Aziza-Mankenova-(Effort-Tracking))
