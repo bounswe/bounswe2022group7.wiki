@@ -47,4 +47,4 @@ The scenarios that got the most votes were **creating events (notifications incl
 | Document the scenario of semantic search + discussion| Hasan Bingölbali| 19/03/2022, 23:59 |
 | Document the scenario of copyright infringement reporting(mobile version) |  Can Atakan Uğur | 19/03/2022, 23:59 |
 | Creatıng user interface for mock-ups| Erim Erkin Doğan, Musa Şimşek, Mehmet Emin İpekdal | 21/03/2022, 23:59 |
-| Writing the questions| Erim Erkin Doğan, Musa Şimşek, Mehmet Emin İpekdal | 21/03/2022, 23:59 |
+| Writing the questions for the customer| Everyone | 21/03/2022, 23:59 |
