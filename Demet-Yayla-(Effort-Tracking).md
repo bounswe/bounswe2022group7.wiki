@@ -16,5 +16,6 @@ Here you can find weekly effort reports of "Name Surname"
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| Create a personal wiki page|10 mins|Documentation| [#1](https://github.com/bounswe/bounswe2022group7/issues/1) | 
+| Weekly team meeting|50 mins|Collaboration & Planning| []() | 
+| Preparing an initial version for systems requirements|3 hours 15 mins|Documentation| []() |
 </details>
