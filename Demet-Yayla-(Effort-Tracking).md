@@ -17,5 +17,5 @@ Here you can find weekly effort reports of "Name Surname"
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Weekly team meeting|50 mins|Collaboration & Planning| []() | 
-| Preparing an initial version for systems requirements|3 hours 15 mins|Documentation| []() |
+| Preparing an initial version for systems requirements|3 hours 15 mins|Documentation| [#44](https://github.com/bounswe/bounswe2022group7/issues/44) |
 </details>
