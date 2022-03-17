@@ -43,8 +43,9 @@ The scenarios that got the most votes were **creating events (notifications incl
 | -------- | ------------ | ---------------- |
 | Complete the requirements page| Cahid Arda Öz | 19/03/2022, 23:59 |
 | Enrich the home wiki page | Can Atakan Uğur | 19/03/2022, 23:59 |
-| Document the scenario of creating events (notifications included)| Demet Yayla | 19/03/2022, 23:59 |
-| Document the scenario of semantic search + discussion| Hasan Bingölbali| 19/03/2022, 23:59 |
-| Document the scenario of copyright infringement reporting(mobile version) |  Can Atakan Uğur | 19/03/2022, 23:59 |
+| Document the scenario of creating events (notifications included)| Demet Yayla, Güney İzol, Rafet Oğuz Pançuk| 19/03/2022, 23:59 |
+| Document the scenario of semantic search and discussion| Hasan Bingölbali, Ali Can Milani, Aziza Mankenova| 19/03/2022, 23:59 |
+| Document the scenario of copyright infringement reporting(mobile version) |  Can Atakan Uğur, Atilla Türkmen | 19/03/2022, 23:59 |
 | Creatıng user interface for mock-ups| Erim Erkin Doğan, Musa Şimşek, Mehmet Emin İpekdal | 21/03/2022, 23:59 |
-| Writing the questions for the customer| Everyone | 21/03/2022, 23:59 |
+| Creatıng a page for the research of similar pages| Cahid Arda Öz | 21/03/2022, 23:59 |
+| Writing a draft of the questions for the customer meeting| Everyone | 21/03/2022, 23:59 |
