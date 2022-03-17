@@ -21,3 +21,12 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Review requirements pages from the past years. Working on the [Non-functional requirements](https://docs.google.com/document/d/1NGibMXZMf8aAyCiVXT8a_oKjVlsaaZQ-He6By9bBtlc/edit) for our project. Transfering these requirements to our [requirements page draft](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) | 40 minutes | Research | [#43](https://github.com/bounswe/bounswe2022group7/issues/43) |
 | Team Meeting | 50 minutes | Meeting | - |
 </details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Adding a [page](https://github.com/bounswe/bounswe2022group7/wiki/Similar-Website-Research) to wiki about websites similar to our project | 15 minutes | Research | [#45](https://github.com/bounswe/bounswe2022group7/issues/45) |
+| Team Meeting | 110 minutes | Meeting | - |
+</details>
