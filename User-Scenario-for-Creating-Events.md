@@ -7,7 +7,7 @@
 - Influenced by Monet and Impressionism
 
 **Goals**
-- Wants to create their first exhibition
+- Wants to create his first exhibition
 - Wants his followers to see the event on the platform
 - Wants to make money with art by reaching greater masses
 
