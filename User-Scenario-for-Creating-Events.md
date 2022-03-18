@@ -24,6 +24,8 @@ After graduating from Mimar Sinan Fine Arts University, Mr. Tan decides to pursu
 **Scenario**
 <p>
 Mr. Tan Tenekecioğlu logs in to our platform two weeks before his exhibition. Since he wants to create an event, on the home page he pushes on the "New Event" button. A pop-up with a form for Mr. Tan to enter the details of the event welcomes him. He enters the following information for the event in the form:
+</p>
+
 - Name: Whispers of the Winter Winds
 - About: A cold slap in the face amidst the dark: The Winter
 - Event Poster: <He uploads a poster for the event>
@@ -32,4 +34,3 @@ Mr. Tan Tenekecioğlu logs in to our platform two weeks before his exhibition. S
 - Open: 09:00 - 21:00
 - Location: Tenekecioğlu Art Studio
 - Entrance Fee: 99.99₺ / day
-</p>
