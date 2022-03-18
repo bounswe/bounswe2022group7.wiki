@@ -27,7 +27,7 @@ Mr. Tan Tenekecioğlu logs in to our platform two weeks before his exhibition. S
 </p>
 
 - Name: Whispers of the Winter Winds
-- About: A cold slap in the face amidst the dark: The Winter
+- Description: A cold slap in the face amidst the dark: The Winter
 - Event Poster: <He uploads a poster for the event>
 - Start Date: 02/04/2022
 - End Date: 23/04/2022
