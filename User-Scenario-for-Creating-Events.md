@@ -2,7 +2,7 @@
 
 **Persona**
 - Tan Tenekecioğlu
-- 26 years old
+- 39 years old
 - Media and visual studies graduate
 - Currently works in his workshop
 - Likes to interact with other art enthusiasts
