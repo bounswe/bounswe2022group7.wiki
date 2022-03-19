@@ -1,4 +1,5 @@
-![Tan Tenekecioğlu](assets/tan-tnk2.jpg)
+![Tan Tenekecioğlu](https://static.wixstatic.com/media/155767_f0bb6083b0e4400db0a8eb62db183f81~mv2.jpg/v1/fill/w_640,h_800,al_c,q_85,usm_0.66_1.00_0.01/155767_f0bb6083b0e4400db0a8eb62db183f81~mv2.webp)
+
 **Persona**
 - Tan Tenekecioğlu
 - 26 years old
