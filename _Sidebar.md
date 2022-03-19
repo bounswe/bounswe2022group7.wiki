@@ -40,7 +40,7 @@
 ### 👥 User Scenarios
 - Scenario 1
 - Scenario 2
-- [Scenario 3: Copyright Infringement Report](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-3)
+- [Scenario 3: Copyright Infringement Report](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-3:-Copyright-Infringement-Report)
 
 ### 📚 Research
 
