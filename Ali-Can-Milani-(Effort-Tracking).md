@@ -15,4 +15,13 @@ Here you can find weekly effort reports of Ali Can Milani
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting of the Group | 50 minutes | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%232) | 
+| Review the Project Description | 30 minutes | Research | - |
+</details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Meeting with the subgrup to document some scenarios | 2 hours | Meeting, Documentation |  [#50](https://github.com/bounswe/bounswe2022group7/issues/50) |
 </details>
