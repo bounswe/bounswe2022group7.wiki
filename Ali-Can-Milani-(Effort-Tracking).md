@@ -4,7 +4,9 @@ Here you can find weekly effort reports of Ali Can Milani
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| TO BE FILLED |X mins|Documentation| [Example Issue](https://github.com/bounswe/bounswe2022group7/issues/1) | 
+| Preparing the Wiki | 1 hour | Documentation | [#10](https://github.com/bounswe/bounswe2022group7/issues/10) |
+| Creating my Personal Wiki Page | 20 minutes | Documentation | [#3](https://github.com/bounswe/bounswe2022group7/issues/3) |
+| Meeting of the Group | 40 minutes | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%231) |
 </details>
 
 <details>
