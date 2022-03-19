@@ -20,7 +20,13 @@
 * He has an artist profile in the platform.
 
 ### Acceptance Criteria
-
+- 1.1.1.1 Guest users shall be able to register for an account by providing an email address and a password.
+- 1.1.1.6 Guest users shall choose their account type, "Artist" or a "Regular User"
+- 1.2.7.1 System shall provide sharing art items for users.
+- 1.2.12.1 System should issue copyright on artist’s demand to his/her art piece.
+- 1.2.12.2 System should provide report mechanism to query on copyright given in 12.1 for collective precision.
+- 1.2.16.3 System should guard copyrights for an art item.
+- 2.2.2 Platform shall be accessible via a web browser and an android device.
 
 ### Scenario
 
