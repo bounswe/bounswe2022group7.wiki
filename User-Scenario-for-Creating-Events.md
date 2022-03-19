@@ -1,3 +1,4 @@
+![Tan Tenekecioğlu](assets/tan-tnk2.jpg)
 **Persona**
 - Tan Tenekecioğlu
 - 26 years old
@@ -14,7 +15,7 @@
 **Preconditions**
 - Verified artist with a small number of followers
 - Uses the platform regularly to share his artwork and engage with his followers and other artists
-- Already logged in to the platform
+- Already logged in to the platform and is on the home page
 
 **User Story**
 <p>
@@ -34,3 +35,23 @@ Mr. Tan Tenekecioğlu logs in to our platform two weeks before his exhibition. S
 - Open: 09:00 - 21:00
 - Location: Tenekecioğlu Art Studio
 - Entrance Fee: 99.99₺ / day
+- Dress code: All white outfit
+
+**Action List**
+- Tan Tenekecioğlu visits the home page.
+- He wants to create an event for his art exhibition.
+- He clicks the "New Event" button.
+- He fills in the form in the pop-up window.
+- He submits the form.
+- The created event shows up on his and his followers' home pages.
+
+**Acceptance Criteria**
+- Users shall be able to create new events. (1.2.5)
+- Users shall be able to create single-user exhibitions. (1.2.7.2)
+- System shall verify the account in the case of a verification claim. (1.2.9)
+- System should record the location of a user - which is the location of the event when s/he attends an event s/he has been notified of. (1.2.11)
+- Users shall be able to search an art event according to different features. It shall be possible to search an art gallery/event according to whether it is online or offline, its location, the date and time that it's happening, the artist/curator of it. (1.2.1.1)
+- Users shall be able to look for art galleries in the map. (1.2.1.2)
+- Users shall be able to search for the art galleries that are close to them. (1.2.1.3)
+- Users shall be able to view all art galleries that are curated by a specific artist. (1.2.1.4)
+- Users shall be able to search for the art galleries that their friends or the users that they follow are attending. (1.2.1.5)![Tan Tenekecioğlu]
