@@ -37,6 +37,11 @@
 - [Musa Şimşek](https://github.com/bounswe/bounswe2022group7/wiki/Musa-%C5%9Eim%C5%9Fek-(Effort-Tracking))
 - [Rafet Oğuz Pançuk](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk-(Effort-Tracking))
 
+### 👥 User Scenarios
+- Scenario 1
+- Scenario 2
+- [Scenario 3: Copyright Infringement Report](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-3)
+
 ### 📚 Research
 
 - [Repository Search](https://github.com/bounswe/bounswe2022group7/wiki/Repository-Research)
