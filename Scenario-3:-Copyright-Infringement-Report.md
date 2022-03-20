@@ -56,7 +56,7 @@
 
 6. He taps on send and waits for the report to be processed.
 
-![image](https://user-images.githubusercontent.com/57192244/159186922-da2e46b0-f880-4c8d-a272-27ef005790bf.png) ![image](https://user-images.githubusercontent.com/57192244/159186740-2ab3cedd-f987-4e36-8dd3-8f05a234d8e2.png)
+![image](https://user-images.githubusercontent.com/57192244/159187407-2924499e-d633-44fe-9306-9eb948382113.png)
 
 7. Later on, he gets a notification about the result of his report.
 
