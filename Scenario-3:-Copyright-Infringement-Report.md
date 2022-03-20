@@ -36,7 +36,7 @@
 
 2. He gets frustrated and decides to report the painting.
 
-![image](https://user-images.githubusercontent.com/57192244/159186408-6bb0bd6f-6654-45d6-a162-99b49fa5553d.png)
+![image](https://user-images.githubusercontent.com/57192244/159186450-1f902e4c-923d-4db2-8b5a-447bfb40c359.png)
 
 3. He taps on the art piece.
 4. Then, he expands the additional functions and chooses the function named "Report".
