@@ -36,11 +36,13 @@
 
 2. He taps on the art piece.
 
-![image](https://user-images.githubusercontent.com/57192244/159186450-1f902e4c-923d-4db2-8b5a-447bfb40c359.png)
+![image](https://user-images.githubusercontent.com/57192244/159186700-bc0cdfa2-ca3a-453a-a2b3-1c8d1f85518d.png)
 
 3. Then, he expands the additional functions and chooses the function named "Report".
 
-![image](https://user-images.githubusercontent.com/57192244/159186543-e5614aa9-bc0c-4c55-9c5d-5391d19bb416.png)
+![image](https://user-images.githubusercontent.com/57192244/159186708-f2896e18-59f2-4a27-89c8-40aed782c9f3.png)
+![image](https://user-images.githubusercontent.com/57192244/159186717-a5c1a00c-c907-4a6f-b6f3-e91335f26b4b.png)
+
 
 4. He selects "Copyright Infringement".
 
