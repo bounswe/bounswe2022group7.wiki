@@ -62,8 +62,8 @@
 
 7. Later on, he gets a notification about the result of his report.
 
-![image](https://user-images.githubusercontent.com/57192244/159186752-3328be12-092e-4fdb-891c-7f252b4992c3.png)
+![image](https://user-images.githubusercontent.com/57192244/159186958-0be87ee0-8a43-4e7c-af37-8770e9a314cb.png)
 
 8. He taps on the notification and sees that the art piece that he reported is now removed from the paltform.
 
-![image](https://user-images.githubusercontent.com/57192244/159186765-c0a1b9ab-22e5-4605-bb5f-c1489de52a5c.png)
+![image](https://user-images.githubusercontent.com/57192244/159186752-3328be12-092e-4fdb-891c-7f252b4992c3.png)![image](https://user-images.githubusercontent.com/57192244/159186765-c0a1b9ab-22e5-4605-bb5f-c1489de52a5c.png)
