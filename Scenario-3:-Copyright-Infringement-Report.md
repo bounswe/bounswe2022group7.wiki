@@ -40,8 +40,7 @@
 
 3. Then, he expands the additional functions and chooses the function named "Report".
 
-![image](https://user-images.githubusercontent.com/57192244/159186708-f2896e18-59f2-4a27-89c8-40aed782c9f3.png)
-![image](https://user-images.githubusercontent.com/57192244/159186717-a5c1a00c-c907-4a6f-b6f3-e91335f26b4b.png)
+![image](https://user-images.githubusercontent.com/57192244/159186708-f2896e18-59f2-4a27-89c8-40aed782c9f3.png) ![image](https://user-images.githubusercontent.com/57192244/159186717-a5c1a00c-c907-4a6f-b6f3-e91335f26b4b.png)
 
 
 4. He selects "Copyright Infringement".
@@ -58,7 +57,7 @@
 
 6. He taps on send and waits for the report to be processed.
 
-![image](https://user-images.githubusercontent.com/57192244/159186922-da2e46b0-f880-4c8d-a272-27ef005790bf.png)![image](https://user-images.githubusercontent.com/57192244/159186740-2ab3cedd-f987-4e36-8dd3-8f05a234d8e2.png)
+![image](https://user-images.githubusercontent.com/57192244/159186922-da2e46b0-f880-4c8d-a272-27ef005790bf.png) ![image](https://user-images.githubusercontent.com/57192244/159186740-2ab3cedd-f987-4e36-8dd3-8f05a234d8e2.png)
 
 7. Later on, he gets a notification about the result of his report.
 
@@ -66,4 +65,4 @@
 
 8. He taps on the notification and sees that the art piece that he reported is now removed from the paltform.
 
-![image](https://user-images.githubusercontent.com/57192244/159186752-3328be12-092e-4fdb-891c-7f252b4992c3.png)![image](https://user-images.githubusercontent.com/57192244/159186765-c0a1b9ab-22e5-4605-bb5f-c1489de52a5c.png)
+![image](https://user-images.githubusercontent.com/57192244/159186752-3328be12-092e-4fdb-891c-7f252b4992c3.png) ![image](https://user-images.githubusercontent.com/57192244/159186765-c0a1b9ab-22e5-4605-bb5f-c1489de52a5c.png)
