@@ -34,10 +34,10 @@
 
 ![](https://user-images.githubusercontent.com/56476673/159114522-76815996-8726-4a4a-a687-61d66c5676aa.png)
 
+2. He gets frustrated and decides to report the painting.
+
 ![image](https://user-images.githubusercontent.com/57192244/159186034-4a871a4d-aafb-4141-a03f-3bb4adb24f68.png)
 
-
-2. He gets frustrated and decides to report the painting.
 3. He taps on the art piece.
 4. Then, he expands the additional functions and chooses the function named "Report".
 
