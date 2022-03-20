@@ -64,4 +64,4 @@
 
 8. He taps on the notification and sees that the art piece that he reported is now removed from the paltform.
 
-![image](https://user-images.githubusercontent.com/57192244/159186752-3328be12-092e-4fdb-891c-7f252b4992c3.png) ![image](https://user-images.githubusercontent.com/57192244/159186765-c0a1b9ab-22e5-4605-bb5f-c1489de52a5c.png)
+![image](https://user-images.githubusercontent.com/57192244/159187449-bba9329a-846e-492a-86f2-49ef563999a5.png)
