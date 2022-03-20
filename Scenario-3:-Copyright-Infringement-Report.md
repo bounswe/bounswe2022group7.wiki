@@ -62,6 +62,6 @@
 
 ![image](https://user-images.githubusercontent.com/57192244/159186958-0be87ee0-8a43-4e7c-af37-8770e9a314cb.png)
 
-8. He taps on the notification and sees that the art piece that he reported is now removed from the paltform.
+8. He taps on the notification and sees that the art piece that he reported is now removed from the platform.
 
 ![image](https://user-images.githubusercontent.com/57192244/159187449-bba9329a-846e-492a-86f2-49ef563999a5.png)
