@@ -30,25 +30,30 @@
 
 ### Scenario
 
-1. He sees the art piece named "Bloody Night" in the home page, looking exactly the same as his own piece "Starry Night", just with a red filter.
+1. He sees the art piece named "Bloody Night" in the home page, looking exactly the same as his own piece "Starry Night", just with a red filter. He gets frustrated and decides to report the painting.
 
 ![](https://user-images.githubusercontent.com/56476673/159114522-76815996-8726-4a4a-a687-61d66c5676aa.png)
 
-2. He gets frustrated and decides to report the painting.
+2. He taps on the art piece.
 
 ![image](https://user-images.githubusercontent.com/57192244/159186450-1f902e4c-923d-4db2-8b5a-447bfb40c359.png)
 
-3. He taps on the art piece.
-4. Then, he expands the additional functions and chooses the function named "Report".
+3. Then, he expands the additional functions and chooses the function named "Report".
 
-![image](https://user-images.githubusercontent.com/57192244/159185993-5041693e-486a-44df-bcf5-9b79d682666d.png)
+![image](https://user-images.githubusercontent.com/57192244/159186543-e5614aa9-bc0c-4c55-9c5d-5391d19bb416.png)
 
-5. He selects "Copyright Infringement".
-6. Fills the details about the report. These details include:
+4. He selects "Copyright Infringement".
+
+![image](https://user-images.githubusercontent.com/57192244/159186567-e732abc8-ca94-47d5-9fb6-e420da891213.png)
+
+5. Fills the details about the report. These details include:
 - Name of the original art piece
 - Copyright owner of the original art piece
 - An external link for the original art piece with details
 - Description of the report
-7. He taps on send and waits for the report to be processed.
-8. Later on, he gets a notification about the result of his report.
-9. He taps on the notification and sees that the art piece that he reported is now removed from the paltform.
+
+![image](https://user-images.githubusercontent.com/57192244/159186575-09f12105-bccb-4bfd-ba6b-031c5ff14587.png)
+
+6. He taps on send and waits for the report to be processed.
+7. Later on, he gets a notification about the result of his report.
+8. He taps on the notification and sees that the art piece that he reported is now removed from the paltform.
