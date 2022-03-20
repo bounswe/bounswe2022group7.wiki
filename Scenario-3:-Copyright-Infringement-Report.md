@@ -52,7 +52,7 @@
 - An external link for the original art piece with details
 - Description of the report
 
-![image](https://user-images.githubusercontent.com/57192244/159186732-69adbced-3eb7-484f-b632-bb47fcee6e98.png)
+![image](https://user-images.githubusercontent.com/57192244/159187349-cb8ad715-f10a-4794-8e2c-4f261be6b72a.png)
 
 6. He taps on send and waits for the report to be processed.
 
