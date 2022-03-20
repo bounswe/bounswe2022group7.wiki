@@ -33,6 +33,8 @@
 1. He sees the art piece named "Bloody Night" in the home page, looking exactly the same as his own piece "Starry Night", just with a red filter.
 
 ![](https://user-images.githubusercontent.com/56476673/159114522-76815996-8726-4a4a-a687-61d66c5676aa.png)
+![image](https://user-images.githubusercontent.com/57192244/159185824-7cb45253-5f3f-4a88-b840-84ea7ab3e3af.png)
+
 
 2. He gets frustrated and decides to report the painting.
 3. He taps on the art piece.
