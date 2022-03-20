@@ -28,6 +28,6 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Adding a [page](https://github.com/bounswe/bounswe2022group7/wiki/Similar-Website-Research) to wiki about websites similar to our project | 15 minutes | Research | [#45](https://github.com/bounswe/bounswe2022group7/issues/45) |
-| Reviewing and updating the [requirements draft](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) page on our wiki. I reviewed the items we had, looked for contradictions and missing items. I then went over the project description to add new items to our requirements list. I also tried to make the requiremnts comply with the format described in the lecture. | 160 minutes | Documentation | [#48](https://github.com/bounswe/bounswe2022group7/issues/48) | 
+| Reviewing and updating the [requirements draft](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) page on our wiki. I reviewed the items we had, looked for contradictions and missing items. I then went over the project description to add new items to our requirements list. I also tried to make the requiremnts comply with the format described in the lecture. | 210 minutes | Documentation | [#48](https://github.com/bounswe/bounswe2022group7/issues/48) | 
 | Team Meeting | 110 minutes | Meeting | - |
 </details>
