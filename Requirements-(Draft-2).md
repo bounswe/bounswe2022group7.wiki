@@ -1,0 +1,155 @@
+# Table of Contents
+* Glossary
+* 1\. Functional Requirements
+  * 1.1. User Requirements
+    * 1.1.1. Sign Up
+    * 1.1.2. Sign In
+    * 1.1.3. Guest Users
+    * 1.1.4. Discussion Forum
+    * 1.1.5. Exhibitions
+    * 1.1.6. Copyrgiht
+    * 1.1.7. Account Verification
+    * 1.1.8. Bidding
+    * 1.1.9. Home Page
+  * 1.2. System Requirements
+    * 1.2.1. Registered User/Artist Data
+    * 1.2.2. Discussion Forum
+    * 1.2.3. Exhibitions
+    * 1.2.4. Copyright
+    * 1.2.5. Account Verification
+    * 1.2.6. Bidding
+    * 1.2.7. Recommendation System
+
+* 2\. Non-Functional Requirements
+  * 2.1 Annotations
+  * 2.2 Accessibility
+  * 2.3 Performance and Reliability
+  * 2.4 Security
+  * 2.5 Legal and Ethical Issues
+
+# Glossary
+* **Guest User**: Visitors with restricted abilities who do not have an account on the platform.
+* **Home Page**: The main page of the platform which welcomes the users. 
+* **Registered User/Artist**: Users or artists who have signed in with an email address and password to the platform.
+
+# 1. Functional Requirements
+
+## 1.1 User Requirements
+
+### 1.1.1. Sign Up
+* 1.1.1.1: Guest users shall be able to register for an account by providing an email address and a password.
+* 1.1.1.2: Duplicate email addresses shall not be accepted.
+* 1.1.1.3: Guest users who are trying to sign up shall also pick a unique username to complete the registration process.
+* 1.1.1.4: Duplicate usernames shall not be accepted.
+* 1.1.1.5: Guest users could provide extra information while signing up, like name, surname, location, age.
+* 1.1.1.6: Guest users shall choose their account type, "Artist" or a "Regular User" _(this statement may subject to change, and it is open for discussion)_.
+* 1.1.1.7: Users shall be able to delete their accounts without any requisites, anytime.
+
+### 1.1.2. Sign In
+* 1.1.2.1: Users shall be able to sign in using their email and password combination, or username and password combination.
+* 1.1.2.2: Users shall be able to sign out without a restriction.
+* 1.1.2.3: Users shall be able to use "Remember Me" option when signing in. This way, they will automatically be signed in when they access the platform.
+
+### 1.1.3. Guest Users
+* 1.1.3.1: Guest Users (A user who has not signed in) shall only be able to view items on the page. They can not use any other feature.
+
+### 1.1.4 Discussion Forum
+
+* 1.1.4.1: Users and artists shall be able to create entries on the discussion forum.
+* 1.1.4.4: Users and artists shall be able to comment on existing entries. This will allow users and artists to discuss art on the discussion forum.
+* 1.1.4.5: Users and artists shall be able to semanticaly search text from the titles and bodies of entries on the forum. [1.2.2.2]
+
+### 1.1.5 Exhibitions
+
+* 1.1.5.1: Artists shall be able to arange exhibitions by themselves or collaboratively.
+* 1.1.5.2: Artists shall be able to arange exhibitions online or physically using the platform.
+* 1.1.5.3: Users shall be able to mark their geographic locations via the platform using geotagging when they are attending a physical exhibition. [1.2.1.6]
+* 1.1.5.4: Artists shall be able to notify their followers about physical exhibitions
+* 1.1.5.5: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location. [1.2.3.1]
+* 1.1.5.6: User shall be able to view physical exhibitions on a map showing their locaiton. [1.2.3.2]
+
+### 1.1.6 Copyright
+
+* 1.1.6.1: Artists shall be able to demand copyright protection for their art items [1.2.4.1]
+* 1.1.6.2: Users and artists shall be able to report infringements of copyright
+
+### 1.1.7 Account Verification
+
+* 1.1.7.1: Users shall be able to apply to be verified [1.2.5.1]
+
+### 1.1.8 Bidding
+
+* 1.1.8.1: Artists shall be able to sell their copyrighted art items with a bidding system.
+* 1.1.8.2: Users and artists shall be able to bid for art items on the bidding system.
+
+### 1.1.9 Home Page
+
+* 1.1.9.1: The home page shall highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
+* 1.1.9.2: The home page shall be customized for registered users with upcoming events and artworks by followed users. It should also display some of the content displayed to the guest users. *(Needs clarification: Customer should define what happens when a user follows an artist)*
+
+## 1.2 System Requirements
+
+### 1.2.1 Registered User/Artist Data
+
+* 1.2.1.1: System shall keep track of the artists followed by the user or artist.
+* 1.2.1.2: System shall keep track of the *number of comments and number of shares* on the platform and calculate and **interaction level**.
+* 1.2.1.3: System shall keep track of *number of followers, number of copyrighted items and number of art exhibitions*. Using these data, system shall calculate a **popularity level**.
+* 1.2.1.4: System shall calculate a user **level** for each user using the interaction and popularity levels.
+* 1.2.1.5: System shall keep track of users' activities. *(Note: What is meant by activities is not clarified yet. See paragraph 4 in project description)*
+
+### 1.2.2 Discussion Forum
+
+* 1.2.2.1: System shall include a text editor for creating entries on the discussion and replying to discussions.
+* 1.2.2.2: System shall include a semantic search system that associates a query with entries on the forum based on similarity. This feature will allow users and artists to find content from the titles and bodies of entries on the forum. [1.1.4.5] *(Needs clarification: how will the semantic search work)*
+
+### 1.2.3 Exhibitions
+
+* 1.2.3.1: System shall be able to filter art exhibitions based on different features. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location. [1.1.5.5]
+* 1.2.3.2: System shall include a map that visually shows locations of physical events. [1.1.5.6]
+* 1.2.1.6: System shall keep track of the geotagging information of the physically held events. This information will be used to infer which physical events the user has attended. [1.1.5.3]
+
+### 1.2.4 Copyright
+
+* 1.2.4.1: System shall be able to issue copyright protection for the art items [1.1.6.1] *(Needs clarification: define the action to take when a violation takes place)*
+
+### 1.2.5 Account Verification
+
+* 1.2.5.1: When a user or an artist applies to be verified, system shall be able to verify their account based on artistic values [1.1.7.1] *(Needs clarification: what are artistic values)*
+
+### 1.2.6 Bidding
+
+### 1.2.7 Recommendation
+
+* 1.2.7.1: System shall be able to recommend users artworks or artists based on their activities *(Needs clarification: What are activities)*
+* 1.2.7.2: System shall be able to recommend the user events using the data about the events attended by the user.
+
+# 2\. Non-Functional Requirements
+
+## 2.1 Annotations
+
+* 2.1.1 Annotations shall comply with the [W3C Web Annotation Data Model]().
+* 2.1.2 Annotations shall follow [W3C standards]().
+
+## 2.2 Accessibility
+* 2.2.1 Platform shall support English language.
+* 2.2.2 Platform shall be accessible via a web browser and an android device.
+    * 2.2.2.1 Platform shall support modern web browsers (Chrome, Opera, Safari, Firefox, Edge)
+    * 2.2.2.2 Platform shall support Android version 10 or above.
+    * 2.2.2.3 The size of android application should be less than 200MB.
+* 2.2.3 The user interface of the platform (color theme, design etc.) shall not obscure the artworks displayed on the screen. The design shall emphasize and bring the displayed artworks into the forefront.
+
+## 2.3 Performance and Reliability
+* 2.3.1 The uptime shall be at least 99%.
+* 2.3.2 The response time shall be as short as possible(maximum limit 3 sec).
+* 2.3.3 The platform shall support at least 5000 users actively using it at the same time.
+* 2.3.4 The platform shall have 85 percent maintainability for 24 hours.
+
+## 2.4 Security
+* 2.4.1 The platform shall support HTTPS protocol
+* 2.4.2 The passwords of users shall be encrypted in the database
+* 2.4.3 The password shall be at least 8 characters long, with at least 1 uppercase letter, 1 lowercase letter and 1 special symbol.
+* 2.4.4 A verification email shall be sent for the verification of the user email adress
+
+## 2.5 Legal and Ethical Issues
+* 2.5.1 Usage of personal information should shall comply with the rules of [GDPR](https://gdpr.eu/) and [KVKK](https://www.kvkk.gov.tr/).
+* 2.5.2 Users shall read and accept “Terms of Use” and “Privacy Policy” before signing up
