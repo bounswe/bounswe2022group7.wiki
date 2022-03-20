@@ -40,8 +40,7 @@
 
 3. Then, he expands the additional functions and chooses the function named "Report".
 
-![image](https://user-images.githubusercontent.com/57192244/159186708-f2896e18-59f2-4a27-89c8-40aed782c9f3.png) ![image](https://user-images.githubusercontent.com/57192244/159186717-a5c1a00c-c907-4a6f-b6f3-e91335f26b4b.png)
-
+![image](https://user-images.githubusercontent.com/57192244/159187160-782ee5c6-ae9e-4132-ae2d-f6b1d9aa6cc8.png)
 
 4. He selects "Copyright Infringement".
 
