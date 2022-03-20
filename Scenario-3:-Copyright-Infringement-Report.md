@@ -33,7 +33,8 @@
 1. He sees the art piece named "Bloody Night" in the home page, looking exactly the same as his own piece "Starry Night", just with a red filter.
 
 ![](https://user-images.githubusercontent.com/56476673/159114522-76815996-8726-4a4a-a687-61d66c5676aa.png)
-![image](https://user-images.githubusercontent.com/57192244/159185862-9b28910a-2950-4247-b8f4-377ee22d7076.png)
+![image](https://user-images.githubusercontent.com/57192244/159185948-6df98e06-1fab-4e29-be34-d5b83bc25daf.png)
+
 
 
 2. He gets frustrated and decides to report the painting.
