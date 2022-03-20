@@ -37,6 +37,7 @@
 2. He gets frustrated and decides to report the painting.
 3. He taps on the art piece.
 4. Then, he expands the additional functions and chooses the function named "Report".
+
 ![image](https://user-images.githubusercontent.com/57192244/159185993-5041693e-486a-44df-bcf5-9b79d682666d.png)
 
 5. He selects "Copyright Infringement".
