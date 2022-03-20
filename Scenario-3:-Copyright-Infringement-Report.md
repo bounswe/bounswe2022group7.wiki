@@ -46,7 +46,7 @@
 
 4. He selects "Copyright Infringement".
 
-![image](https://user-images.githubusercontent.com/57192244/159186623-5d8963b0-12ca-4981-8b82-b9e5d8a45d7f.png)
+![image](https://user-images.githubusercontent.com/57192244/159186724-8c5ebf85-5134-46b9-afc2-2c5246c5ec37.png)
 
 5. Fills the details about the report. These details include:
 - Name of the original art piece
@@ -54,8 +54,16 @@
 - An external link for the original art piece with details
 - Description of the report
 
-![image](https://user-images.githubusercontent.com/57192244/159186575-09f12105-bccb-4bfd-ba6b-031c5ff14587.png)
+![image](https://user-images.githubusercontent.com/57192244/159186732-69adbced-3eb7-484f-b632-bb47fcee6e98.png)
 
 6. He taps on send and waits for the report to be processed.
+
+![image](https://user-images.githubusercontent.com/57192244/159186740-2ab3cedd-f987-4e36-8dd3-8f05a234d8e2.png)
+
 7. Later on, he gets a notification about the result of his report.
+
+![image](https://user-images.githubusercontent.com/57192244/159186752-3328be12-092e-4fdb-891c-7f252b4992c3.png)
+
 8. He taps on the notification and sees that the art piece that he reported is now removed from the paltform.
+
+![image](https://user-images.githubusercontent.com/57192244/159186765-c0a1b9ab-22e5-4605-bb5f-c1489de52a5c.png)
