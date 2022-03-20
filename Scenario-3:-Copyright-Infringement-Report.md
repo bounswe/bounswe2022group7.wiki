@@ -44,7 +44,7 @@
 
 4. He selects "Copyright Infringement".
 
-![image](https://user-images.githubusercontent.com/57192244/159186567-e732abc8-ca94-47d5-9fb6-e420da891213.png)
+![image](https://user-images.githubusercontent.com/57192244/159186623-5d8963b0-12ca-4981-8b82-b9e5d8a45d7f.png)
 
 5. Fills the details about the report. These details include:
 - Name of the original art piece
