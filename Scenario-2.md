@@ -1,8 +1,22 @@
+### Persona
+-
+
 ### Preconditions
 - He registered 3 months ago.
 - He has been automatically logged in as he is an active user.
 - He is an active user who usually checks for upcoming galleries and is keen on discussing art and art pieces.
 - He usually gets notifications about the recent events based on his following list and previously attended events.
+
+### Acceptance Criteria
+- 1.1.4.2 Registered users shall be able to follow other registered users.
+- 1.1.10.1 The home page of the platform shall highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
+- 1.1.10.2 The home page shall be customized for registered users with upcoming events and artworks by followed users. It should also display some of the content displayed to the guest users.
+- 1.2.1.1 Users shall be able to search an art event according to different features. It shall be possible to search an art gallery/event according to whether it is online or offline, its location, the date and time that it's happening, the artist/curator of it.
+- 1.2.1.3 Users shall be able to search for the art galleries that are close to them.
+- 1.2.4.1 System shall notify the followers of an artist of the artist’s events.
+- 1.2.6.1 System shall provide text editor for discussing and commenting on art items.
+- 1.2.11.1 System should record the location of a user - which is the location of the event - when s/he attends an event s/he has been notified of.
+- 1.2.14.1 System should provide semantic search on text items in 6.2 (including the main body of the discussion posts and titles of the discussions).
 
 ### Scenario
 - Ahmet got notified about a number of events by email, and he decides to visit the website to choose one. He wants to choose an art gallery to go to with a friend this weekend. His friend likes pop art and wants to visit a pop art exhibition.
