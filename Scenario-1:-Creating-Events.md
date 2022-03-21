@@ -52,6 +52,9 @@ He then clicks "Create Event" button on the bottom right of the pop-up. The crea
 ![image](https://user-images.githubusercontent.com/57192244/159349363-49d89aad-e817-42a1-8e7c-00ec77cd1772.png)
 
 - He submits the form.
+
+![image](https://user-images.githubusercontent.com/57192244/159349500-2d907066-969c-4c78-b8e8-ded2b246252e.png)
+
 - The created event shows up on his and his followers' home pages.
 
 **Acceptance Criteria**
