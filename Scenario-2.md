@@ -26,7 +26,18 @@
 ### Scenario
 - Bülent got notified about a number of events by email, and he decides to visit the website to choose one. He wants to choose an art gallery to go to with a friend this weekend. His friend likes pop art and wants to visit a pop art exhibition.
 After opening the website the personalized home page appears. However, since he has been previously attending online galleries, the recommendations on the home page include mostly online galleries. This time Ahmet wants to visit a pop art exhibition as was decided with a friend of his. He uses a search bar to find some pop art galleries.(Enters “pop art physical”)
+
+![image](https://user-images.githubusercontent.com/57192244/159349940-b97f8889-7046-45d3-b1ef-67ec362ab70d.png)
+
 - The search results are based on his current location since the word “physical” was entered, which was interpreted as an offline gallery. So, the first recommendations include the ones in his city and the galleries of the artists he follows. At the same time, at the end of the list there are previews of the discussions on pop art.
+
+![image](https://user-images.githubusercontent.com/57192244/159350083-4425fdaa-f7e5-49a8-9a86-d82388a35eff.png)
+
 - At first he wants to read more about what exactly is pop art, and clicks onto the discussion “What makes pop art unique?”. He carefully reads the most upvoted comments as they appear first. At the same time he upvotes the ones he liked the most.
-- Then he returns to the search results to finally choose the exhibition. He gets interested in one of the exhibitions happening this weekend, and clicks on it to find out more about it. After reading the reviews in the comments section, he clicks on the “Interested” button to bookmark it. This way he will not forget and will be notified one day before the event. 
+
+![image](https://user-images.githubusercontent.com/57192244/159350608-2c3f7897-23e1-464a-969c-16cd7152bb8c.png)
+
+- Then he returns to the search results to finally choose the exhibition. He gets interested in one of the exhibitions happening this weekend, and clicks on it to find out more about it. After reading the reviews in the comments section, he clicks on the “Interested” button to bookmark it. This way he will not forget and will be notified one day before the event.
+
+
 - Then, he proceeds with the payment. After entering all the card details he successfully buys a ticket and gets a confirmation email with the exhibition details.
