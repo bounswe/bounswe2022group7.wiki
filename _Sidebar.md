@@ -38,7 +38,7 @@
 - [Rafet Oğuz Pançuk](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk-(Effort-Tracking))
 
 ### 👥 User Scenarios
-- Scenario 1
+- [Scenario 1: Creating Events](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-1:-User-Scenario-for-Creating-Events)
 - [Scenario 2](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-2)
 - [Scenario 3: Copyright Infringement Report](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-3:-Copyright-Infringement-Report)
 
