@@ -45,7 +45,7 @@ He then clicks "Create Event" button on the bottom right of the pop-up. The crea
 
 - He wants to create an event for his art exhibition. He clicks the "New Event" button.
 
-![image](https://user-images.githubusercontent.com/57192244/159349043-2b99f1e5-d1ad-4aab-a603-2b9cefeddc5f.png)
+![image](https://user-images.githubusercontent.com/57192244/159353891-922d4b3f-9755-4f00-9a8b-49d56de108d1.png)
 
 - He fills in the form in the pop-up window.
 
