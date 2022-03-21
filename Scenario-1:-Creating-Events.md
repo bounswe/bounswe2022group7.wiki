@@ -43,6 +43,8 @@ He then clicks "Create Event" button on the bottom right of the pop-up. The crea
 **Action List**
 - Tan Tenekecioğlu visits the home page.
 - He wants to create an event for his art exhibition. He clicks the "New Event" button.
+![image](https://user-images.githubusercontent.com/57192244/159348863-acf32773-b2fb-4378-84d5-0aed256a1e21.png)
+
 - He fills in the form in the pop-up window.
 - He submits the form.
 - The created event shows up on his and his followers' home pages.
