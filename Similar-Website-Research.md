@@ -21,15 +21,18 @@ Descriptions and points about the websites will be added soon.
 - Includes the following sections:
     - a learning platform where artists can acquire new skills
     - a marketplace where items are sold for a price fixed by the artist
-    - a job platform where artists can find work in art studios
+    - a job page where artists can find work in art studios
     - a blog where artists have discussions and publish updates about their work
-    - a competition platform where artists can compete against each other in competitions with different themes
+    - a competition page where artists can compete against each other in competitions with different themes
 
 ## [Behance](https://www.behance.net)
 Behance is a platform for creative professionals around the world to showcase their own work and to discover the creative work of others through three key features: Search (Discover), Live, and Jobs.
+- Includes a livestream page where artists showcase their work while working on it
+- Includes a job page where recruiters can share open positions and artists can find work
 
 ## [Dribble](https://dribbble.com)
 Dribble is the go-to resource for discovering and connecting with designers and creative talent around the globe.
+- Includes a job page, a page where artists can learn new skills and a page where artists can sell their art for a price they fix
 
 ## [CGSociety](https://cgsociety.org)
 CGSociety is helping people become better artists, informing them of the latest happenings in the global art community, or empowering them with the knowledge and tools you will need to land their next job.
