@@ -57,6 +57,8 @@ He then clicks "Create Event" button on the bottom right of the pop-up. The crea
 
 - The created event shows up on his and his followers' home pages.
 
+![image](https://user-images.githubusercontent.com/57192244/159354639-a940826a-5c8c-4b0c-b15a-d49f5a7b6849.png)
+
 **Acceptance Criteria**
 - Users shall be able to create new events. (1.2.5)
 - Users shall be able to create single-user exhibitions. (1.2.7.2)
