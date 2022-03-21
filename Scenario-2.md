@@ -42,3 +42,5 @@ After opening the website the personalized home page appears. However, since he 
 ![image](https://user-images.githubusercontent.com/57192244/159352279-00459d1b-89fc-4837-89a9-2279c068a411.png)
 
 - Then, he proceeds with the payment. After entering all the card details he successfully buys a ticket and gets a confirmation email with the exhibition details.
+
+![image](https://user-images.githubusercontent.com/57192244/159352655-f98d3f39-d710-4d55-9967-09e6bbfaf5b1.png)
