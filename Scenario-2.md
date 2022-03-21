@@ -39,6 +39,6 @@ After opening the website the personalized home page appears. However, since he 
 
 - Then he returns to the search results to finally choose the exhibition. He gets interested in one of the exhibitions happening this weekend, and clicks on it to find out more about it. After reading the reviews in the comments section, he clicks on the “Interested” button to bookmark it. This way he will not forget and will be notified one day before the event.
 
-![image](https://user-images.githubusercontent.com/57192244/159351988-c52d2bd6-a475-4724-a1d2-42f9ffe6ef39.png)
+![image](https://user-images.githubusercontent.com/57192244/159352279-00459d1b-89fc-4837-89a9-2279c068a411.png)
 
 - Then, he proceeds with the payment. After entering all the card details he successfully buys a ticket and gets a confirmation email with the exhibition details.
