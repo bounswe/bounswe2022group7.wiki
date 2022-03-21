@@ -1,5 +1,10 @@
+## Bülent Onaran
+![](https://mandalinyo.com/wp-content/uploads/2019/06/avrupa-yakasi-bulent-onaran.png)
+
 ### Persona
--
+* Age: 52
+* Job: Unknown
+* Characteristics: Raised with French echole, Art enthusiast
 
 ### Preconditions
 - He registered 3 months ago.
