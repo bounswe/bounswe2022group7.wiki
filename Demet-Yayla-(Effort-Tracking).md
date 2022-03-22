@@ -19,3 +19,12 @@ Here you can find weekly effort reports of "Name Surname"
 | Weekly team meeting|50 mins|Collaboration & Planning| []() | 
 | Preparing an initial version for systems requirements|3 hours 15 mins|Documentation| [#44](https://github.com/bounswe/bounswe2022group7/issues/44) |
 </details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Weekly team meeting|90 mins|Collaboration & Planning| []() | 
+| Creaing a user scenario|2 hours 30 mins|Documentation| [#49](https://github.com/bounswe/bounswe2022group7/issues/49) |
+</details>
