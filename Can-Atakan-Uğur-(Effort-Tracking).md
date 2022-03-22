@@ -39,3 +39,22 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 **Summary:** I mostly made research on the features of well-described requirements and individually studied this topic by both reviewing the slides and looking for implemented examples this week. I contributed to the ideas for our requirements page significantly and created the template for it. Also, completed some parts in the requirements with my current knowledge. I can say that I played a crucial role this week, and both me and my team are keeping track of everything and completing the tasks even before we should.
 
 </details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+|Enriching the home Wiki page| 40 minutes|Documentation|[Details](https://github.com/bounswe/bounswe2022group7/issues/47)|
+|Documenting the scenario of copyright infringement reporting (mobile version)| 1 hour |Documentation|[Details](https://github.com/bounswe/bounswe2022group7/issues/46)|
+|Reviewing the mock-ups for our scenario| 20 minutes|Documentation|The comment for the review can be found [here](https://github.com/bounswe/bounswe2022group7/issues/53#issuecomment-1073667803).|
+|Making research on customer questions and come up with ideas| 1 hour|Documentation|[Details](https://github.com/bounswe/bounswe2022group7/issues/57)|
+|Meeting with my partner on preparing the scenario | 20 minutes | Meeting | |
+|Weekly Meeting #3 | 1 hour 30 minutes | Meeting | |
+
+
+**Total Time:** 4h 50m
+
+**Summary:** This week, I worked on my part of the main assignment. I collaboratively worked with Atilla to deliver the task and checked other parts. Made major changes in our Wiki, and studied customer questions. I am able to track our development, and I am content with my situation in the project.
+
+</details>
