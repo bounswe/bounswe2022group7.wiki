@@ -57,16 +57,16 @@
 
 * 1.1.4.1: Users and artists shall be able to create entries on the discussion forum.
 * 1.1.4.4: Users and artists shall be able to comment on existing entries. This will allow users and artists to discuss art on the discussion forum.
-* 1.1.4.5: Users and artists shall be able to semanticaly search text from the titles and bodies of entries on the forum. [1.2.2.2]
+* 1.1.4.5: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
 
 ### 1.1.5 Exhibitions
 
-* 1.1.5.1: Artists shall be able to arange exhibitions by themselves or collaboratively.
-* 1.1.5.2: Artists shall be able to arange exhibitions online or physically using the platform.
+* 1.1.5.1: Artists shall be able to arrange exhibitions by themselves or collaboratively.
+* 1.1.5.2: Artists shall be able to arrange exhibitions online or physically using the platform.
 * 1.1.5.3: Users shall be able to mark their geographic locations via the platform using geotagging when they are attending a physical exhibition. [1.2.1.6]
 * 1.1.5.4: Artists shall be able to notify their followers about physical exhibitions
 * 1.1.5.5: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location. [1.2.3.1]
-* 1.1.5.6: User shall be able to view physical exhibitions on a map showing their locaiton. [1.2.3.2]
+* 1.1.5.6: User shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
 
 ### 1.1.6 Copyright
 
