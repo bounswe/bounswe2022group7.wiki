@@ -11,6 +11,7 @@
 **Goals**
 - Wants to create his first exhibition
 - Wants his followers to see the event on the platform
+- Wants to interact with other art enthusiasts who share similar interests
 - Wants to make money with art by reaching greater masses
 
 **Preconditions**
