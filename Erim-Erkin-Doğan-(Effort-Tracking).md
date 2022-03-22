@@ -21,3 +21,12 @@ Here you can find weekly effort reports of Erim Erkin Doğan
 | Migrating and adding new effort tracking data to a [new page](https://github.com/bounswe/bounswe2022group7/wiki/Erim-Erkin-Do%C4%9Fan-(Effort-Tracking)) | 15 minutes| Documentation | - | 
 | [Team meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%232) on Zoom | 50 minutes | Meeting | - |
 </details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| [Team meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%233) on Zoom | 90 minutes | Meeting | - |
+| Creating mockups for scenarios | 6 hours 15 minutes | Documentation | [#52](https://github.com/bounswe/bounswe2022group7/issues/52)
+</details>
