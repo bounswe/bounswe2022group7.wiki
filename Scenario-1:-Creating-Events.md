@@ -3,7 +3,7 @@
 **Persona**
 - Tan Tenekecioğlu
 - 39 years old
-- Media and visual studies graduate
+- Media and visual arts graduate
 - Currently works in his workshop
 - Likes to interact with other art enthusiasts
 - Influenced by Monet and Impressionism
