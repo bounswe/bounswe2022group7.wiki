@@ -39,7 +39,7 @@ Mr. Tan Tenekecioğlu logs in to our platform two weeks before his exhibition. S
 - Entrance Fee: 99.99₺ / day
 - Dress code: All white outfit
 
-He then clicks "Create Event" button on the bottom right of the pop-up. A "Success" pop-up notifies the user that his event is successfully created. The created event shows up on his and his followers' home pages.
+He then clicks "Create Event" button on the bottom right of the pop-up. A "Success" pop-up notifies the user that his event is successfully created. The created event shows up on his and his followers' home pages. His followers also get notified about the new event.
 
 **Action List**
 - Tan Tenekecioğlu visits the home page.
@@ -71,4 +71,4 @@ He then clicks "Create Event" button on the bottom right of the pop-up. A "Succe
 - Users shall be able to look for art galleries in the map. (1.2.1.2)
 - Users shall be able to search for the art galleries that are close to them. (1.2.1.3)
 - Users shall be able to view all art galleries that are curated by a specific artist. (1.2.1.4)
-- Users shall be able to search for the art galleries that their friends or the users that they follow are attending. (1.2.1.5)![Tan Tenekecioğlu]
+- Users shall be able to search for the art galleries that their friends or the users they follow are attending. (1.2.1.5)
