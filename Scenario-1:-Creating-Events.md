@@ -46,21 +46,26 @@ He then clicks "Create Event" button on the bottom right of the pop-up. A "Succe
 
 - He wants to create an event for his art exhibition. He clicks the "New Event" button.
 
-![image](https://user-images.githubusercontent.com/57192244/159353891-922d4b3f-9755-4f00-9a8b-49d56de108d1.png)
+![image](https://user-images.githubusercontent.com/26660856/159450860-e29954e3-2db0-48d2-9fac-443bc9590396.png)
+
 
 - He fills in the form in the pop-up window.
 
-![image](https://user-images.githubusercontent.com/57192244/159349363-49d89aad-e817-42a1-8e7c-00ec77cd1772.png)
+![image](https://user-images.githubusercontent.com/26660856/159452020-7c17754a-e8b0-4f30-938f-25d2d2a9b953.png)
 
-- He submits the form.
 
-![image](https://user-images.githubusercontent.com/57192244/159349500-2d907066-969c-4c78-b8e8-ded2b246252e.png)
+- He submits the form by clicking on "Create Event".
+
+![image](https://user-images.githubusercontent.com/26660856/159452795-ee1ec315-8ed1-4fed-bdab-b7525f9f1d28.png)
+
 
 - The event page for the event he just created comes before him.
 - After inspecting the details of his event, he goes to the home page.
 - He sees the event on the home page.
 
-![image](https://user-images.githubusercontent.com/57192244/159354639-a940826a-5c8c-4b0c-b15a-d49f5a7b6849.png)
+![image](https://user-images.githubusercontent.com/26660856/159450541-59c89069-e280-4dd5-b7f2-ae35662088ff.png)
+
+
 
 **Acceptance Criteria**
 - Users shall be able to create new events. (1.2.5)
