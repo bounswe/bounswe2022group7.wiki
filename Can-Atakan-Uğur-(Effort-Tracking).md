@@ -48,7 +48,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 |Enriching the home Wiki page| 40 minutes|Documentation|[Details](https://github.com/bounswe/bounswe2022group7/issues/47)|
 |Documenting the scenario of copyright infringement reporting (mobile version)| 1 hour |Documentation|[Details](https://github.com/bounswe/bounswe2022group7/issues/46)|
 |Reviewing the mock-ups for our scenario| 20 minutes|Documentation|The comment for the review can be found [here](https://github.com/bounswe/bounswe2022group7/issues/53#issuecomment-1073667803).|
-|Making research on customer questions and come up with ideas| 1 hour|Documentation|[Details](https://github.com/bounswe/bounswe2022group7/issues/57)|
+|Making research on customer questions and coming up with ideas | 1 hour|Research|[Details](https://github.com/bounswe/bounswe2022group7/issues/57)|
 |Meeting with my partner on preparing the scenario | 20 minutes | Meeting | |
 |Weekly Meeting #3 | 1 hour 30 minutes | Meeting | |
 
