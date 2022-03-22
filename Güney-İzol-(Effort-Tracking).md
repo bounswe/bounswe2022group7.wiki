@@ -18,3 +18,13 @@ This week I got familiar with git and GitHub. I also created our Slack workspace
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
 | Team meeting | 50 minutes | Collaboration & Planning |
+| Coming up with some requirement ideas | 2 hours | Documentation & Design |
+</details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| [User Scenario](https://github.com/bounswe/bounswe2022group7/issues/49) for creating events | 4 hours | Documentation & Design |
+</details>
