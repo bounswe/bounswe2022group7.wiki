@@ -56,7 +56,9 @@ He then clicks "Create Event" button on the bottom right of the pop-up. A "Succe
 
 ![image](https://user-images.githubusercontent.com/57192244/159349500-2d907066-969c-4c78-b8e8-ded2b246252e.png)
 
-- The created event shows up on his and his followers' home pages.
+- The event page for the event he just created comes before him.
+- After inspecting the details of his event, he goes to the home page.
+- He sees the event on the home page.
 
 ![image](https://user-images.githubusercontent.com/57192244/159354639-a940826a-5c8c-4b0c-b15a-d49f5a7b6849.png)
 
