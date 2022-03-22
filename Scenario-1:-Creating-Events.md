@@ -38,7 +38,7 @@ Mr. Tan Tenekecioğlu logs in to our platform two weeks before his exhibition. S
 - Entrance Fee: 99.99₺ / day
 - Dress code: All white outfit
 
-He then clicks "Create Event" button on the bottom right of the pop-up. The created event shows up on his and his followers' home pages.
+He then clicks "Create Event" button on the bottom right of the pop-up. A "Success" pop-up notifies the user that his event is successfully created. The created event shows up on his and his followers' home pages.
 
 **Action List**
 - Tan Tenekecioğlu visits the home page.
