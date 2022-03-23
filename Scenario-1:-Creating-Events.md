@@ -21,7 +21,7 @@
 
 **User Story**
 <p>
-After graduating from Mimar Sinan Fine Arts University, Mr. Tenekecioğlu decides to pursue a career on painting. He wants to meet and interact with other art enthusiasts. Moreover, due to the ongoing pandemic, he has had difficulties attracting and reaching people by old-school leaflets. He also could not easily engage with as many people as he would like to who are truly interested in the kind of work that he does. As a result he signed in to our platform to keep up with the other art lovers and overcome those aforementioned problems.
+After graduating from Mimar Sinan Fine Arts University, Mr. Tenekecioğlu decides to pursue a career on painting. He wants to meet and interact with other art enthusiasts. Moreover, due to the ongoing pandemic, he has had difficulties attracting and reaching people by old-school leaflets. He also could not easily engage with as many people as he would like to who are truly interested in the kind of work that he does. As a result he signed up to our platform to keep up with the other art lovers and overcome those aforementioned problems.
 </p>
 
 **Scenario**
