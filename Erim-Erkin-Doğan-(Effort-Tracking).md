@@ -4,7 +4,7 @@ Here you can find weekly effort reports of Erim Erkin Doğan
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| Updating [README file]() | 15 minutes | Documentation| [#7](https://github.com/bounswe/bounswe2022group7/issues/7) |
+| Updating [README file](https://github.com/bounswe/bounswe2022group7/commit/7b5b7ee1b7a344bbdf835ffad587f03f8cf8fd81) | 15 minutes | Documentation| [#7](https://github.com/bounswe/bounswe2022group7/issues/7) |
 | Creating personal wiki [page](https://github.com/bounswe/bounswe2022group7/wiki/Erim-Erkin-Do%C4%9Fan) | 15 minutes | Documentation | [#24](https://github.com/bounswe/bounswe2022group7/issues/24)
 | Researching [interesting GitHub repositories](https://github.com/bounswe/bounswe2022group7/wiki/Repository-Research#opencv-erim-erkin-do%C4%9Fan) | 1 hour | Research | [#30](https://github.com/bounswe/bounswe2022group7/issues/30) |
 | Researching about git/GitHub | 30 minutes | Research | -
