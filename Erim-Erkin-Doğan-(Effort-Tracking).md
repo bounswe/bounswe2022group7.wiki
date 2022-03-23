@@ -20,6 +20,7 @@ Here you can find weekly effort reports of Erim Erkin Doğan
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Migrating and adding new effort tracking data to a [new page](https://github.com/bounswe/bounswe2022group7/wiki/Erim-Erkin-Do%C4%9Fan-(Effort-Tracking)) | 15 minutes| Documentation | - | 
 | [Team meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%232) on Zoom | 50 minutes | Meeting | - |
+| Reviewing requirements draft | 30 minutes | Documentation | - |
 </details>
 
 <details>
