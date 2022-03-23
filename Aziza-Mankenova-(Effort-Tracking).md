@@ -26,3 +26,17 @@ As a result of the first week, I got to know all the members of the team. I lear
 
 This week we have worked on requirements for our project. I have mainly worked on non-functional requirements after doing some research.  
 </details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attend a meeting with a subgroup to work on a scenario of semantic search and discussion, come up with some customer questions together|1 hour 30 mins| Communication| [#50](https://github.com/bounswe/bounswe2022group7/issues/50) | 
+| Document the scenario, and preconditions for semantic search and discussion|1 hour|Documentation| [#50](https://github.com/bounswe/bounswe2022group7/issues/50) | 
+| Attend weekly meeting |1 hour 30 mins|Communication| -| 
+| Document weekly efforts for this week |10 mins|Documentation| -|
+| Document the meeting notes as a note-taker for this week| 40 mins | Documentation| - |
+
+This week we have collaboratively worked on scenarios and mock-ups.
+</details>
