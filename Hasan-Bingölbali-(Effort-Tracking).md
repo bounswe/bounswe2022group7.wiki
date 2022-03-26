@@ -20,7 +20,7 @@ Here you can find weekly effort reports of Hasan Bingölbali
 </details>
 
 
-<details
+<details>
 <summary><strong>Week 3</strong></summary>
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
