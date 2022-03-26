@@ -20,8 +20,8 @@ Here you can find weekly effort reports of Hasan Bingölbali
 </details>
 
 
+<details
 <summary><strong>Week 3</strong></summary>
-
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Attend a meeting with a subgroup for scenario of semantic search and discussion, decided customer questions|1 hour 30 mins| Communication| [#50](https://github.com/bounswe/bounswe2022group7/issues/50) | 
