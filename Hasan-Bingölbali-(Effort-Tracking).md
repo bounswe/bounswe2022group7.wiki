@@ -18,3 +18,14 @@ Here you can find weekly effort reports of Hasan Bingölbali
 | Meeting on the system requirements|180 mins|Communication| [#40](https://github.com/bounswe/bounswe2022group7/issues/40) |
 | Documenting system requirements |40 mins|Documentation| [#44](https://github.com/bounswe/bounswe2022group7/issues/44) |
 </details>
+
+
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attend a meeting with a subgroup for scenario of semantic search and discussion, decided customer questions|1 hour 30 mins| Communication| [#50](https://github.com/bounswe/bounswe2022group7/issues/50) | 
+| Documented the scenario and user profile|1 hour|Documentation| [#50](https://github.com/bounswe/bounswe2022group7/issues/50) | 
+| Attend [weekly meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%233) |1 hour 30 mins|Communication| -| 
+This week we have worked on creating comprehensive senarios and their visualization.
+</details>
