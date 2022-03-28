@@ -1,4 +1,4 @@
-# Project Description Analysis and Questions
+# Project Analysis and Relevant Questions
 
 ## Paragraph 1
 With the pandemic, virtual museums, and art galleries have become prevalent worldwide. People can partake in cultural activities by virtually visiting such places.
