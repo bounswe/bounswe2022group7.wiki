@@ -1,5 +1,4 @@
 ### 🏡 [Home](https://github.com/bounswe/bounswe2022group7/wiki)
-### 📞 [Communication Plan](https://github.com/bounswe/bounswe2022group7/wiki/Communication-Plan)
 
 ### 📝 Meeting Notes
 
@@ -57,3 +56,5 @@
 - [Meeting Note Template](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Note-Template)
 - [Weekly Effort Reports Template](https://github.com/bounswe/bounswe2022group7/wiki/Weekly-Effort-Reports-Template)
 - [Requirements Draft](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft))
+
+### 📞 [Communication Plan](https://github.com/bounswe/bounswe2022group7/wiki/Communication-Plan)
