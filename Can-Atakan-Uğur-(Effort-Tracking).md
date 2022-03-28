@@ -13,7 +13,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 |Reviewing the material about Git  | 30 minutes | Research | |
 |Reviewing the README file | 5 minutes | Documentation |[Details](https://github.com/bounswe/bounswe2022group7/issues/7#issuecomment-1059919275) |
 |Weekly Meeting #1 | 40 minutes | Meeting | |
-|Taking notes during the meeting | - | Planning | I was the note taker in this meeting. It does not take extra time |
+|Taking notes during the meeting | - | Planning | I was the note taker in this meeting. It does not take extra time. |
 |Preparing the meeting notes for Meeting #1 | 30 minutes | Documentation |[Details](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%231) |
 
 **Total Time:** 4h 15m
@@ -56,5 +56,24 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 **Total Time:** 4h 50m
 
 **Summary:** This week, I worked on my part of the main assignment. I collaboratively worked with Atilla to deliver the task and checked other parts. Made major changes in our Wiki, and studied customer questions. I am able to track our development, and I am content with my situation in the project.
+
+</details>
+
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+|Continue reviewing and working on customer questions| 30 minutes|Research|[Details](https://github.com/bounswe/bounswe2022group7/issues/57)|
+|Participate in the customer meeting during the PS hours| 2 hours |Meeting|We also reviewed our questions until it was our team's turn to start the interview.|
+|Taking notes during the customer meeting | - | Planning |I was the note taker in the customer meeting. It does not take extra time.|
+|Editing and uploading the Project Analysis and Possible Customer Questions document mainly prepared by Cahid Arda Öz | 30 minutes | Documentation |[Document](https://github.com/bounswe/bounswe2022group7/issues/57)|
+|Preparing the Customer Meeting Report| 2 hours 30 minutes | Documentation | Created the report using the quick notes that I took during the customer meeting. Tried to be consistent with our requirements and the customer's demands. The issue including the report can be found [here](https://github.com/bounswe/bounswe2022group7/issues/59). The report itself can be found [here](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report).|
+
+
+**Total Time:** 5h 30m
+
+**Summary:** In general, Week 4 was mostly about the longly awaited customer meeting. I kept working on the questions and how to improve them at the beginning. I actively attended to the meeting, posed our team's questions from time to time, took notes of the key points. I also prepared the report of the meeting using my quick notes. I can briefly conclude that I had significant responsibilities on our development this week.
 
 </details>
