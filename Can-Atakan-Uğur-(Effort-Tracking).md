@@ -2,6 +2,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 <details>
 <summary><strong>Week 1</strong></summary>
+<br/>
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
@@ -24,6 +25,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 <details>
 <summary><strong>Week 2</strong></summary>
+<br/>
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
@@ -42,6 +44,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 <details>
 <summary><strong>Week 3</strong></summary>
+<br/>
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
@@ -62,6 +65,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 <details>
 <summary><strong>Week 4</strong></summary>
+<br/>
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
