@@ -37,10 +37,13 @@
 - [Musa Şimşek](https://github.com/bounswe/bounswe2022group7/wiki/Musa-%C5%9Eim%C5%9Fek-(Effort-Tracking))
 - [Rafet Oğuz Pançuk](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk-(Effort-Tracking))
 
-### 👥 User Scenarios
+### 👥 User Scenarios & Mockups
 - [Scenario 1: Creating Events](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-1:-Creating-Events)
 - [Scenario 2](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-2)
 - [Scenario 3: Copyright Infringement Report](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-3:-Copyright-Infringement-Report)
+
+### 🙋❓ Customer Meeting
+- [Project Analysis and Possible Customer Questions](https://github.com/bounswe/bounswe2022group7/wiki/Project-Analysis-and-Possible-Customer-Questions)
 
 ### 📚 Research
 
