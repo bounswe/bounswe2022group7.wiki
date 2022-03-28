@@ -44,7 +44,7 @@
 
 ### 🙋❓ Customer Meeting
 - [Project Analysis and Possible Customer Questions](https://github.com/bounswe/bounswe2022group7/wiki/Project-Analysis-and-Possible-Customer-Questions)
-[Customer Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Notes)
+- [Customer Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Notes)
 
 ### 📚 Research
 
