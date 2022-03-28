@@ -37,3 +37,6 @@ Note Taker: Can Atakan Uğur
 - The points can be used as a criterion for organizing exhibitions, offering pieces of arts, even bidding. For instance, some users with a score that is lower than a certain number cannot use some particular functions of the platforms.
 - This feature **can also be implemented internally**. In other words, the levels and the points of the users may not be visible to the users depending on our choice.
 
+> Q4: What does it mean to comment or share? Do we not consider entries or replies in the discussion forum as interaction, do we only consider interaction with art items? What does it mean to share something? Share it with followers? Do users have a feed where they see art shared and published by the people they follow?
+
+...
