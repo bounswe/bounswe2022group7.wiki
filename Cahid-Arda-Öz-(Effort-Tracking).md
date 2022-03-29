@@ -8,7 +8,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Creating and assigning first issues to all team members | 40 minutes | Planning | [#5](https://github.com/bounswe/bounswe2022group7/issues/5) |
 | Aranging a timeslot for our first meeting with a poll	| 20 minutes | Planningn | - |
 | Preparing the Wiki by creating the pages required for the assignment of week 1 and preparing the sidebar | 20 minutes | Documentation | [#10](https://github.com/bounswe/bounswe2022group7/issues/10) |
-| Team Meeting | 40 minutes | Meeting | - |
+| Team Meeting #1 | 40 minutes | Meeting | - |
 
 </details>
 
@@ -19,7 +19,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Preparing the Wiki sidebar for seperate personal effort tracking pages, creating my own page for personal effort tracking, writing and issue for other team members to create their own | 40 minutes | Documentation | [#41](https://github.com/bounswe/bounswe2022group7/issues/41) |
 | Review requirements pages from the past years. Working on the [Non-functional requirements](https://docs.google.com/document/d/1NGibMXZMf8aAyCiVXT8a_oKjVlsaaZQ-He6By9bBtlc/edit) for our project. Transfering these requirements to our [requirements page draft](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) | 40 minutes | Research | [#43](https://github.com/bounswe/bounswe2022group7/issues/43) |
-| Team Meeting | 50 minutes | Meeting | - |
+| Team Meeting #2 | 50 minutes | Meeting | - |
 </details>
 
 <details>
@@ -28,6 +28,14 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Adding a [page](https://github.com/bounswe/bounswe2022group7/wiki/Similar-Website-Research) to wiki about websites similar to our project | 30 minutes | Research | [#45](https://github.com/bounswe/bounswe2022group7/issues/45) |
-| Reviewing and updating the [requirements draft](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) page on our wiki. I reviewed the items we had, looked for contradictions and missing items. I then went over the project description to add new items to our requirements list. I also tried to make the requiremnts comply with the format described in the lecture. | 210 minutes | Documentation | [#48](https://github.com/bounswe/bounswe2022group7/issues/48) | 
-| Team Meeting | 110 minutes | Meeting | - |
+| Reviewing and updating the [requirements draft](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) page on our wiki. I reviewed the items we had, looked for contradictions and missing items. I then went over the project description, prepared [a report](https://github.com/bounswe/bounswe2022group7/wiki/Project-Analysis-and-Possible-Customer-Questions) and added new items to our requirements list. I also tried to make the requiremnts comply with the format described in the lecture. | 210 minutes | Documentation | [#48](https://github.com/bounswe/bounswe2022group7/issues/48) | 
+| Team Meeting #3 | 110 minutes | Meeting | - |
+</details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended the customer meeting. Asked the [questions prepared in the previous week](https://github.com/bounswe/bounswe2022group7/wiki/Project-Analysis-and-Possible-Customer-Questions) to the customer. Later on, a [report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report) was produced from the customer meeting by my team mates. | 130 minutes | Meeting | - |
 </details>
