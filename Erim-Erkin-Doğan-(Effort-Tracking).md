@@ -31,3 +31,11 @@ Here you can find weekly effort reports of Erim Erkin Doğan
 | [Team meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%233) on Zoom | 90 minutes | Meeting | - |
 | Creating mockups for scenarios | 6 hours 15 minutes | Documentation | [#52](https://github.com/bounswe/bounswe2022group7/issues/52)
 </details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended to customer meeting scheduled at PS session. Previously prepared [questions](https://github.com/bounswe/bounswe2022group7/wiki/Project-Analysis-and-Possible-Customer-Questions) by my groupmates were asked | 120 minutes | Meeting | - |
+</details>
