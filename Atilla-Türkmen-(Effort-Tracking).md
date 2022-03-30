@@ -18,3 +18,13 @@ Here you can find weekly effort reports of Atilla Türkmen
 |Team meeting|50 mins|Meeting|-| 
 |Moving time tracking table to new page|15 mins|Documentation|-| 
 </details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Added acceptance criteria to the scenario of copyright infringement|20 mins|Documentation|https://github.com/bounswe/bounswe2022group7/issues/46| 
+|Reviewing mock-ups and scenario|25 mins|Documentation|-| 
+|Meeting with my partner on preparing the scenario|20 mins|Meeting|-| 
+</details>
