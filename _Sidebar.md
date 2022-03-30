@@ -38,7 +38,7 @@
 
 ### 👥 User Scenarios & Mockups
 - [Scenario 1: Creating Events](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-1:-Creating-Events)
-- [Scenario 2](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-2)
+- [Scenario 2: Semantic Search and Discussion](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-2)
 - [Scenario 3: Copyright Infringement Report](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-3:-Copyright-Infringement-Report)
 
 ### 🙋❓ Customer Meeting
