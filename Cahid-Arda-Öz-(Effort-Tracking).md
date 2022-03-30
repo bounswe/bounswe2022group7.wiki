@@ -39,3 +39,14 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Attended the customer meeting. Asked the [questions prepared in the previous week](https://github.com/bounswe/bounswe2022group7/wiki/Project-Analysis-and-Possible-Customer-Questions) to the customer. Later on, a [report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report) was produced from the customer meeting by my team mates. | 130 minutes | Meeting | - |
 </details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended PS | 40 minutes | Meeting | - |
+| Team Meeting #4 | 50 minutes | Meeting | - |
+| Created Lucidchart documents for Use Case Diagram, Class Diagram and Sequence Diagrams and shared the links with the team | 20 minutes | Organization | [#60](https://github.com/bounswe/bounswe2022group7/issues/60) |
+</details>
+
