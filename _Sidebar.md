@@ -5,6 +5,7 @@
 - [Meeting Notes #1](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%231)
 - [Meeting Notes #2](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%232)
 - [Meeting Notes #3](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%233)
+- [Meeting Notes #4](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234)
 
 ### 🧑‍💻 Team Members
 
