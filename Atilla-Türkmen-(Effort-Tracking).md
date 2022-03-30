@@ -24,7 +24,7 @@ Here you can find weekly effort reports of Atilla Türkmen
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-|Added acceptance criteria to the scenario of copyright infringement|20 mins|Documentation|https://github.com/bounswe/bounswe2022group7/issues/46| 
+|Added acceptance criteria to the scenario of copyright infringement|20 mins|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/46)| 
 |Reviewing mock-ups and scenario|25 mins|Documentation|-| 
 |Meeting with my partner on preparing the scenario|20 mins|Meeting|-| 
 </details>
