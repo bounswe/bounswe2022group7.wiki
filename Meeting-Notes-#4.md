@@ -36,10 +36,10 @@ Note Taker: Can Atakan Uğur
 ## Discussions
 - After a discussion in PS today, we decided to divide the work in such a way that each member can contribute actively to the every aspect of a task. 
 - Therefore, we decided everyone to update a part of the requirements according to a question in the customer meeting.
-- There were 9 questions that we mostly talked about in the customer meeting, so we concluded that the requirements shall be altered according to these answers.
+- There were 9 questions that we mostly talked about in the customer meeting, so we concluded that the requirements shall be altered according to these answers. **The questions and the responses can be found [in the report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report).**
 - In addition to 9 questions, one should format the requirements file (adding the links, correcting the English and saying, etc.), one should complete the glossary part and one person should update the acceptance criteria in the scenarios yielding 12 different tasks. **Cahid Arda Öz** wanted to work on the acceptance criteria in the scenarios. All the other assignees are determined alphabetically by **Can Atakan Uğur**.
 - Since the mock-ups should also be updated after the new requirements and according to the feedback by the TA, it was decided that people who created the mock-ups shall update them also. People who worked on the relevant scenarios can be the reviewers for the change.
-- We decided to use [Lucidchart](https://www.lucidchart.com/pages/) for preparing the diagrams. Cahid Arda Öz is assigned for registering in the platform and creating the document that we will work on so that we can start working on it collaboratively before our next meeting.
+- We decided to use [Lucidchart](https://www.lucidchart.com/pages/) for preparing the diagrams. **Cahid Arda Öz** is assigned for registering in the platform and creating the document that we will work on so that we can start working on it collaboratively before our next meeting.
 - It was decided that we should finish our tasks by Friday 20:00, which is the date and time of our next meeting in which we will focus on the use case diagram.
 
 ## Action Items
