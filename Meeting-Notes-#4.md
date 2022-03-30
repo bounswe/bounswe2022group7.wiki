@@ -61,8 +61,9 @@ Note Taker: Can Atakan Uğur
 | Update the mock-ups, according to the TA's feedback and the updated Requirements | Erim Erkin Doğan, Musa Şimşek, Mehmet Emin İpekdal* | 01/04/2022, 19:59 |
 | Register on Lucidchart and create the collaborative document for the diagrams | Cahid Arda Öz | 01/04/2022, 19:59 |
 
+*The updated mock-ups shall be reviewed by the members who worked on the relevant scenario.
+
 ## Additional Notes
-- *The updated mock-ups shall be reviewed by the members who worked on the relevant scenario.
 - The next meeting is scheduled at **01/04/2022, 20:00** i.e. on this Friday. Everyone is expected to complete their task before the extra meeting.
 - In the next meeting, we will finalize the Requirements and plan how to proceed with the Use Case Diagram.
 - Please document your work in your personal issues while working on the requirements so that the reviewer can easily monitor your alterations.
