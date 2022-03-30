@@ -48,15 +48,15 @@ Note Taker: Can Atakan Uğur
 | -------- | ------------ | ---------------- |
 | Format the Requirements document by arranging the Table of Contents and enhancing the language of the document | Ali Can Milani, Cahid Arda Öz (reviewer) | 01/04/2022, 19:59 |
 | Complete the Glossary part in the Requirements document | Atilla Türkmen, Rafet Oğuz Pançuk (reviewer) | 01/04/2022, 19:59 |
-| Update the requirement elements relevant to the customer's answer for Q1 | Aziza Mankenova, Musa Şimşek (reviewer) | 01/04/2022, 19:59 |
-| Update the requirement elements relevant to the customer's answer for Q2 | Can Atakan Uğur, Mehmet Emin İpekdal (reviewer) | 01/04/2022, 19:59 |
-| Update the requirement elements relevant to the customer's answer for Q3 | Demet Yayla, Hasan Bingölbali (reviewer) | 01/04/2022, 19:59 |
-| Update the requirement elements relevant to the customer's answer for Q4 | Erim Erkin Doğan, Güney İzol (reviewer) | 01/04/2022, 19:59 |
-| Update the requirement elements relevant to the customer's answer for Q5 | Güney İzol, Ali Can Milani (reviewer) | 01/04/2022, 19:59 |
-| Update the requirement elements relevant to the customer's answer for Q6 | Hasan Bingölbali, Atilla Türkmen (reviewer) | 01/04/2022, 19:59 |
-| Update the requirement elements relevant to the customer's answer for Q7 | Mehmet Emin İpekdal, Aziza Mankenova (reviewer) | 01/04/2022, 19:59 |
-| Update the requirement elements relevant to the customer's answer for Q8 | Musa Şimşek, Can Atakan Uğur (reviewer) | 01/04/2022, 19:59 |
-| Update the requirement elements relevant to the customer's answer for Q9 | Rafet Oğuz Pançuk, Demet Yayla (reviewer) | 01/04/2022, 19:59 |
+| Update the requirement elements related to the customer's answer for Q1 | Aziza Mankenova, Musa Şimşek (reviewer) | 01/04/2022, 19:59 |
+| Update the requirement elements related to the customer's answer for Q2 | Can Atakan Uğur, Mehmet Emin İpekdal (reviewer) | 01/04/2022, 19:59 |
+| Update the requirement elements related to the customer's answer for Q3 | Demet Yayla, Hasan Bingölbali (reviewer) | 01/04/2022, 19:59 |
+| Update the requirement elements related to the customer's answer for Q4 | Erim Erkin Doğan, Güney İzol (reviewer) | 01/04/2022, 19:59 |
+| Update the requirement elements related to the customer's answer for Q5 | Güney İzol, Ali Can Milani (reviewer) | 01/04/2022, 19:59 |
+| Update the requirement elements related to the customer's answer for Q6 | Hasan Bingölbali, Atilla Türkmen (reviewer) | 01/04/2022, 19:59 |
+| Update the requirement elements related to the customer's answer for Q7 | Mehmet Emin İpekdal, Aziza Mankenova (reviewer) | 01/04/2022, 19:59 |
+| Update the requirement elements related to the customer's answer for Q8 | Musa Şimşek, Can Atakan Uğur (reviewer) | 01/04/2022, 19:59 |
+| Update the requirement elements related to the customer's answer for Q9 | Rafet Oğuz Pançuk, Demet Yayla (reviewer) | 01/04/2022, 19:59 |
 | Update the acceptance criteria part in the scenarios according to the new Requirements| Cahid Arda Öz, Erim Erkin Doğan (reviewer) | 01/04/2022, 19:59 |
 | Update the mock-ups, according to the TA's feedback and the updated Requirements | Erim Erkin Doğan, Musa Şimşek, Mehmet Emin İpekdal* | 01/04/2022, 19:59 |
 | Register on Lucidchart and create the collaborative document for the diagrams | Cahid Arda Öz | 01/04/2022, 19:59 |
