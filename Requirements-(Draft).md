@@ -80,6 +80,7 @@
 ### 1.1.8 Bidding
 
 * 1.1.8.1: Artists shall be able to sell their copyrighted art items with a bidding system.
+   * 1.1.8.1.1: If an artist accepts an offer given, s/he can put a deadline for the owner of the winning offer to complete the payment so that the artist can prevent fake bids, bid rigging etc. 
 * 1.1.8.2: Users and artists shall be able to bid for art items on the bidding system.
 
 ### 1.1.9 Home Page
@@ -117,6 +118,9 @@
 * 1.2.5.1: When a user or an artist applies to be verified, system shall be able to verify their account based on artistic values [1.1.7.1] *(Needs clarification: what are artistic values)*
 
 ### 1.2.6 Bidding
+* 1.2.6.1: System shall provide a fair deadline mechanism for the completion of the money transfer of winning offers.
+    * 1.2.6.1.1: After the auction, system should make artist and client agree on the deadline of the transfer.
+    * 1.2.6.1.2: System shall punish the bidder if s/he does not complete the payment until deadline.
 
 ### 1.2.7 Recommendation
 
