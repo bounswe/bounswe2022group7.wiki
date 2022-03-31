@@ -19,3 +19,14 @@ Here you can find weekly effort reports of Musa Şimşek
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 |analysis on system requirements with the other assignees |150 mins | documentation| |
+
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|team meeting on Zoom |90 mins |meeting |- |
+|preparing scenario mockups |315 mins |documentation |[#52](https://github.com/bounswe/bounswe2022group7/issues/52)
+
+</details>
