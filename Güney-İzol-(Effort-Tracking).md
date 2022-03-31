@@ -38,7 +38,7 @@ This week I got familiar with git and GitHub. I also created our Slack workspace
 </details>
 
 <details>
-<summary><strong>Week 4</strong></summary>
+<summary><strong>Week 5</strong></summary>
 
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
