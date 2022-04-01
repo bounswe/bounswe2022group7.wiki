@@ -109,6 +109,16 @@
 * 1.1.9.1: The home page shall highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
 * 1.1.9.2: The home page shall be customized for registered users with upcoming events and artworks by followed users. It should also display some of the content displayed to the guest users. *(Needs clarification: Customer should define what happens when a user follows an artist)*
 
+### 1.1.9 Reporting and Blocking
+* 1.1.9.1 Users shall be able to block any other user as they would like.
+* 1.1.9.2 Users shall be able to unblock the users that they have previously blocked as they would like.
+* 1.1.9.3 Users shall be able to report an art work, an artist, a regular user, or an online or offline exhibition.
+    * 1.1.9.3.1 Users shall be able to report the art works that are inappropriate (e.g. including violence, explicit images, etc.) or the 
+    users being involved in such activities.
+    * 1.1.9.3.2 Users shall also be able to report the events (e.g. online galleries, or offline exhibitions) if they are inappropriate.
+    * 1.1.9.3.3 Users shall be able to report the art works and the artists for copyright infringement by filling the details about the original art work.
+    * 1.1.9.3.4 Malicious reports might cause the reporting user to get punished.
+
 ## 1.2 System Requirements
 
 ### 1.2.1 Registered User/Artist Data
