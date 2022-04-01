@@ -5,15 +5,15 @@
     * 1.1.1. Sign Up
     * 1.1.2. Sign In
     * 1.1.3. Guest Users
-    * 1.1.4. Discussion Forum
+    * 1.1.4. Discussions
     * 1.1.5. Exhibitions
-    * 1.1.6. Copyrgiht
+    * 1.1.6. Copyright
     * 1.1.7. Account Verification
     * 1.1.8. Bidding
     * 1.1.9. Home Page
   * 1.2. System Requirements
     * 1.2.1. Registered User/Artist Data
-    * 1.2.2. Discussion Forum
+    * 1.2.2. Discussions
     * 1.2.3. Exhibitions
     * 1.2.4. Copyright
     * 1.2.5. Account Verification
@@ -72,9 +72,11 @@
 ### 1.1.3. Guest Users
 * 1.1.3.1: Guest Users (A user who has not signed in) shall only be able to view items on the page. They can not use any other feature.
 
-### 1.1.4 Discussion Forum
+### 1.1.4 Discussions
 
-* 1.1.4.1: Users and artists shall be able to create entries on the discussion forum.
+* 1.1.4.1: Registered users and artists shall be able to create entries on the discussion forum.
+* 1.1.4.2: Discussions shall be readable by "all/registred" users. (This needs to be decided)
+* 1.1.4.3: Comments made by regisered users and artists shall be visible in their profiles. _(This is optional)_
 * 1.1.4.4: Users and artists shall be able to comment on existing entries. This will allow users and artists to discuss art on the discussion forum.
 * 1.1.4.5: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
 
@@ -112,13 +114,15 @@
 ### 1.2.1 Registered User/Artist Data
 
 * 1.2.1.1: System shall keep track of the artists followed by the user or artist.
-* 1.2.1.2: System shall keep track of the *number of comments and number of shares* on the platform and calculate and **interaction level**.
+* 1.2.1.2: System shall track certain activities and calculate **interaction level**. 
+    * 1.2.1.2.1: Comments under exhibitions, online galleries, collections or pieces of art shall be tracked.
+    * 1.2.1.2.2: Posts about exhibitions, online galleries, collections or pieces of art shall be tracked.(Shares)
 * 1.2.1.3: System shall keep track of *number of followers, number of copyrighted items and number of art exhibitions*. Using these data, system shall calculate a **popularity level**.
 * 1.2.1.4: System shall calculate a user **level** for each user using the interaction and popularity levels. The level shall be invisible to everybody but the user itself.
 * 1.2.1.5: System shall keep track of users' activities. *(Note: What is meant by activities is not clarified yet. See paragraph 4 in project description)*
 * 1.2.1.6: System shall enable or disable a user's certain activities according to the user's level.
 
-### 1.2.2 Discussion Forum
+### 1.2.2 Discussions
 
 * 1.2.2.1: System shall include a text editor for creating entries on the discussion and replying to discussions.
 * 1.2.2.2: System shall include a semantic search system that associates a query with entries on the forum based on similarity. This feature will allow users and artists to find content from the titles and bodies of entries on the forum. [1.1.4.5] *(Needs clarification: how will the semantic search work)*
@@ -180,3 +184,4 @@
 ## 2.5 Legal and Ethical Issues
 * 2.5.1 Usage of personal information should shall comply with the rules of [GDPR](https://gdpr.eu/) and [KVKK](https://www.kvkk.gov.tr/).
 * 2.5.2 Users shall read and accept “Terms of Use” and “Privacy Policy” before signing up
+
