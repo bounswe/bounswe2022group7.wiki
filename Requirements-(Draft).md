@@ -43,9 +43,12 @@
 
 * **Guest User**: Visitors with restricted abilities who do not have an account on the platform.
 * **Home Page**: The main page of the platform which welcomes the users. 
+* **Interaction Level**: A number every user has, that is measured by the number of comments/shares user has on the platform.
 * **Offline Exhibitions**: Art exhibitions created by users with sufficient artistic value points that take place in a physical location. 
 * **Online Galleries**: Art exhibitions created by users with sufficient artistic value points that take place on the online platform.
+* **Popularity Level**: A number every user has that is measured by the number of followers, copyrighted items, and art exhibitions user has on the platform.
 * **Registered User/Artist**: Users or artists who have signed in with an email address and password to the platform.
+* **User Level**: A number every user has that is calculated by using user's interaction and popularity levels.
 * **Verified Account**: A user account verified on the user's demand according to the calculated artistic values.
 
 # 1. Functional Requirements
