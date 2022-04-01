@@ -41,9 +41,9 @@
 
   > Custom coefficients are used to calculate a user's activity points.
 
-* **Guest User**: Visitors with restricted abilities who do not have an account on the platform.
+* **Guest User**: A user with restricted abilities who have not signed in to the platform.
 * **Home Page**: The main page of the platform which welcomes the users. 
-* **Interaction Level**: A number every user has, that is measured by the number of comments/shares user has on the platform.
+* **Interaction Level**: A number every user has, that is measured by the number of comments/shares the user has on the platform.
 * **Offline Exhibitions**: Art exhibitions created by users with sufficient artistic value points that take place in a physical location. 
 * **Online Galleries**: Art exhibitions created by users with sufficient artistic value points that take place on the online platform.
 * **Popularity Level**: A number every user has that is measured by the number of followers, copyrighted items, and art exhibitions user has on the platform.
@@ -72,7 +72,7 @@
 * 1.1.2.3: Users shall be able to use "Remember Me" option when signing in. This way, they will automatically be signed in when they access the platform.
 
 ### 1.1.3. Guest Users
-* 1.1.3.1: Guest Users (A user who has not signed in) shall only be able to view items on the page. They can not use any other feature.
+* 1.1.3.1: Guest Users shall only be able to view items on the page. They can not use any other feature.
 
 ### 1.1.4 Discussions
 
@@ -104,7 +104,7 @@
 ### 1.1.8 Bidding
 
 * 1.1.8.1: Artists shall be able to sell their copyrighted art items with a bidding system.
-   * 1.1.8.1.1: If an artist accepts an offer given, s/he can put a deadline for the owner of the winning offer to complete the payment so that the artist can prevent fake bids, bid rigging etc.
+   * 1.1.8.1.1: If an artist accepts an offer given, s/he can put a deadline for the owner of the winning offer to complete the payment so that the artist can prevent fake bids, bid rigging, etc.
    * 1.1.8.1.2: An artist is able to determine a minimum limit that buyer can't bid below
 * 1.1.8.2: Users and artists shall be able to bid for art items on the bidding system.
    * 1.1.8.3 Buyer can't bid below the last offer but can increase it.
@@ -140,16 +140,16 @@
 
 ### 1.2.2 Discussions
 
-* 1.2.2.1: System shall include a text editor for creating entries on the discussion and replying to discussions.
-* 1.2.2.2: System shall display entries in discussion forum or comments according to the upvotes received.  
-* 1.2.2.2: System shall include a semantic search system that associates a query with entries on the forum based on similarity. This feature will allow users and artists to find content from the titles and bodies of entries on the forum. [1.1.4.5] *(Needs clarification: how will the semantic search work)*
+* 1.2.2.1: System shall include a text editor for creating entries on the discussion and replying to discussions. 
+* 1.2.2.2: System shall include a semantic search system that associates a query with entries on the forum based on similarity. This feature will allow users and artists to find content from the titles and bodies of entries on the forum. [1.1.4.6] *(Needs clarification: how will the semantic search work)*
+* 1.2.2.3: System shall display entries in discussion forum or comments according to the upvotes received. [1.1.4.2]
 
 ### 1.2.3 Exhibitions
 
 * 1.2.3.1: System shall be able to filter art exhibitions based on different features. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location. [1.1.5.5]
 * 1.2.3.2: System shall include a map that visually shows locations of physical events. [1.1.5.6]
 * 1.2.3.3: System shall keep track of the geotagging information of the physically held events. This information will be used to infer which physical events the user has attended. [1.1.5.3]
-* 1.2.3.4: System shall allow only the users with sufficient artistic value points to create any kind of exhibitions (online galleries, offline exhibitions etc.)
+* 1.2.3.4: System shall allow only the users with sufficient artistic value points to create any kind of exhibitions (online galleries, offline exhibitions, etc.)
 
 ### 1.2.4 Copyright
 
