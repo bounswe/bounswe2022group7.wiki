@@ -4,6 +4,7 @@ Here you can find weekly effort reports of Aziza Mankenova
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
+| Attend problem session | 40 mins|Communication| -| 
 | Attend the weekly meeting|40 mins|Communication|  |
 | Create a personal wiki page, summarize weekly efforts in the table|40 mins|Documentation| [#23](https://github.com/bounswe/bounswe2022group7/issues/23) | 
 | Customize the [labels](https://github.com/bounswe/bounswe2022group7/labels), by changing the colors and adding new labels after exploring different repositories|30 mins|Documentation| [#9](https://github.com/bounswe/bounswe2022group7/issues/9) |
@@ -18,6 +19,7 @@ As a result of the first week, I got to know all the members of the team. I lear
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
+| Attend problem session and listen for the feedback of the teaching assistant | 40 mins|Communication| -| 
 | Create a template for weekly efforts |30 mins|Documentation| [#31](https://github.com/bounswe/bounswe2022group7/issues/31) | 
 | Remove weekly effort section from personal wiki page, and transfer to a new page according to a template |10 mins|Documentation| [#41](https://github.com/bounswe/bounswe2022group7/issues/41) | 
 | Do research on requirements, and look at requirements pages of previous years, document our non-functional requirements  |2 hours|Research,Documentation| [#43](https://github.com/bounswe/bounswe2022group7/issues/43) | 
@@ -32,6 +34,7 @@ This week we have worked on requirements for our project. I have mainly worked o
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
+| Attend problem session and listen for the feedback of the teaching assistant | 40 mins|Communication| -| 
 | Attend a meeting with a subgroup to work on a scenario of semantic search and discussion, come up with some customer questions|1 hour 30 mins| Communication| [#50](https://github.com/bounswe/bounswe2022group7/issues/50) | 
 | Document the scenario, and preconditions for semantic search and discussion|1 hour|Documentation| [#50](https://github.com/bounswe/bounswe2022group7/issues/50) | 
 | Attend [weekly meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%233) |1 hour 30 mins|Communication| -| 
@@ -46,7 +49,7 @@ This week we have collaboratively worked on scenarios and mock-ups.
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| COntinue work on the questions to be asked during the customer meeting |40 mins| Documentation| - |
+| Continue work on the questions to be asked during the customer meeting |30 mins| Documentation| - |
 | Read and review the report of customer answers |40 mins| Documentation| - |
 
 </details>
