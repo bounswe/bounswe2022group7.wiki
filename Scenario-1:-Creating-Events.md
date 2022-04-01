@@ -68,12 +68,8 @@ He then clicks "Create Event" button on the bottom right of the pop-up. A "Succe
 
 
 **Acceptance Criteria**
-- Users shall be able to create new events. (1.2.5)
-- Users shall be able to create single-user exhibitions. (1.2.7.2)
-- System shall verify the account in the case of a verification claim. (1.2.9)
-- System should record the location of a user - which is the location of the event when s/he attends an event s/he has been notified of. (1.2.11)
-- Users shall be able to search an art event according to different features. It shall be possible to search an art gallery/event according to whether it is online or offline, its location, the date and time that it's happening, the artist/curator of it. (1.2.1.1)
-- Users shall be able to look for art galleries in the map. (1.2.1.2)
-- Users shall be able to search for the art galleries that are close to them. (1.2.1.3)
-- Users shall be able to view all art galleries that are curated by a specific artist. (1.2.1.4)
-- Users shall be able to search for the art galleries that their friends or the users they follow are attending. (1.2.1.5)
+- 1.1.5.1: Artists shall be able to arrange exhibitions by themselves or collaboratively.
+- 1.2.5.1: When a user or an artist applies to be verified, system shall be able to verify their account based on calculated artistic values.
+- 1.2.1.7: System shall keep track of the geotagging information of the user whenever a user attends a physical event and activates their geotagging.
+- 1.1.5.5: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location.
+- 1.1.5.6: User shall be able to view physical exhibitions on a map showing their location.
