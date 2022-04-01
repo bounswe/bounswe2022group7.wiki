@@ -40,3 +40,24 @@ This week we have worked on requirements for our project. I have mainly worked o
 
 This week we have collaboratively worked on scenarios and mock-ups.
 </details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| COntinue work on the questions to be asked during the customer meeting |40 mins| Documentation| - |
+| Read and review the report of customer answers |40 mins| Documentation| - |
+
+</details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attend problem session and listen for the feedback of the teaching assistant | 40 mins|Communication| -| 
+| Attend [weekly meeting #5](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234) | 50 mins|Communication| -| 
+| Continue work on requirements that required modification in accordance with the answers of the customer. Worked on the answer of the first question in the [customer report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)|40 mins| Documentation| [#69](https://github.com/bounswe/bounswe2022group7/issues/69) |
+
+</details>
