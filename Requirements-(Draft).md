@@ -78,10 +78,9 @@
 
 * 1.1.4.1: Registered users and artists shall be able to publicly discuss art on the discussion forum.
 * 1.1.4.2: Discussions shall include an upvoting system where registered users can upvote or downvote posts and comments.
-* 1.1.4.3: Discussions shall be readable by "all/registered" users. _(This needs to be decided)_
-* 1.1.4.4: Comments made by registered users and artists shall be visible in their profiles. _(This is optional)_
-* 1.1.4.5: Users and artists shall be able to comment and interact with other users on existing entries, which include exhibitions, online galleries, collections, or pieces of art.
-* 1.1.4.6: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
+* 1.1.4.3: Comments made by registered users and artists shall be visible in their profiles.
+* 1.1.4.4: Users and artists shall be able to comment and interact with other users on existing entries, which include exhibitions, online galleries, collections, or pieces of art.
+* 1.1.4.5: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
 
 ### 1.1.5 Exhibitions
 
@@ -131,7 +130,7 @@
 * 1.2.1.1: System shall keep track of the artists followed by the user or artist.
 * 1.2.1.2: System shall track certain activities and calculate **interaction level**. 
     * 1.2.1.2.1: Comments under exhibitions, online galleries, collections or pieces of art shall be tracked.
-    * 1.2.1.2.2: Posts about exhibitions, online galleries, collections or pieces of art shall be tracked.(Shares)
+    * 1.2.1.2.2: Posts about exhibitions, online galleries, collections or pieces of art shall be tracked.
 * 1.2.1.3: System shall keep track of *number of followers, number of copyrighted items and number of art exhibitions*. Using these data, system shall calculate a **popularity level**.
 * 1.2.1.4: System shall calculate a user **level** for each user using the interaction and popularity levels. The level shall be invisible to everybody but the user itself.
 * 1.2.1.5: System shall keep track of users' activities. *(Note: What is meant by activities is not clarified yet. See paragraph 4 in project description)*
