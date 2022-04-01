@@ -50,6 +50,8 @@
 * **Registered User/Artist**: Users or artists who have signed in with an email address and password to the platform.
 * **User Level**: A number every user has that is calculated by using the user's interaction and popularity levels.
 * **Verified Account**: A user account verified on the user's demand according to the calculated artistic values.
+* **Post**: A comment written by a registered user on the discussion forum.
+* **Comment**: A comment written by a registered user in the comments sections of exhibitions, online galleries, collections, or pieces of art.
 
 # 1. Functional Requirements
 
@@ -74,13 +76,12 @@
 
 ### 1.1.4 Discussions
 
-* 1.1.4.1: Registered users and artists shall be able to publicly discuss art and events on the discussion forum.
-* 1.1.4.2: Discussions shall include an upvoting system where registered users can upvote or downvote comments on discussion forums.
+* 1.1.4.1: Registered users and artists shall be able to publicly discuss art on the discussion forum.
+* 1.1.4.2: Discussions shall include an upvoting system where registered users can upvote or downvote posts and comments.
 * 1.1.4.3: Discussions shall be readable by "all/registered" users. _(This needs to be decided)_
 * 1.1.4.4: Comments made by registered users and artists shall be visible in their profiles. _(This is optional)_
 * 1.1.4.5: Users and artists shall be able to comment and interact with other users on existing entries, which include exhibitions, online galleries, collections, or pieces of art.
-* 1.1.4.6: Users and artists shall be able to like or dislike comments.
-* 1.1.4.7: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
+* 1.1.4.6: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
 
 ### 1.1.5 Exhibitions
 
