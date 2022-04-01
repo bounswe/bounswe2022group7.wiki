@@ -22,7 +22,7 @@ Note Taker: Can Atakan Uğur
 
 **Answer Key Points:**
 - A user can be in touch with the other users via the comments in his/her art galleries or exhibitions on his/her profile.
-- Exhibitions should also provide a communication channel since there will attendance/participation to the activity. Also, it should be possible to discuss about the event publicly.
+- Exhibitions should also provide a communication channel since there will be attendance/participation in the activity. Also, it should be possible to discuss the event publicly.
 
 <br/>
 
@@ -32,15 +32,15 @@ Note Taker: Can Atakan Uğur
 - Any piece of art that violates the copyrights must be removed from the platform.
 - An approach like Instagram's reporting system might be followed.
 - There should be a penalty after some number of violations.
-- There might be a "violation score" for the users. This score is increased each time the user violates the rules or spams something on the platform and there can be different punishments after certain threshold.
+- There might be a "violation score" for the users. This score is increased each time the user violates the rules or spams something on the platform and there can be different punishments after a certain threshold.
 
 <br/>
 
-> Q3: Should the users be able to see their own level? Should the users be able to see levels of other people? Is this feature solely intended to help with verifying users ("verify them based on their artistic values") or is it a publicly visible feature?
+> Q3: Should the users be able to see their own level? Should the users be able to see the levels of other people? Is this feature solely intended to help with verifying users ("verify them based on their artistic values") or is it a publicly visible feature?
 
 **Answer Key Points:**
-- This feature can be used like a gamification feature. The users can collect points etc.
-- The points can be used as a criterion for organizing exhibitions, offering pieces of arts, even bidding. For instance, some users with a score that is lower than a certain number cannot use some particular functions of the platforms.
+- This feature can be used as a gamification feature. The users can collect points etc.
+- The points can be used as a criterion for organizing exhibitions, offering pieces of art, and even bidding. For instance, some users with a score that is lower than a certain number cannot use some particular functions of the platforms.
 - This feature **can also be implemented internally**. In other words, the levels and the points of the users may not be visible to the users depending on our choice.
 
 <br/>
@@ -48,7 +48,7 @@ Note Taker: Can Atakan Uğur
 > Q4: What does it mean to comment or share? Do we not consider entries or replies in the discussion forum as interaction, do we only consider interaction with art items? What does it mean to share something? Share it with followers? Do users have a feed where they see art shared and published by the people they follow?
 
 **Answer Key Points:**
-- The posts, interactions or engagements might be about an exhibition or online gallery.
+- The posts, interactions, or engagements might be about an exhibition or online gallery.
 - Or those might be about collections or pieces of art.
 - Comments of a user on a particular art item can be visible in their profile.
 
@@ -65,12 +65,12 @@ Note Taker: Can Atakan Uğur
 - Some examples of the actions that can have an impact on the users' artistic values perceived by the platform: 
   - hosting online galleries 
   - attending offline exhibitions 
-  - publishing art works
+  - publishing artworks
   - participating in discussions
 
 <br/>
 
-> Q6: About the bidding/auction system on the platform, what type of bidding should be used? How does the auction conclude, a time period, a price threshold, or single shot?
+> Q6: About the bidding/auction system on the platform, what type of bidding should be used? How does the auction conclude, a time period, a price threshold, or a single shot?
 
 - English Auction system shall be used.
 
@@ -92,7 +92,7 @@ Note Taker: Can Atakan Uğur
 
 <br/>
 
-> Q9: Where does the annotation take place; on the art item, discussion forum, online exhibition?
+> Q9: Where does the annotation take place; on the art item, discussion forum, or online exhibition?
 
 **Answer Key Points:**
 
@@ -104,5 +104,5 @@ Note Taker: Can Atakan Uğur
 - The user shall be able to check the tags in order to view previous activity or a particular item or information on the platform.
 - There is no need to make bookmarks specific to the session.
 - There shall be separate pages for exhibitions, including the details about them.
-- The questions we have prepared were comprehensive, and we talked on many additional points while discussing an answer for a question. That is why the answers for the questions included various different significant points, and they are briefly listed in this report.
+- The questions we have prepared were comprehensive, and we talked about many additional points while discussing an answer for a question. That is why the answers to the questions included various different significant points, and they are briefly listed in this report.
 
