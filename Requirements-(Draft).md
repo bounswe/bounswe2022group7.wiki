@@ -82,7 +82,7 @@
 
 * 1.1.5.1: Artists shall be able to arrange exhibitions by themselves or collaboratively.
 * 1.1.5.2: Artists shall be able to arrange exhibitions online or physically using the platform.
-* 1.1.5.3: Users shall be able to mark their geographic locations via the platform using geotagging when they are attending a physical exhibition. [1.2.1.6]
+* 1.1.5.3: Users shall be able to mark their geographic locations via the platform using geotagging when they are attending a physical exhibition. [1.2.3.3]
 * 1.1.5.4: Artists shall be able to notify their followers about physical exhibitions
 * 1.1.5.5: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location. [1.2.3.1]
 * 1.1.5.6: User shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
@@ -127,8 +127,8 @@
 
 * 1.2.3.1: System shall be able to filter art exhibitions based on different features. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location. [1.1.5.5]
 * 1.2.3.2: System shall include a map that visually shows locations of physical events. [1.1.5.6]
-* 1.2.1.6: System shall keep track of the geotagging information of the physically held events. This information will be used to infer which physical events the user has attended. [1.1.5.3]
-* 1.2.1.6: System shall allow only the users with sufficient artistic value points to create any kind of exhibitions (online galleries, offline exhibitions etc.)
+* 1.2.3.3: System shall keep track of the geotagging information of the physically held events. This information will be used to infer which physical events the user has attended. [1.1.5.3]
+* 1.2.3.4: System shall allow only the users with sufficient artistic value points to create any kind of exhibitions (online galleries, offline exhibitions etc.)
 
 ### 1.2.4 Copyright
 
