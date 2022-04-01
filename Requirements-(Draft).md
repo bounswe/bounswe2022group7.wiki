@@ -140,8 +140,9 @@
 
 ### 1.2.6 Bidding
 * 1.2.6.1: System shall provide a fair deadline mechanism for the completion of the money transfer of winning offers.
-    * 1.2.6.1.1: After the auction, system should make artist and client agree on the deadline of the transfer.
-    * 1.2.6.1.2: System shall punish the bidder if s/he does not complete the payment until deadline.
+    * 1.2.6.1.1: After the auction, system shall make artist and client agree on the deadline of the transfer.
+    * 1.2.6.1.3: After the completion of the exchange, the artist shall be able to mark the auction as "Sold".
+    * 1.2.6.1.4: System shall show that the auction is now completed if it is marked as "Sold" by the artist.
 
 ### 1.2.7 Recommendation
 
