@@ -44,7 +44,7 @@
 * **Guest User**: Visitors with restricted abilities who do not have an account on the platform.
 * **Home Page**: The main page of the platform which welcomes the users. 
 * **Offline Exhibitions**: Art exhibitions created by users with sufficient artistic value points that take place in a physical location. 
-* **Online galleries**: Art exhibitions created by users with sufficient artistic value points that take place on the online platform.
+* **Online Galleries**: Art exhibitions created by users with sufficient artistic value points that take place on the online platform.
 * **Registered User/Artist**: Users or artists who have signed in with an email address and password to the platform.
 * **Verified Account**: A user account verified on the user's demand according to the calculated artistic values.
 
