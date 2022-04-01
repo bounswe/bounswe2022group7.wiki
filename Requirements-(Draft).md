@@ -48,7 +48,7 @@
 * **Online Galleries**: Art exhibitions created by users with sufficient artistic value points that take place on the online platform.
 * **Popularity Level**: A number every user has that is measured by the number of followers, copyrighted items, and art exhibitions user has on the platform.
 * **Registered User/Artist**: Users or artists who have signed in with an email address and password to the platform.
-* **User Level**: A number every user has that is calculated by using user's interaction and popularity levels.
+* **User Level**: A number every user has that is calculated by using the user's interaction and popularity levels.
 * **Verified Account**: A user account verified on the user's demand according to the calculated artistic values.
 
 # 1. Functional Requirements
@@ -74,11 +74,13 @@
 
 ### 1.1.4 Discussions
 
-* 1.1.4.1: Registered users and artists shall be able to create entries on the discussion forum.
-* 1.1.4.2: Discussions shall be readable by "all/registred" users. (This needs to be decided)
-* 1.1.4.3: Comments made by regisered users and artists shall be visible in their profiles. _(This is optional)_
-* 1.1.4.4: Users and artists shall be able to comment on existing entries. This will allow users and artists to discuss art on the discussion forum.
-* 1.1.4.5: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
+* 1.1.4.1: Registered users and artists shall be able to publicly discuss art and events on the discussion forum.
+* 1.1.4.2: Discussions shall include an upvoting system where registered users can upvote or downvote comments on discussion forums.
+* 1.1.4.3: Discussions shall be readable by "all/registered" users. _(This needs to be decided)_
+* 1.1.4.4: Comments made by registered users and artists shall be visible in their profiles. _(This is optional)_
+* 1.1.4.5: Users and artists shall be able to comment and interact with other users on existing entries, which include exhibitions, online galleries, collections, or pieces of art.
+* 1.1.4.6: Users and artists shall be able to like or dislike comments.
+* 1.1.4.7: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
 
 ### 1.1.5 Exhibitions
 
@@ -87,7 +89,7 @@
 * 1.1.5.3: Users shall be able to mark their geographic locations via the platform using geotagging when they are attending a physical exhibition. [1.2.3.3]
 * 1.1.5.4: Artists shall be able to notify their followers about physical exhibitions
 * 1.1.5.5: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location. [1.2.3.1]
-* 1.1.5.6: User shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
+* 1.1.5.6: Users shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
 
 ### 1.1.6 Copyright
 
@@ -138,6 +140,7 @@
 ### 1.2.2 Discussions
 
 * 1.2.2.1: System shall include a text editor for creating entries on the discussion and replying to discussions.
+* 1.2.2.2: System shall display entries in discussion forum or comments according to the upvotes received.  
 * 1.2.2.2: System shall include a semantic search system that associates a query with entries on the forum based on similarity. This feature will allow users and artists to find content from the titles and bodies of entries on the forum. [1.1.4.5] *(Needs clarification: how will the semantic search work)*
 
 ### 1.2.3 Exhibitions
