@@ -28,9 +28,25 @@
   * 2.5 Legal and Ethical Issues
 
 # Glossary
+* **Artistic Values**: Determined based on an internal point system calculated using the user's various activities.
+
+  Some factors that affect the artistic value calculations include:
+
+    * The number of online galleries hosted and the interaction those online galleries have got
+    * The number of offline exhibitions attended and the interest in those offline exhibitions
+    * The number of artworks published on the online platform and the interaction those artworks have got
+    * Participation in the discussions that take place on the online platform
+
+  <br>
+
+  > Custom coefficients are used to calculate a user's activity points.
+
 * **Guest User**: Visitors with restricted abilities who do not have an account on the platform.
 * **Home Page**: The main page of the platform which welcomes the users. 
+* **Offline Exhibitions**: Art exhibitions created by users with sufficient artistic value points that take place in a physical location. 
+* **Online galleries**: Art exhibitions created by users with sufficient artistic value points that take place on the online platform.
 * **Registered User/Artist**: Users or artists who have signed in with an email address and password to the platform.
+* **Verified Account**: A user account verified on the user's demand according to the calculated artistic values.
 
 # 1. Functional Requirements
 
@@ -75,7 +91,7 @@
 
 ### 1.1.7 Account Verification
 
-* 1.1.7.1: Users shall be able to apply to be verified [1.2.5.1]
+* 1.1.7.1: Users shall be able to apply to be verified. [1.2.5.1]
 
 ### 1.1.8 Bidding
 
@@ -108,6 +124,7 @@
 * 1.2.3.1: System shall be able to filter art exhibitions based on different features. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location. [1.1.5.5]
 * 1.2.3.2: System shall include a map that visually shows locations of physical events. [1.1.5.6]
 * 1.2.1.6: System shall keep track of the geotagging information of the physically held events. This information will be used to infer which physical events the user has attended. [1.1.5.3]
+* 1.2.1.6: System shall allow only the users with sufficient artistic value points to create any kind of exhibitions (online galleries, offline exhibitions etc.)
 
 ### 1.2.4 Copyright
 
@@ -115,7 +132,7 @@
 
 ### 1.2.5 Account Verification
 
-* 1.2.5.1: When a user or an artist applies to be verified, system shall be able to verify their account based on artistic values [1.1.7.1] *(Needs clarification: what are artistic values)*
+* 1.2.5.1: When a user or an artist applies to be verified, system shall be able to verify their account based on calculated artistic values. (See the glossary for the definition of artistic values and the factors that affect the calculations.) [1.1.7.1]
 
 ### 1.2.6 Bidding
 * 1.2.6.1: System shall provide a fair deadline mechanism for the completion of the money transfer of winning offers.
