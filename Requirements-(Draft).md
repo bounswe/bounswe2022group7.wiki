@@ -111,8 +111,9 @@
 * 1.2.1.1: System shall keep track of the artists followed by the user or artist.
 * 1.2.1.2: System shall keep track of the *number of comments and number of shares* on the platform and calculate and **interaction level**.
 * 1.2.1.3: System shall keep track of *number of followers, number of copyrighted items and number of art exhibitions*. Using these data, system shall calculate a **popularity level**.
-* 1.2.1.4: System shall calculate a user **level** for each user using the interaction and popularity levels.
+* 1.2.1.4: System shall calculate a user **level** for each user using the interaction and popularity levels. The level shall be invisible to everybody but the user itself.
 * 1.2.1.5: System shall keep track of users' activities. *(Note: What is meant by activities is not clarified yet. See paragraph 4 in project description)*
+* 1.2.1.6: System shall enable or disable a user's certain activities according to the user's level.
 
 ### 1.2.2 Discussion Forum
 
