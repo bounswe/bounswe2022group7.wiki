@@ -131,6 +131,7 @@
 * 1.2.1.4: System shall calculate a user **level** for each user using the interaction and popularity levels. The level shall be invisible to everybody but the user itself.
 * 1.2.1.5: System shall keep track of users' activities. *(Note: What is meant by activities is not clarified yet. See paragraph 4 in project description)*
 * 1.2.1.6: System shall enable or disable a user's certain activities according to the user's level.
+* 1.2.1.7: System shall keep track of the geotagging information of the user whenever a user attends a physical event and activates their geotagging. [1.1.5.3]
 
 ### 1.2.2 Discussions
 
