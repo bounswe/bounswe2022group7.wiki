@@ -45,5 +45,5 @@ Here you can find weekly effort reports of "Name Surname"
 | Weekly team meeting.|50 min|Documentation & Planning| []() |
 | Reading and analysing requirements page from top to bottom and .|1 hour|Research| []() |
 | Updating requirements according to customer meeting for [customer question 3](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report).|20 min|Documentation & Enhancement| [#65](https://github.com/bounswe/bounswe2022group7/issues/65)|
-| Reading [customer meeting report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)|2 hours 30 mins|Documentation| [#49](https://github.com/bounswe/bounswe2022group7/issues/49) |
+| Reading [customer meeting report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)|20 mins|Documentation| [#49](https://github.com/bounswe/bounswe2022group7/issues/49) |
 </details>
