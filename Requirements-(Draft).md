@@ -139,10 +139,11 @@
 * 1.2.5.1: When a user or an artist applies to be verified, system shall be able to verify their account based on calculated artistic values. (See the glossary for the definition of artistic values and the factors that affect the calculations.) [1.1.7.1]
 
 ### 1.2.6 Bidding
-* 1.2.6.1: System shall provide a fair deadline mechanism for the completion of the money transfer of winning offers.
+* 1.2.6.1: System shall provide a deadline mechanism for the completion of the asset exchange between the artist and the user who made the winning offer.
     * 1.2.6.1.1: After the auction, system shall make artist and client agree on the deadline of the transfer.
-    * 1.2.6.1.3: After the completion of the exchange, the artist shall be able to mark the auction as "Sold".
-    * 1.2.6.1.4: System shall show that the auction is now completed if it is marked as "Sold" by the artist.
+    * 1.2.6.1.2: System shall punish the bidder if s/he does not complete the payment until the deadline.
+* 1.2.6.1.2: After the completion of the exchange, the artist shall be able to mark the auction as "Sold".
+* 1.2.6.1.3: System shall show that the auction is now completed if it is marked as "Sold" by the artist.
 
 ### 1.2.7 Recommendation
 
