@@ -146,7 +146,13 @@
 
 ### 1.2.4 Copyright
 
-* 1.2.4.1: System shall be able to issue copyright protection for the art items [1.1.6.1] *(Needs clarification: define the action to take when a violation takes place)*
+* 1.2.4.1: System shall be able to issue copyright protection for the art items [1.1.6.1] 
+* 1.2.4.2: System shall be able to provide the users with a way to send their reports about copyright infringements.
+* 1.2.4.3: After considerations, system shall take an action on the valid reports by penalizing the violator.
+    * 1.2.4.3.1: System shall immediately remove the post that is deemed to be violating the copyrights of the original artist.
+    * 1.2.4.3.2: System might take the actions on its sole decision including but not limited to restricting the violator's account from posting for a duration, dropping his/her verification status or his/her account's level, or even completely deleting his/her account.
+
+
 
 ### 1.2.5 Account Verification
 
