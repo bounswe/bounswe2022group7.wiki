@@ -130,7 +130,7 @@
 ### 1.2.2 Discussions
 
 * 1.2.2.1: System shall include a text editor for creating entries on the discussion and replying to discussions. 
-* 1.2.2.2: System shall include a semantic search system that associates a query with entries on the forum based on similarity. This feature will allow users and artists to find content from the titles and bodies of entries on the forum. [1.1.4.6] *(Needs clarification: how will the semantic search work)*
+* 1.2.2.2: System shall include a semantic search system that associates a query with entries on the forum based on similarity. This feature will allow users and artists to find content from the titles and bodies of entries on the forum. [1.1.4.6] 
 * 1.2.2.3: System shall display entries in discussion forum or comments according to the upvotes received. [1.1.4.2]
 
 ### 1.2.3 Exhibitions
