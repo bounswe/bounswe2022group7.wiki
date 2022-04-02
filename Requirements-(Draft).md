@@ -1,31 +1,31 @@
 # Table of Contents
-* Glossary
-* 1\. Functional Requirements
-  * 1.1. User Requirements
-    * 1.1.1. Sign Up
-    * 1.1.2. Sign In
-    * 1.1.3. Guest Users
-    * 1.1.4. Discussions
-    * 1.1.5. Exhibitions
-    * 1.1.6. Copyright
-    * 1.1.7. Account Verification
-    * 1.1.8. Bidding
-    * 1.1.9. Home Page
-  * 1.2. System Requirements
-    * 1.2.1. Registered User/Artist Data
-    * 1.2.2. Discussions
-    * 1.2.3. Exhibitions
-    * 1.2.4. Copyright
-    * 1.2.5. Account Verification
-    * 1.2.6. Bidding
-    * 1.2.7. Recommendation System
+* [Glossary](#glossary)
+* [1\. Functional Requirements](#1-functional-requirements)
+  * [1.1. User Requirements](#11-user-requirements)
+    * [1.1.1. Sign Up](#111-sign-up)
+    * [1.1.2. Sign In](#112-sign-in)
+    * [1.1.3. Guest Users](#113-guest-users)
+    * [1.1.4. Discussions](#114-discussions)
+    * [1.1.5. Exhibitions](#115-exhibitions)
+    * [1.1.6. Copyright](#116-copyright)
+    * [1.1.7. Account Verification](#117-account-verification)
+    * [1.1.8. Bidding](#118-bidding)
+    * [1.1.9. Home Page](#119-home-page)
+  * [1.2. System Requirements](#12-system-requirements)
+    * [1.2.1. Registered User/Artist Data](#121-registered-userartist-data)
+    * [1.2.2. Discussions](#122-discussions)
+    * [1.2.3. Exhibitions](#123-exhibitions)
+    * [1.2.4. Copyright](#124-copyright)
+    * [1.2.5. Account Verification](#125-account-verification)
+    * [1.2.6. Bidding](#126-bidding)
+    * [1.2.7. Recommendation System](#127-recommendation)
 
-* 2\. Non-Functional Requirements
-  * 2.1 Annotations
-  * 2.2 Accessibility
-  * 2.3 Performance and Reliability
-  * 2.4 Security
-  * 2.5 Legal and Ethical Issues
+* [2\. Non-Functional Requirements](#2-non-functional-requirements)
+  * [2.1 Annotations](#21-annotations)
+  * [2.2 Accessibility](#22-accessibility)
+  * [2.3 Performance and Reliability](#23-performance-and-reliability)
+  * [2.4 Security](#24-security)
+  * [2.5 Legal and Ethical Issues](#25-legal-and-ethical-issues)
 
 # Glossary
 * **Artistic Values**: Determined based on an internal point system calculated using the user's various activities.
