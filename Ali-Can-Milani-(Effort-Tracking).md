@@ -25,3 +25,22 @@ Here you can find weekly effort reports of Ali Can Milani
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting with the subgrup to document some scenarios | 2 hours | Meeting, Documentation |  [#50](https://github.com/bounswe/bounswe2022group7/issues/50) |
 </details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Review the Customer Meeting Report | 40 minutes | Review |  [Customer Meeting Report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report) |
+</details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| First Meeting of the Group | 1 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234) |
+| Second Meeting of the Group | 1 hour | Meeting |  [Meeting Notes]() |
+| Updating the table of contents of the requirements | 30 minutes | Documentation | [#68](https://github.com/bounswe/bounswe2022group7/issues/68) |
+| Review Issues | 20 minutes | Review | - |
+</details>
