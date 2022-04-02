@@ -32,6 +32,7 @@ Here you can find weekly effort reports of Ali Can Milani
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Review the Customer Meeting Report | 40 minutes | Review |  [Customer Meeting Report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report) |
+| Review Issues | 10 minutes | Review | - |
 </details>
 
 <details>
@@ -43,4 +44,5 @@ Here you can find weekly effort reports of Ali Can Milani
 | Second Meeting of the Group | 1 hour | Meeting |  [Meeting Notes]() |
 | Updating the table of contents of the requirements | 30 minutes | Documentation | [#68](https://github.com/bounswe/bounswe2022group7/issues/68) |
 | Review Issues | 20 minutes | Review | - |
+| Adding Annotation use case to the Use Case Diagram | 50 minutes | Documentation  | [#77](https://github.com/bounswe/bounswe2022group7/issues/77) |
 </details>
