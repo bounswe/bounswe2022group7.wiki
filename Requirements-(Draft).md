@@ -19,6 +19,7 @@
     * [1.2.5. Account Verification](#125-account-verification)
     * [1.2.6. Bidding](#126-bidding)
     * [1.2.7. Recommendation System](#127-recommendation)
+    * [1.2.8. Artistic Value Calculation](#128-artistic-value-calculation)
 
 * [2\. Non-Functional Requirements](#2-non-functional-requirements)
   * [2.1 Annotations](#21-annotations)
