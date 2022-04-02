@@ -69,6 +69,7 @@ He then clicks "Create Event" button on the bottom right of the pop-up. A "Succe
 
 **Acceptance Criteria**
 - 1.1.5.1: Artists shall be able to arrange exhibitions by themselves or collaboratively.
+- 1.1.5.4: Artists shall be able to notify their followers about physical exhibitions.
 - 1.2.5.1: When a user or an artist applies to be verified, system shall be able to verify their account based on calculated artistic values.
 - 1.2.1.7: System shall keep track of the geotagging information of the user whenever a user attends a physical event and activates their geotagging.
 - 1.1.5.5: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location.
