@@ -50,6 +50,6 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Created Lucidchart documents for Use Case Diagram, Class Diagram and Sequence Diagrams and shared the links with the team | 20 minutes | Organization | [#60](https://github.com/bounswe/bounswe2022group7/issues/60) |
 | Updating the scenario acceptance criteria sections (Scenario [#1](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-1:-Creating-Events), [#2](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-2) and [#3](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-3:-Copyright-Infringement-Report)) in order to make sure that they comply with the updated requirements | 50 minutes | Documentation | [#58](https://github.com/bounswe/bounswe2022group7/issues/58) |
 | Reviewing the work being done on the [requirements](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) and commenting on the issues. | 60 minutes | Review | - |
-| [Team Meeting #5]() | 60 minutes | Meeting | - |
+| [Team Meeting #5](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%235) | 60 minutes | Meeting | - |
 </details>
 
