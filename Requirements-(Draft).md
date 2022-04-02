@@ -29,18 +29,6 @@
 
 # Glossary
 * **Artistic Values**: Determined based on an internal point system calculated using the user's various activities.
-
-  Some factors that affect the artistic value calculations include:
-
-    * The number of online galleries hosted and the interaction those online galleries have got
-    * The number of offline exhibitions attended and the interest in those offline exhibitions
-    * The number of artworks published on the online platform and the interaction those artworks have got
-    * Participation in the discussions that take place on the online platform
-
-  <br>
-
-  > Custom coefficients are used to calculate a user's activity points.
-
 * **Guest User**: A user with restricted abilities who have not signed in to the platform.
 * **Home Page**: The main page of the platform which welcomes the users. 
 * **Interaction Level**: A number every user has, that is measured by the number of comments/shares the user has on the platform.
@@ -175,6 +163,20 @@
 
 * 1.2.7.1: System shall be able to recommend users artworks or artists based on their activities *(Needs clarification: What are activities)*
 * 1.2.7.2: System shall be able to recommend the user events using the data about the events attended by the user.
+
+### 1.2.8 Artistic Value Calculation
+* 1.2.8.1: System shall calculate artistic values of its users so that additional functionalities are provided to those users who have sufficient artistic value.
+
+  Some factors that affect the artistic value calculations include:
+
+    * The number of online galleries hosted and the interaction those online galleries have got
+    * The number of offline exhibitions attended and the interest in those offline exhibitions
+    * The number of artworks published on the online platform and the interaction those artworks have got
+    * Participation in the discussions that take place on the online platform
+
+  <br>
+
+  > Custom coefficients are used to calculate a user's activity points.
 
 # 2\. Non-Functional Requirements
 
