@@ -11,6 +11,8 @@
     * [1.1.7. Account Verification](#117-account-verification)
     * [1.1.8. Bidding](#118-bidding)
     * [1.1.9. Home Page](#119-home-page)
+    * [1.1.10. Reporting and Blocking](#110-reporting-and-blocking)
+
   * [1.2. System Requirements](#12-system-requirements)
     * [1.2.1. Registered User/Artist Data](#121-registered-userartist-data)
     * [1.2.2. Discussions](#122-discussions)
@@ -41,6 +43,8 @@
 * **Verified Account**: A user account verified on the user's demand according to the calculated artistic values.
 * **Post**: A comment written by a registered user on the discussion forum.
 * **Comment**: A comment written by a registered user in the comments sections of exhibitions, online galleries, collections, or pieces of art.
+* **Exhibition**: A collection of pieces of art.
+
 
 # 1. Functional Requirements
 
@@ -52,7 +56,7 @@
 * 1.1.1.3: Guest users who are trying to sign up shall also pick a unique username to complete the registration process.
 * 1.1.1.4: Duplicate usernames shall not be accepted.
 * 1.1.1.5: Guest users could provide extra information while signing up, like name, surname, location, age.
-* 1.1.1.6: Guest users shall choose their account type, "Artist" or a "Regular User" _(this statement may subject to change, and it is open for discussion)_.
+* 1.1.1.6: Guest users shall choose their account type, "Artist" or a "Regular User".
 * 1.1.1.7: Users shall be able to delete their accounts without any requisites, anytime.
 
 ### 1.1.2. Sign In
@@ -101,17 +105,27 @@
 ### 1.1.9 Home Page
 
 * 1.1.9.1: The home page shall highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
-* 1.1.9.2: The home page shall be customized for registered users with upcoming events and artworks by followed users. It should also display some of the content displayed to the guest users. *(Needs clarification: Customer should define what happens when a user follows an artist)*
+* 1.1.9.2: The home page shall be customized for registered users with upcoming events and artworks of the followed users. 
+* 1.1.9.3: Guest users shall be able to see popular artworks and events in the home page.
 
-### 1.1.9 Reporting and Blocking
-* 1.1.9.1 Users shall be able to block any other user as they would like.
-* 1.1.9.2 Users shall be able to unblock the users that they have previously blocked as they would like.
-* 1.1.9.3 Users shall be able to report an art work, an artist, a regular user, or an online or offline exhibition.
-    * 1.1.9.3.1 Users shall be able to report the art works that are inappropriate (e.g. including violence, explicit images, etc.) or the 
+### 1.1.10 Profile Page
+
+* 1.1.10.1 Followers and the users that a certain user follows shall be visible in his/her profile page.
+* 1.1.10.2 The offline exhibitions/online galleries that a user is attending shall be visible in his/her profile page.
+* 1.1.10.3 Art items that an artist have shall be visible in his/her profile page.
+
+### 1.1.11 Reporting and Blocking
+
+* 1.1.11.1 Users shall be able to block any other user as they would like.
+* 1.1.11.2 Users shall be able to unblock the users that they have previously blocked as they would like.
+* 1.1.11.3 Users shall be able to report an art work, an artist, a regular user, or an online or offline exhibition.
+    * 1.1.11.3.1 Users shall be able to report the art works that are inappropriate (e.g. including violence, explicit images, etc.) or the 
     users being involved in such activities.
-    * 1.1.9.3.2 Users shall also be able to report the events (e.g. online galleries, or offline exhibitions) if they are inappropriate.
-    * 1.1.9.3.3 Users shall be able to report the art works and the artists for copyright infringement by filling the details about the original art work.
-    * 1.1.9.3.4 Malicious reports might cause the reporting user to get punished.
+    * 1.1.11.3.2 Users shall also be able to report the events (e.g. online galleries, or offline exhibitions) if they are inappropriate.
+    * 1.1.11.3.3 Users shall be able to report the art works and the artists for copyright infringement by filling the details about the original art work.
+    * 1.1.11.3.4 Malicious reports might cause the reporting user to get punished.
+
+
 
 ## 1.2 System Requirements
 
@@ -163,22 +177,17 @@
 
 ### 1.2.7 Recommendation
 
-* 1.2.7.1: System shall be able to recommend users artworks or artists based on their activities *(Needs clarification: What are activities)*
+* 1.2.7.1: System shall be able to recommend users artworks or artists based on their activities
 * 1.2.7.2: System shall be able to recommend the user events using the data about the events attended by the user.
 
 ### 1.2.8 Artistic Value Calculation
 * 1.2.8.1: System shall calculate artistic values of its users so that additional functionalities are provided to those users who have sufficient artistic value.
+    * 1.2.8.1.1: The artistic value calculations include the number of online galleries hosted and the interaction those online galleries have got
+    * 1.2.8.1.2: The artistic value calculations include the number of offline exhibitions attended and the interest in those offline exhibitions
+    * 1.2.8.1.3: The artistic value calculations include the number of artworks published on the online platform and the interaction those artworks have got
+    * 1.2.8.1.4: The artistic value calculations include the participation in the discussions that take place on the online platform
 
-  Some factors that affect the artistic value calculations include:
-
-    * The number of online galleries hosted and the interaction those online galleries have got
-    * The number of offline exhibitions attended and the interest in those offline exhibitions
-    * The number of artworks published on the online platform and the interaction those artworks have got
-    * Participation in the discussions that take place on the online platform
-
-  <br>
-
-  > Custom coefficients are used to calculate a user's activity points.
+* 1.2.8.2: Custom coefficients shall be used to calculate a user's activity points.
 
 # 2\. Non-Functional Requirements
 
