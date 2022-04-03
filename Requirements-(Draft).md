@@ -96,7 +96,7 @@
    * 1.1.8.1.2: An artist is able to determine a minimum limit that buyer can't bid below
 * 1.1.8.2: Users and artists shall be able to bid for art items on the bidding system.
 * 1.1.8.3: Buyer can't bid below the last offer but can increase it.
-* 1.1.8.4: Artists can not end the bidding by withdrawing the item and not selling it at all.
+* 1.1.8.4: Artists shall not end the bidding by withdrawing the item and not selling it at all.
 
 ### 1.1.9 Home Page
 
