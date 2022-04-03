@@ -119,9 +119,8 @@
 
 * 1.1.11.1 Users shall be able to block any other user as they would like.
 * 1.1.11.2 Users shall be able to unblock the users that they have previously blocked as they would like.
-* 1.1.11.3 Users shall be able to report an art work, an artist, a regular user, or an online or offline exhibition.
-    * 1.1.11.3.1 Users shall be able to report the art works that are inappropriate (e.g. including violence, explicit images, etc.) or the 
-    users being involved in such activities.
+* 1.1.11.3 Users shall be able to report an art work, an artist, a regular user, a comment, or an online or offline exhibition.
+    * 1.1.11.3.1 Users shall be able to report the art works, comments, or online or offline exhibitions that are inappropriate (e.g. including violence, explicit images, etc.) or the users being involved in such activities.
     * 1.1.11.3.2 Users shall also be able to report the events (e.g. online galleries, or offline exhibitions) if they are inappropriate.
     * 1.1.11.3.3 Users shall be able to report the art works and the artists for copyright infringement by filling the details about the original art work.
     * 1.1.11.3.4 Malicious reports might cause the reporting user to get punished.
