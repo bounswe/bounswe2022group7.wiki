@@ -44,6 +44,10 @@
 - [Scenario 2: Semantic Search and Discussion](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-2)
 - [Scenario 3: Copyright Infringement Report](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-3:-Copyright-Infringement-Report)
 
+### Software Design
+
+- [Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Use-Case-Diagram)
+
 ### 🙋❓ Customer Meeting
 - [Project Analysis and Possible Customer Questions](https://github.com/bounswe/bounswe2022group7/wiki/Project-Analysis-and-Possible-Customer-Questions)
 - [Customer Meeting Report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)
