@@ -109,7 +109,7 @@
 ### 1.1.9 Home Page
 
 * 1.1.9.1: The home page shall highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
-* 1.1.9.2: The home page shall be customized for registered users with upcoming events and artworks of the followed users. 
+* 1.1.9.2: The home page shall be customized for registered users with upcoming events and artworks of the followed artists. 
 * 1.1.9.3: Guest users shall be able to see popular artworks and events in the home page.
 
 ### 1.1.10 Profile Page
