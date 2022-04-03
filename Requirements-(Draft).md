@@ -11,7 +11,8 @@
     * [1.1.7. Account Verification](#117-account-verification)
     * [1.1.8. Bidding](#118-bidding)
     * [1.1.9. Home Page](#119-home-page)
-    * [1.1.10. Reporting and Blocking](#110-reporting-and-blocking)
+    * [1.1.10. Profile Page](#1110-profile-page)
+    * [1.1.11. Reporting and Blocking](#1111-reporting-and-blocking)
 
   * [1.2. System Requirements](#12-system-requirements)
     * [1.2.1. Registered User/Artist Data](#121-registered-userartist-data)
