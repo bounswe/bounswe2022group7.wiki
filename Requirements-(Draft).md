@@ -114,8 +114,9 @@
 * 1.1.10.1 Followers and the users that a certain user follows shall be visible in his/her profile page.
 * 1.1.10.2 The offline exhibitions/online galleries that a user is attending shall be visible in his/her profile page.
 * 1.1.10.3 The profile page shall include name, surname, location, username and profile picture.
-* 1.1.10.4 The profile page shall include the art items that a particular user has made a bid for.
-* 1.1.10.5 Art items that an artist have shall be visible in his/her profile page.
+* 1.1.10.4 The profile page shall include the art items that the user has made a bid for.
+* 1.1.10.5 The profile page shall include the verification status of the user.
+* 1.1.10.6 Art items that an artist have shall be visible in his/her profile page.
 
 ### 1.1.11 Reporting and Blocking
 
