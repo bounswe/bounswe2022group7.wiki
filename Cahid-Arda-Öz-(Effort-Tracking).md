@@ -51,5 +51,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Updating the scenario acceptance criteria sections (Scenario [#1](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-1:-Creating-Events), [#2](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-2) and [#3](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-3:-Copyright-Infringement-Report)) in order to make sure that they comply with the updated requirements | 50 minutes | Documentation | [#58](https://github.com/bounswe/bounswe2022group7/issues/58) |
 | Reviewing the work being done on the [requirements](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) and commenting on the issues. | 60 minutes | Review | - |
 | [Team Meeting #5](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%235) | 60 minutes | Meeting | - |
+| [Team Meeting #6](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236) | 210 minutes | Meeting | - |
+| Worked on the Use Case Diagram. Merged the different sections of the Use Case Diagram created by my team mates and also my own sections to create a foundation for the rest of the Use Case Diagram. Then discussed and worked on the finer details of the Use Case Diagram with the first subgroup tasked with finalizing the Use Case Diagram. Then uploaded the resulting [Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Use-Case-Diagram) to Wiki. | 180 minutes | Documentation | [#84](https://github.com/bounswe/bounswe2022group7/issues/84) |
 </details>
 
