@@ -47,8 +47,8 @@ Note Taker: Erim Erkin Doğan
 | **Item** | **Responsible Person** | **Due Date** |
 | -------- | ------------ | ---------------- |
 | Rename "Discussion" section to "Discussion Forum" and move unrelated topic (comments) to a new section named "Communications". Add requirements about editing, removing and reporting comments and discussion forum entries/posts.  | Erim Erkin Doğan | 2022-04-04, 10.00 |
-| Draw the states for User Diagram and connect them with just straight lines for the flow of action items. | Mehmet Emin İpekdal, Aziza Mankenova, Demet Yayla, Atilla Türkmen, Musa Şimşek, Güney İzol | 2022-04-04, 10.00 |
-| Finalize the chart by adding conditions and extra connections if necessary between nodes, notes and other details to the chart. | Cahid Arda Öz, Ali Can Milani, Can Atakan Uğur, Hasan Bingölbali, Rafet Oğuz Pançuk, Erim Erkin Doğan | 2022-04-04, 10.00|
+| Draw the states for User Diagram and connect them with just straight lines for the flow of action items. | Mehmet Emin İpekdal, Aziza Mankenova, Demet Yayla, Atilla Türkmen, Musa Şimşek, Güney İzol, Cahid Arda Öz | 2022-04-04, 10.00 |
+| Finalize the chart by adding conditions and extra connections if necessary between nodes, notes and other details to the chart. | Ali Can Milani, Can Atakan Uğur, Hasan Bingölbali, Rafet Oğuz Pançuk, Erim Erkin Doğan | 2022-04-04, 10.00|
 
 
 ## Conclusions
