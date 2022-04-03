@@ -113,7 +113,9 @@
 
 * 1.1.10.1 Followers and the users that a certain user follows shall be visible in his/her profile page.
 * 1.1.10.2 The offline exhibitions/online galleries that a user is attending shall be visible in his/her profile page.
-* 1.1.10.3 Art items that an artist have shall be visible in his/her profile page.
+* 1.1.10.3 The profile page shall include name, surname, location, username and profile picture.
+* 1.1.10.4 The profile page shall include the art items that a particular user has made a bid for.
+* 1.1.10.5 Art items that an artist have shall be visible in his/her profile page.
 
 ### 1.1.11 Reporting and Blocking
 
@@ -137,7 +139,7 @@
     * 1.2.1.2.2: Posts about exhibitions, online galleries, collections or pieces of art shall be tracked.
 * 1.2.1.3: System shall keep track of *number of followers, number of copyrighted items and number of art exhibitions*. Using these data, system shall calculate a **popularity level**.
 * 1.2.1.4: System shall calculate a user **level** for each user using the interaction and popularity levels. The level shall be invisible to everybody but the user itself.
-* 1.2.1.5: System shall keep track of users' activities. *(Note: What is meant by activities is not clarified yet. See paragraph 4 in project description)*
+* 1.2.1.5: System shall keep track of users' activities.
 * 1.2.1.6: System shall enable or disable a user's certain activities according to the user's level.
 * 1.2.1.7: System shall keep track of the geotagging information of the user whenever a user attends a physical event and activates their geotagging. [1.1.5.3]
 
