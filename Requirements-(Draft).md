@@ -5,7 +5,7 @@
     * [1.1.1. Sign Up](#111-sign-up)
     * [1.1.2. Sign In](#112-sign-in)
     * [1.1.3. Guest Users](#113-guest-users)
-    * [1.1.4. Discussions](#114-discussions)
+    * [1.1.4. Discussion Forum](#114-discussion-forum)
     * [1.1.5. Exhibitions](#115-exhibitions)
     * [1.1.6. Copyright](#116-copyright)
     * [1.1.7. Account Verification](#117-account-verification)
@@ -13,6 +13,7 @@
     * [1.1.9. Home Page](#119-home-page)
     * [1.1.10. Profile Page](#1110-profile-page)
     * [1.1.11. Reporting and Blocking](#1111-reporting-and-blocking)
+    * [1.1.12. Communications](#1112-communications)
 
   * [1.2. System Requirements](#12-system-requirements)
     * [1.2.1. Registered User/Artist Data](#121-registered-userartist-data)
@@ -71,12 +72,10 @@
 * 1.1.3.2: Guest Users shall be able to use the search/filter functionality.
 * 1.1.3.3: Guest Users shall not be able to make any changes in the state of the system.
 
-### 1.1.4 Discussions
+### 1.1.4 Discussion Forum
 
 * 1.1.4.1: Registered users and artists shall be able to publicly discuss art on the discussion forum.
 * 1.1.4.2: Discussions shall include an upvoting system where registered users can upvote or downvote posts and comments.
-* 1.1.4.3: Comments made by registered users and artists shall be visible in their profiles.
-* 1.1.4.4: Users and artists shall be able to comment and interact with other users on existing entries, which include exhibitions, online galleries, collections, or pieces of art.
 * 1.1.4.5: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
 
 ### 1.1.5 Exhibitions
@@ -126,13 +125,18 @@
 
 * 1.1.11.1 Users shall be able to block any other user as they would like.
 * 1.1.11.2 Users shall be able to unblock the users that they have previously blocked as they would like.
-* 1.1.11.3 Users shall be able to report an art work, an artist, a regular user, a comment, or an online or offline exhibition.
-    * 1.1.11.3.1 Users shall be able to report the art works, comments, or online or offline exhibitions that are inappropriate (e.g. including violence, explicit images, etc.) or the users being involved in such activities.
+* 1.1.11.3 Users shall be able to report an art work, an artist, a regular user, a forum post, a comment, or an online or offline exhibition.
+    * 1.1.11.3.1 Users shall be able to report the art works, forum posts, comments, or online or offline exhibitions that are inappropriate (e.g. including violence, explicit images, etc.) or the users being involved in such activities.
     * 1.1.11.3.2 Users shall also be able to report the events (e.g. online galleries, or offline exhibitions) if they are inappropriate.
     * 1.1.11.3.3 Users shall be able to report the art works and the artists for copyright infringement by filling the details about the original art work.
     * 1.1.11.3.4 Malicious reports might cause the reporting user to get punished.
 
-
+### 1.1.12 Communications
+* 1.1.12.1: All users shall be able to view existing comments made by other users.
+* 1.1.12.2: Registered users and artists shall be able to comment on existing entries, which include exhibitions, online galleries, collections, or pieces of art.
+* 1.1.12.2: Registered users and artists shall be able to upvote and downvote comments of other users.
+* 1.1.12.3: Registered users and artists shall be able to follow other users.
+* 1.1.12.4: Registered users and artists shall be notified about activities done by followed users.
 
 ## 1.2 System Requirements
 
@@ -148,11 +152,11 @@
 * 1.2.1.6: System shall enable or disable a user's certain activities according to the user's level.
 * 1.2.1.7: System shall keep track of the geotagging information of the user whenever a user attends a physical event and activates their geotagging. [1.1.5.3]
 
-### 1.2.2 Discussions
+### 1.2.2 Discussion Forum
 
 * 1.2.2.1: System shall include a text editor for creating entries on the discussion and replying to discussions. 
 * 1.2.2.2: System shall include a semantic search system that associates a query with entries on the forum based on similarity. This feature will allow users and artists to find content from the titles and bodies of entries on the forum. [1.1.4.6] 
-* 1.2.2.3: System shall display entries in discussion forum or comments according to the upvotes received. [1.1.4.2]
+* 1.2.2.3: System shall display entries in discussion forum.[1.1.4.2]
 
 ### 1.2.3 Exhibitions
 
@@ -195,6 +199,8 @@
     * 1.2.8.1.4: The artistic value calculations include the participation in the discussions that take place on the online platform
 
 * 1.2.8.2: Custom coefficients shall be used to calculate a user's activity points.
+
+
 
 # 2\. Non-Functional Requirements
 
