@@ -58,7 +58,8 @@
 * 1.1.1.4: Duplicate usernames shall not be accepted.
 * 1.1.1.5: Guest users could provide extra information while signing up, like name, surname, location, age.
 * 1.1.1.6: Guest users shall choose their account type, "Artist" or a "Regular User".
-* 1.1.1.7: Users shall be able to delete their accounts without any requisites, anytime.
+* 1.1.1.7: Users shall be able to change their email address and password, anytime.
+* 1.1.1.8: Users shall be able to delete their accounts without any requisites, anytime.
 
 ### 1.1.2. Sign In
 * 1.1.2.1: Users shall be able to sign in using their email and password combination, or username and password combination.
@@ -118,7 +119,8 @@
 * 1.1.10.3 The profile page shall include name, surname, location, username and profile picture.
 * 1.1.10.4 The profile page shall include the art items that the user has made a bid for.
 * 1.1.10.5 The profile page shall include the verification status of the user.
-* 1.1.10.6 Art items that an artist have shall be visible in his/her profile page.
+* 1.1.10.6 The users shall be able to edit the information included in their profile pages.
+* 1.1.10.7 Art items that an artist have shall be visible in his/her profile page.
 
 ### 1.1.11 Reporting and Blocking
 
@@ -219,7 +221,7 @@
 * 2.4.1 The platform shall support HTTPS protocol
 * 2.4.2 The passwords of users shall be encrypted in the database
 * 2.4.3 The password shall be at least 8 characters long, with at least 1 uppercase letter, 1 lowercase letter and 1 special symbol.
-* 2.4.4 A verification email shall be sent for the verification of the user email adress
+* 2.4.4 A verification email shall be sent for the verification of the user email address.
 
 ## 2.5 Legal and Ethical Issues
 * 2.5.1 Usage of personal information should shall comply with the rules of [GDPR](https://gdpr.eu/) and [KVKK](https://www.kvkk.gov.tr/).
