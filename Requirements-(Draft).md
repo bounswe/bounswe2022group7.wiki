@@ -66,7 +66,9 @@
 * 1.1.2.3: Users shall be able to use "Remember Me" option when signing in. This way, they will automatically be signed in when they access the platform.
 
 ### 1.1.3. Guest Users
-* 1.1.3.1: Guest Users shall only be able to view items on the page. They can not use any other feature.
+* 1.1.3.1: Guest Users shall be able to view profile pages, art items, pages of online/offline exhibitions.
+* 1.1.3.2: Guest Users shall be able to use the search/filter functionality.
+* 1.1.3.3: Guest Users shall not be able to make any changes in the state of the system.
 
 ### 1.1.4 Discussions
 
