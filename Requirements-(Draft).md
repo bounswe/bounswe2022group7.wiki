@@ -17,7 +17,7 @@
 
   * [1.2. System Requirements](#12-system-requirements)
     * [1.2.1. Registered User/Artist Data](#121-registered-userartist-data)
-    * [1.2.2. Discussions](#122-discussions)
+    * [1.2.2. Discussion Forum](#122-discussion-forum)
     * [1.2.3. Exhibitions](#123-exhibitions)
     * [1.2.4. Copyright](#124-copyright)
     * [1.2.5. Account Verification](#125-account-verification)
@@ -75,8 +75,8 @@
 ### 1.1.4 Discussion Forum
 
 * 1.1.4.1: Registered users and artists shall be able to publicly discuss art on the discussion forum.
-* 1.1.4.2: Discussions shall include an upvoting system where registered users can upvote or downvote posts and comments.
-* 1.1.4.5: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
+* 1.1.4.2: Discussions shall include an upvoting system where registered users can upvote or downvote posts.
+* 1.1.4.3: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
 
 ### 1.1.5 Exhibitions
 
@@ -156,7 +156,7 @@
 
 * 1.2.2.1: System shall include a text editor for creating entries on the discussion and replying to discussions. 
 * 1.2.2.2: System shall include a semantic search system that associates a query with entries on the forum based on similarity. This feature will allow users and artists to find content from the titles and bodies of entries on the forum. [1.1.4.6] 
-* 1.2.2.3: System shall display entries in discussion forum.[1.1.4.2]
+* 1.2.2.3: System shall display entries in the discussion forum based on the upvotes received, making the most upvoted ones appear at the top.[1.1.4.2]
 
 ### 1.2.3 Exhibitions
 
