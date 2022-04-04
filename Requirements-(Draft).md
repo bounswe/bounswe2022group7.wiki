@@ -99,11 +99,11 @@
 ### 1.1.8 Bidding
 
 * 1.1.8.1: Artists shall be able to sell their copyrighted art items with a bidding system.
-   * 1.1.8.1.1: If an artist accepts an offer given, s/he can put a deadline for the owner of the winning offer to complete the payment so that the artist can prevent fake bids, bid rigging, etc.
-   * 1.1.8.1.2: An artist is able to determine a minimum limit that buyer can't bid below
 * 1.1.8.2: Users and artists shall be able to bid for art items on the bidding system.
-* 1.1.8.3: Buyer can't bid below the last offer but can increase it.
-* 1.1.8.4: Artists shall not end the bidding by withdrawing the item and not selling it at all.
+   * 1.1.8.2.1: An artist shall be able to determine a minimum limit that buyer can't bid below.
+   * 1.1.8.2.2: Bidders shall not be able to bid below the last offer but can increase it.
+* 1.1.8.3: If an artist accepts an offer given, s/he can put a deadline for the owner of the winning offer to complete the payment so that fake bids, bid rigging, etc. can be prevented.
+* 1.1.8.4: Artists shall not be able to end the bidding by withdrawing the item and not selling it at all.
 
 ### 1.1.9 Home Page
 
