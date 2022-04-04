@@ -48,4 +48,9 @@ Here you can find weekly effort reports of "Name Surname"
 | Reading [customer meeting report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)|20 mins|Documentation| [#49](https://github.com/bounswe/bounswe2022group7/issues/49) |
 | Attended PS.|40 min|Meeting| []() |
 | Complete the part assigned to Use Case Diagram.|30 min|Documentation and Design| [#74](https://github.com/bounswe/bounswe2022group7/issues/74) |
+| Plan for Class Diagram Task distribution and review of Use Case Diagram.|1 hour|Planning| [#86](https://github.com/bounswe/bounswe2022group7/issues/86) |
+| Meeting to work on Use Case Diagram.|210 mins|Meeting & Documentation| []() |
+| Finish the use case diagram.|4 hours 30 mins|Documentation| [#85](https://github.com/bounswe/bounswe2022group7/issues/85) |
+| Do the part assigned for class diagram.|1 hour|Design & Documentation|[#90](https://github.com/bounswe/bounswe2022group7/issues/90) |
+
 </details>
