@@ -40,9 +40,10 @@ Here you can find weekly effort reports of Ali Can Milani
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| First Meeting of the Group | 1 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234) |
-| Second Meeting of the Group | 1 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%235) |
+| Meeting of the Group | 1 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234) |
+| Meeting of the Group | 1 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%235) |
 | Updating the table of contents of the requirements | 30 minutes | Documentation | [#68](https://github.com/bounswe/bounswe2022group7/issues/68) |
 | Review Issues | 20 minutes | Review | - |
 | Adding Annotation use case to the Use Case Diagram | 50 minutes | Documentation  | [#77](https://github.com/bounswe/bounswe2022group7/issues/77) |
+| Meeting of the Group | 3 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236) |
 </details>
