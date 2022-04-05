@@ -61,7 +61,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Completing the admin user class and adding the copyright infringement class to the UML Class Diagram. | 45 minutes | UML Class Diagram | [#89](https://github.com/bounswe/bounswe2022group7/issues/89) |
-| Creating a sequence diagram for the use case where the admin views the existing copyright infringement reports, chooses a report, and removes the reported art item from the platform. | 60 minutes | Sequence Diagram | [#93](https://github.com/bounswe/bounswe2022group7/issues/93) |
+| Creating a sequence diagram for the use case where the admin views the existing copyright infringement reports, chooses a report, and removes the reported art item from the platform. | 75 minutes | Sequence Diagram | [#93](https://github.com/bounswe/bounswe2022group7/issues/93) |
 </details>
 
 
