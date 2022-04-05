@@ -42,5 +42,8 @@ This week I got familiar with git and GitHub. I also created our Slack workspace
 
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
-| Team Meeting | 1 hours | Collaboration & Planning |
+| Team Meetings (several times this week) | 15 hours | Collaboration & Planning & Design |
+| Work on the use case and class diagram (individually) | 5 hours | Documentation & Design |
+
+Our team meetings also included a large amount of design works besides the individual work outside of the meetings.
 </details>
