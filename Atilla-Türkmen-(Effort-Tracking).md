@@ -36,3 +36,16 @@ Here you can find weekly effort reports of Atilla Türkmen
 | -------- | ------------ | ---------------- |  ---------------- | 
 |Read [customer meeting report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)|20 mins|Documentation|-|
 </details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|[4. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234)|50 mins|Meeting|-|
+|[5. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%235)|60 mins|Meeting|-|
+|[6. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236)|210 mins|Meeting|-|
+|Complete the copyright and verification parts in the use case diagram|30 mins|Documentation|-|
+|Completed Glossary|30 mins|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/66)|
+|Review Update Requirements on Q6|15 mins|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/70)|
+</details>
