@@ -39,3 +39,21 @@ Here you can find weekly effort reports of Erim Erkin Doğan
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Attended to customer meeting scheduled at PS session. Previously prepared [questions](https://github.com/bounswe/bounswe2022group7/wiki/Project-Analysis-and-Possible-Customer-Questions) by my groupmates were asked | 120 minutes | Meeting | - |
 </details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended to Problem Session.  | 40 minutes | Meeting | - |
+| Attended to [Meeting #4](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234) | 50 minutes | Meeting | - |
+| Updated requirements draft in parts related to customer's answer to Question 4 | 45 minutes | Documentation | [#67](https://github.com/bounswe/bounswe2022group7/issues/67) |
+| Attended to [Meeting #5](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%235) | 60 minutes | Meeting | - |
+| Added comment and discussion forum use cases to use case diagram. | 40 minutes | Design | [#76](https://github.com/bounswe/bounswe2022group7/issues/76) |
+| Attended to [Meeting #6](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236) | 210 minutes | Meeting | - |
+| Wrote [meeting notes for Meeting #6](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236) | 20 minutes | Documentation | [#82](https://github.com/bounswe/bounswe2022group7/issues/82) |
+| Divided  "Discussions" section  to "Discussion Forum" and "Communications" in requirements | 15 minutes | Documentation | [#83](https://github.com/bounswe/bounswe2022group7/issues/83) |
+| Reviewed and added missing features to final version of use case diagram | 45 minutes | Design | [#85](https://github.com/bounswe/bounswe2022group7/issues/85) |
+| Completed "Exhibition" and "OnlineGallery" classes, created "Event" class as a parent to these classes | 120 minutes | Design | [#92](https://github.com/bounswe/bounswe2022group7/issues/92) |
+
+</details>
