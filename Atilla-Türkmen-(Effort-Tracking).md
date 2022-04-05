@@ -49,3 +49,11 @@ Here you can find weekly effort reports of Atilla Türkmen
 |Completed Glossary|30 mins|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/66)|
 |Review Update Requirements on Q6|15 mins|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/70)|
 </details>
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- |
+|Complete "Notifications" and "Comment" classes in UML class diagram|60 minutes|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/94)|
+</details>
