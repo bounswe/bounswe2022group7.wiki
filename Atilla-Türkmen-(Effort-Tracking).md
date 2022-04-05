@@ -28,3 +28,11 @@ Here you can find weekly effort reports of Atilla Türkmen
 |Reviewing mock-ups and scenario|25 mins|Documentation|-| 
 |Meeting with my partner on preparing the scenario|20 mins|Meeting|-| 
 </details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Read [customer meeting report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)|20 mins|Documentation|-|
+</details>
