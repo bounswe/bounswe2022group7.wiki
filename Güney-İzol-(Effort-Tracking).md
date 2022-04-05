@@ -45,5 +45,5 @@ This week I got familiar with git and GitHub. I also created our Slack workspace
 | Team Meetings (several times this week) | 15 hours | Collaboration & Planning & Design |
 | Work on the use case and class diagram (individually) | 5 hours | Documentation & Design |
 
-Our team meetings also included a large amount of design works besides the individual work outside of the meetings.
+Our team meetings also included a large amount of design works besides the individual work outside of the meetings. I tried to actively participate in the discussions and the design works that we have done as a group in the meetings.
 </details>
