@@ -37,7 +37,7 @@ This week we have worked on requirements for our project. I have mainly worked o
 | Attend problem session and listen for the feedback of the teaching assistant | 40 mins|Communication| -| 
 | Attend a meeting with a subgroup to work on a scenario of semantic search and discussion, come up with some customer questions|1 hour 30 mins| Communication| [#50](https://github.com/bounswe/bounswe2022group7/issues/50) | 
 | Document the scenario, and preconditions for semantic search and discussion|1 hour|Documentation| [#50](https://github.com/bounswe/bounswe2022group7/issues/50) | 
-| Attend [weekly meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%233) |1 hour 30 mins|Communication| -| 
+| Attend [weekly meeting #3](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%233) |1 hour 30 mins|Communication| -| 
 | Document weekly efforts for this week |10 mins|Documentation| -|
 | Document the [meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%233) as a note-taker for this week| 40 mins | Documentation| - |
 
@@ -60,7 +60,13 @@ This week we have collaboratively worked on scenarios and mock-ups.
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Attend problem session and listen for the feedback of the teaching assistant | 40 mins|Communication| -| 
-| Attend [weekly meeting #5](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234) | 50 mins|Communication| -| 
+| Attend [weekly meeting #4](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234) | 50 mins|Communication| -| 
 | Continue work on requirements that required modification in accordance with the answers of the customer. Worked on the answer of the first question in the [customer report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)|40 mins| Documentation| [#69](https://github.com/bounswe/bounswe2022group7/issues/69) |
+| Review the update in requirements regarding the answer to the seventh question in the [customer report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)|20 mins| Documentation| [#80](https://github.com/bounswe/bounswe2022group7/issues/80) |
+| Attend [weekly meeting #5](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%235) | 60 mins|Communication| -|
+| Attend [weekly meeting #6](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236) | 210 mins|Communication| -| 
+| Fill out the Use Case Diagram for the "Following" use case  | 60 mins| [#78](https://github.com/bounswe/bounswe2022group7/issues/78) |
+| Work on and review requirements about discussion forum and communications, and the use case diagram with a group and on my own(fill out the Use Case Diagram for the "Following" use case). Finalized use case diagram with the first group.|240 mins| [#78](https://github.com/bounswe/bounswe2022group7/issues/78), [#83](https://github.com/bounswe/bounswe2022group7/issues/83), [#85](https://github.com/bounswe/bounswe2022group7/issues/85)|  
+
 
 </details>
