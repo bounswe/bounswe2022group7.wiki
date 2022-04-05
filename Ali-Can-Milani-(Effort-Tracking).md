@@ -47,3 +47,12 @@ Here you can find weekly effort reports of Ali Can Milani
 | Adding Annotation use case to the Use Case Diagram | 50 minutes | Documentation  | [#77](https://github.com/bounswe/bounswe2022group7/issues/77) |
 | Meeting of the Group | 3 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236) |
 </details>
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Working on [UML Class Diagram]'s "ForumPage" class | 1.5 hours| Documentation  | [#91](https://github.com/bounswe/bounswe2022group7/issues/91) |
+
+</details>
