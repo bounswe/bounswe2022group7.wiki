@@ -53,6 +53,14 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | [Team Meeting #5](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%235) | 60 minutes | Meeting | - |
 | [Team Meeting #6](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236) | 210 minutes | Meeting | - |
 | Worked on the Use Case Diagram. Merged the different sections of the Use Case Diagram created by my team mates and also my own section (create event use cases, see [#73](https://github.com/bounswe/bounswe2022group7/issues/73)) to create a foundation for the rest of the Use Case Diagram. Then discussed and worked on the finer details of the Use Case Diagram with the first subgroup tasked with finalizing the Use Case Diagram. Then uploaded the resulting [Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Use-Case-Diagram) to Wiki. | 180 minutes | Documentation | [#73](https://github.com/bounswe/bounswe2022group7/issues/73), [#84](https://github.com/bounswe/bounswe2022group7/issues/84) |
+</details>
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
 | Completing the admin user class and adding the copyright infringement class to the UML Class Diagram. | 20 minutes | UML Class Diagram | [#89](https://github.com/bounswe/bounswe2022group7/issues/89) |
 </details>
+
 
