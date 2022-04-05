@@ -37,7 +37,7 @@
 * **Guest User**: A user with restricted abilities who have not signed in to the platform.
 * **Home Page**: The main page of the platform which welcomes the users. 
 * **Interaction Level**: A number every user has, that is measured by the number of comments/shares the user has on the platform.
-* **Offline Exhibitions**: Art exhibitions created by users with sufficient artistic value points that take place in a physical location. 
+* **Physical Exhibitions**: Art exhibitions created by users with sufficient artistic value points that take place in a physical location. 
 * **Online Galleries**: A collection of pieces of art created by users with sufficient artistic value points that take place on the online platform.
 * **Popularity Level**: A number every user has that is measured by the number of followers, copyrighted items, and art exhibitions user has on the platform.
 * **Registered User/Artist**: Users or artists who have signed in with an email address and password to the platform.
@@ -68,7 +68,7 @@
 * 1.1.2.3: Users shall be able to use "Remember Me" option when signing in. This way, they will automatically be signed in when they access the platform.
 
 ### 1.1.3. Guest Users
-* 1.1.3.1: Guest Users shall be able to view profile pages, art items, pages of online/offline exhibitions.
+* 1.1.3.1: Guest Users shall be able to view profile pages, art items, pages of online/physical exhibitions.
 * 1.1.3.2: Guest Users shall be able to use the search/filter functionality.
 * 1.1.3.3: Guest Users shall not be able to make any changes in the state of the system.
 
@@ -84,7 +84,7 @@
 * 1.1.5.2: Artists shall be able to arrange exhibitions online or physically using the platform.
 * 1.1.5.3: Users shall be able to mark their geographic locations via the platform using geotagging when they are attending a physical exhibition. [1.2.3.3]
 * 1.1.5.4: Artists shall be able to notify their followers about physical exhibitions
-* 1.1.5.5: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location. [1.2.3.1]
+* 1.1.5.5: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or physical, location, date and time, artist, curator, proximity to user location. [1.2.3.1]
 * 1.1.5.6: Users shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
 
 ### 1.1.6 Copyright
@@ -114,7 +114,7 @@
 ### 1.1.10 Profile Page
 
 * 1.1.10.1 Followers and the users that a certain user follows shall be visible in his/her profile page.
-* 1.1.10.2 The offline exhibitions/online galleries that a user is attending shall be visible in his/her profile page.
+* 1.1.10.2 The physical exhibitions/online galleries that a user is attending shall be visible in his/her profile page.
 * 1.1.10.3 The profile page shall include name, surname, location, username and profile picture.
 * 1.1.10.4 The profile page shall include the art items that the user has made a bid for.
 * 1.1.10.5 The profile page shall include the verification status of the user.
@@ -125,9 +125,9 @@
 
 * 1.1.11.1 Users shall be able to block any other user as they would like.
 * 1.1.11.2 Users shall be able to unblock the users that they have previously blocked as they would like.
-* 1.1.11.3 Users shall be able to report an art work, an artist, a regular user, a forum post, a comment, or an online or offline exhibition.
-    * 1.1.11.3.1 Users shall be able to report the art works, forum posts, comments, or online or offline exhibitions that are inappropriate (e.g. including violence, explicit images, etc.) or the users being involved in such activities.
-    * 1.1.11.3.2 Users shall also be able to report the events (e.g. online galleries, or offline exhibitions) if they are inappropriate.
+* 1.1.11.3 Users shall be able to report an art work, an artist, a regular user, a forum post, a comment, or an online or physical exhibition.
+    * 1.1.11.3.1 Users shall be able to report the art works, forum posts, comments, or online or physical exhibitions that are inappropriate (e.g. including violence, explicit images, etc.) or the users being involved in such activities.
+    * 1.1.11.3.2 Users shall also be able to report the events (e.g. online galleries, or physical exhibitions) if they are inappropriate.
     * 1.1.11.3.3 Users shall be able to report the art works and the artists for copyright infringement by filling the details about the original art work.
     * 1.1.11.3.4 Malicious reports might cause the reporting user to get punished.
 
@@ -160,10 +160,10 @@
 
 ### 1.2.3 Exhibitions
 
-* 1.2.3.1: System shall be able to filter art exhibitions based on different features. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location. [1.1.5.5]
+* 1.2.3.1: System shall be able to filter art exhibitions based on different features. These features shall include: whether it is online or physical, location, date and time, artist, curator, proximity to user location. [1.1.5.5]
 * 1.2.3.2: System shall include a map that visually shows locations of physical events. [1.1.5.6]
 * 1.2.3.3: System shall keep track of the geotagging information of the physically held events. This information will be used to infer which physical events the user has attended. [1.1.5.3]
-* 1.2.3.4: System shall allow only the users with sufficient artistic value points to create any kind of exhibitions (online galleries, offline exhibitions, etc.)
+* 1.2.3.4: System shall allow only the users with sufficient artistic value points to create any kind of exhibitions (online galleries, physical exhibitions, etc.)
 
 ### 1.2.4 Copyright
 
@@ -194,7 +194,7 @@
 ### 1.2.8 Artistic Value Calculation
 * 1.2.8.1: System shall calculate artistic values of its users so that additional functionalities are provided to those users who have sufficient artistic value.
     * 1.2.8.1.1: The artistic value calculations include the number of online galleries hosted and the interaction those online galleries have got
-    * 1.2.8.1.2: The artistic value calculations include the number of offline exhibitions attended and the interest in those offline exhibitions
+    * 1.2.8.1.2: The artistic value calculations include the number of physical exhibitions attended and the interest in those physical exhibitions
     * 1.2.8.1.3: The artistic value calculations include the number of artworks published on the online platform and the interaction those artworks have got
     * 1.2.8.1.4: The artistic value calculations include the participation in the discussions that take place on the online platform
 
