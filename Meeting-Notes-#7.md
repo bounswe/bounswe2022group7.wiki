@@ -53,6 +53,4 @@ Note Taker: Güney İzol
 ## Conclusions
 Since the deadline of the assignment is extended to April 15, we concluded our meeting after deciding on the action items without finalizing our design work.
 
-We have spent too much time on this assignment for the last week and most of us feel a little tired and would like to take a break for a couple of days from working on the assignments.
-
 We plan to meet again in the upcoming days before the deadline. The date and time has not been decided yet. In the meantime, everyone will work on their tasks in their own schedule.
