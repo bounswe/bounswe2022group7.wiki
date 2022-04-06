@@ -53,5 +53,6 @@ Here you can find weekly effort reports of "Name Surname"
 | Meeting to work on Use Case Diagram.|210 mins|Meeting & Documentation| []() |
 | Finish the use case diagram.|4 hours 30 mins|Documentation| [#85](https://github.com/bounswe/bounswe2022group7/issues/85) |
 | Do the part assigned for class diagram.|1 hour|Design & Documentation|[#90](https://github.com/bounswe/bounswe2022group7/issues/90) |
+| Attended to [Meeting #7](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%237) | 120 minutes | Meeting | - |
 
 </details>
