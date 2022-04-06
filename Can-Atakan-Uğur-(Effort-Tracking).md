@@ -13,7 +13,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 |Making research on high-quality Github repositories  | 45 minutes | Research |[Details](https://github.com/bounswe/bounswe2022group7/issues/26) |
 |Reviewing the material about Git  | 30 minutes | Research | |
 |Reviewing the README file | 5 minutes | Documentation |[Details](https://github.com/bounswe/bounswe2022group7/issues/7#issuecomment-1059919275) |
-|Weekly Meeting #1 | 40 minutes | Meeting | |
+|Team Meeting #1 | 40 minutes | Meeting | [Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%231)|
 |Taking notes during the meeting | - | Planning | I was the note taker in this meeting. It does not take extra time. |
 |Preparing the meeting notes for Meeting #1 | 30 minutes | Documentation |[Details](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%231) |
 
@@ -34,7 +34,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 |Reporting the results of the research, and contributing to the collaborative Google document with my ideas about requirements using the results | 1.5 hours | Planning | The results are reported under the same issue, [here](https://github.com/bounswe/bounswe2022group7/issues/40), and this is the [link to the Google document](https://docs.google.com/document/d/1NGibMXZMf8aAyCiVXT8a_oKjVlsaaZQ-He6By9bBtlc/edit). |
 |Creating a draft page for our Requirements | 1 hour | Documentation |According to the ideas shared on the Google document, I created [a template](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) for our Requirement page. The relevant issue can be found [here](https://github.com/bounswe/bounswe2022group7/issues/42) as well. |
 |Completing the sign up, sign in and search requirements in addition to describing user types | 1 hour | Documentation |[Details](https://github.com/bounswe/bounswe2022group7/issues/42) |
-|Weekly Meeting #2 | 50 minutes | Meeting | |
+|Team Meeting #2 | 50 minutes | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%232) |
 
 **Total Time:** 5h 40m
 
@@ -53,7 +53,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 |Reviewing the mock-ups for our scenario| 20 minutes|Documentation|The comment for the review can be found [here](https://github.com/bounswe/bounswe2022group7/issues/53#issuecomment-1073667803).|
 |Making research on customer questions and coming up with ideas | 1 hour|Research|[Details](https://github.com/bounswe/bounswe2022group7/issues/57)|
 |Meeting with my partner on preparing the scenario | 20 minutes | Meeting | |
-|Weekly Meeting #3 | 1 hour 30 minutes | Meeting | |
+|Team Meeting #3 | 1 hour 30 minutes | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%233)|
 
 
 **Total Time:** 4h 50m
@@ -81,3 +81,35 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 **Summary:** In general, Week 4 was mostly about the longly awaited customer meeting. I kept working on the questions and how to improve them at the beginning. I actively attended to the meeting, posed our team's questions from time to time, took notes of the key points. I also prepared the report of the meeting using my quick notes. I can briefly conclude that I had significant responsibilities on our development this week.
 
 </details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+|Attended PS and reviewed the development of the project| 40 minutes|Meeting | |
+|Team Meeting #4 | 50 minutes | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234)|
+|Taking notes during the team meeting | - | Planning |I was the note taker in the customer meeting. It does not take extra time.|
+|Preparing meeting notes for Team Meeting #4| 1 hour| Documentation | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234) and the [issue](https://github.com/bounswe/bounswe2022group7/issues/61) for this task. |
+|Updating requirements related to the customer's answer about copyright infringement | 1 hour | Documentation |[Details](https://github.com/bounswe/bounswe2022group7/issues/62)|
+|Reviewing the updates on the requirements related to customer's answer about auctions| 30 minutes| Documentation |[Details](https://github.com/bounswe/bounswe2022group7/issues/63#issuecomment-1085848094) |
+|Fixing the issue about the requirements related to payment flow in auctions | 30 minutes| Documentation |[Details](https://github.com/bounswe/bounswe2022group7/issues/70#issuecomment-1087640027) |
+|Team Meeting #5 | 50 minutes | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%235)|
+|Creating basic use case diagram template| 30 minutes| Design |[Details](https://github.com/bounswe/bounswe2022group7/issues/71) |
+|Adding "Bidding" use case to the use case diagram| 1 hour | Design |[Details](https://github.com/bounswe/bounswe2022group7/issues/75) |
+|Team Meeting #6 | 3.5 hours | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236)|
+|Reviewing the final version of the use case diagram and making necessary updates| 1.5 hour | Design |[Details](https://github.com/bounswe/bounswe2022group7/issues/85) |
+|Meeting with Demet Yayla to review current work, and make a plan and assign the work to the team members | 1 hour | Meeting and Planning | [Details](https://github.com/bounswe/bounswe2022group7/issues/86)|
+|Creating a draft for the Class Diagram | 40 minutes |Design| [Details](https://github.com/bounswe/bounswe2022group7/issues/86)|
+|Working on the "Artist" and "ArtItem" classes" for the Class Diagram| 1 hour | Design |[Details](https://github.com/bounswe/bounswe2022group7/issues/87) |
+|Team Meeting #7 | 2 hours | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%237)|
+
+
+**Total Time:** 16h 30m
+
+**Summary:** It was an extremely busy week! The deadline was tight and we met many times in order to be able to deliver the work beforehand. The meetings were long, the workload during them were heavy. I have participated in all these tough meetings, played an active role during those, and even had an extra meeting to plan the workflow. I contributed to the development of the project significantly and exceeded myself.
+
+</details>
+
+
