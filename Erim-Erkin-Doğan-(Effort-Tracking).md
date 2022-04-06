@@ -55,5 +55,8 @@ Here you can find weekly effort reports of Erim Erkin Doğan
 | Divided  "Discussions" section  to "Discussion Forum" and "Communications" in requirements | 15 minutes | Documentation | [#83](https://github.com/bounswe/bounswe2022group7/issues/83) |
 | Reviewed and added missing features to final version of use case diagram | 45 minutes | Design | [#85](https://github.com/bounswe/bounswe2022group7/issues/85) |
 | Completed "Exhibition" and "OnlineGallery" classes, created "Event" class as a parent to these classes | 120 minutes | Design | [#92](https://github.com/bounswe/bounswe2022group7/issues/92) |
+| Attended to [Meeting #7](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%237) | 120 minutes | Meeting | - |
+
+**Total time spent this week:** 12 hours 45 minutes
 
 </details>
