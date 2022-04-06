@@ -9,6 +9,7 @@ Here you can find weekly effort reports of "Name Surname"
 | Weekly group meeting with team mates and discussing topics relevant to the whole group|40 mins|Planning| []() |
 | A template distribution of pairs to tasks (which changed later on, just an unofficial starter assignment) and double checking if there were any tasks left not noted down to get distributedi.|30 mins|Planning| []() |
 | Create a personal wiki page.|20 mins|Documentation| [#12](https://github.com/bounswe/bounswe2022group7/issues/12) |
+| Attended to [Meeting #7](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%237) | 120 minutes | Meeting | - |
 </details>
 
 <details>
