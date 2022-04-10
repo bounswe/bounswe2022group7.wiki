@@ -62,7 +62,8 @@ Action Items
 | Add the items of the next semester to the RAM sheet | Hasan Bingölbali, Demet Yayla, Erim Erkin Doğan, Atilla Türkmen, Cahit Arda Öz| 12-05-2022, 17.00 |
 |Assigning annotation node as an interface and connecting them to necessary nodes in [Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Use-Case-Diagram)|Can Atakan Uğur|12-05-2022, 17.00|
 |Fill the detailed information such as duration, reviewer etc. not filled in RAM|Everyone|12-05-2022, 23:00|
-TODO:
-|Class diagram review|Everyone|To be done on 12-05-2022 gathered meeting|
-|Update annotations in [Requirements](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) and Class Diagram|Everyone|To be done on 12-05-2022 gathered meeting|
-|Add the functions for events to RegisteredUser class|Everyone|To be done on 12-05-2022 gathered meeting|
+
+TODO for next meeting:
+- Class diagram review
+- Update annotations in [Requirements](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) and Class Diagram
+- Add the functions for events to RegisteredUser class
