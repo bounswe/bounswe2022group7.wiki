@@ -58,7 +58,9 @@ Here you can find weekly effort reports of "Name Surname"
 </details>
 
 <details>
-<summary><strong>Week 3</strong></summary>
+<summary><strong>Week 5</strong></summary>
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
 |Attend to [Meeting #8](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%238)|1 hour 30 mins|Meeting|-|
 |Add HomePage class to Class Diagram|1 hour 30 mins|Design & Documentation|[#100](https://github.com/bounswe/bounswe2022group7/issues/100)|
 |Clean up and upload meeting report with Cahit Arda Öz|1 hour 20 mins|Documentation|-|
