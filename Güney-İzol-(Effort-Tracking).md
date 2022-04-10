@@ -48,4 +48,4 @@ This week I got familiar with git and GitHub. I also created our Slack workspace
 
 Our team meetings also included a large amount of design work besides the individual work outside of the meetings. I tried to actively participate in the discussions and the design works that we have done as a group in the meetings.
 
-I took part in creating the Artist and ArtItem classes and also several other small classes. I also took part in use case diagram, especially in Artist related use cases.
+I took part in creating the Artist and ArtItem classes and also several other small classes. I also took part in creating the use case diagram, especially in Artist related use cases.
