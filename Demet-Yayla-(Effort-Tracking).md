@@ -56,3 +56,11 @@ Here you can find weekly effort reports of "Name Surname"
 | Attended to [Meeting #7](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%237) | 120 minutes | Meeting | - |
 
 </details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+|Attend to [Meeting #8](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%238)|1 hour 30 mins|Meeting|-|
+|Add HomePage class to Class Diagram|1 hour 30 mins|Design & Documentation|[#100](https://github.com/bounswe/bounswe2022group7/issues/100)|
+|Clean up and upload meeting report with Cahit Arda Öz|1 hour 20 mins|Documentation|-|
+|Edit effort tracking|10 mins|Documentation|-|
+</details>
