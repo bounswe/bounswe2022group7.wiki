@@ -63,7 +63,7 @@ Action Items
 |Assigning annotation node as an interface and connecting them to necessary nodes in [Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Use-Case-Diagram)|Can Atakan Uğur|12-05-2022, 17.00|
 |Fill the detailed information such as duration, reviewer etc. not filled in RAM|Everyone|12-05-2022, 23:00|
 
-TODO for next meeting:
+## TODO For The Next Meeting:
 - Class diagram review
 - Update annotations in [Requirements](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft)) and Class Diagram
 - Add the functions for events to RegisteredUser class
