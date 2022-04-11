@@ -25,6 +25,7 @@
     * [1.2.6. Bidding](#126-bidding)
     * [1.2.7. Recommendation System](#127-recommendation)
     * [1.2.8. Artistic Value Calculation](#128-artistic-value-calculation)
+    * [1.2.9. Annotation](#129-annotation)
 
 * [2\. Non-Functional Requirements](#2-non-functional-requirements)
   * [2.1 Annotations](#21-annotations)
@@ -213,7 +214,17 @@
 
 * 1.2.8.2: Custom coefficients shall be used to calculate a user's activity points.
 
-
+### 1.2.9 Annotation
+* 1.2.9.1: System shall allow registered users to create hyperlink for a text piece the user writes.
+    * 1.2.9.1.1: System shall allow registered users to create hyperlink for a text piece the user writes in their discussion post.
+    * 1.2.9.1.2: System shall allow registered users to create hyperlink for a text piece the user writes in comment sections for exhibitions and art items.
+    * 1.2.9.1.3: System shall allow artists to create hyperlink for a text piece the artist writes in their own exhibitions' descriptions and online galleries' descriptions.
+    * 1.2.9.1.4: System shall allow artists to create hyperlink for a text piece the artist writes in their own art items' descriptions.
+* 1.2.9.2: System shall allow registered users to annotate content with customized textual data.
+    * 1.2.9.2.1: System shall allow registered user to annotate discussion posts they create with corresponding customized textual data.
+    * 1.2.9.2.2: System shall allow registered user to annotate the exhibitions and online galleries they create with corresponding customized textual data.
+    * 1.2.9.2.3: System shall allow registered user to annotate their own art items with corresponding customized textual data.
+* 1.2.9.1.3: System shall allow annotating discussion posts, art items, exhibitions and online galleries target URL being a link implying a page with collection of bookmarked items and an empty body (see [Annotations Research *Bookmarking Content* part](https://github.com/bounswe/bounswe2022group7/wiki/Annotations-Research#bookmarking-content)). 
 
 # 2\. Non-Functional Requirements
 
