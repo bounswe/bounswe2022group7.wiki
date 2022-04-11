@@ -61,6 +61,7 @@
 - [Repository Search](https://github.com/bounswe/bounswe2022group7/wiki/Repository-Research)
 - [Using Git and Github](https://github.com/bounswe/bounswe2022group7/wiki/Using-Git-and-Github)
 - [Similar Website Research](https://github.com/bounswe/bounswe2022group7/wiki/Similar-Website-Research)
+- [Annotations Research](https://github.com/bounswe/bounswe2022group7/wiki/Annotations-Research)
 
 ### 📑 Templates
 
