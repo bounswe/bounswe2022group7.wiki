@@ -14,6 +14,7 @@
     * [1.1.10. Profile Page](#1110-profile-page)
     * [1.1.11. Reporting and Blocking](#1111-reporting-and-blocking)
     * [1.1.12. Communications](#1112-communications)
+    * [1.1.13. Annotations](#1113-annotations)
 
   * [1.2. System Requirements](#12-system-requirements)
     * [1.2.1. Registered User/Artist Data](#121-registered-userartist-data)
@@ -134,9 +135,21 @@
 ### 1.1.12 Communications
 * 1.1.12.1: All users shall be able to view existing comments made by other users.
 * 1.1.12.2: Registered users and artists shall be able to comment on existing entries, which include exhibitions, online galleries, collections, or pieces of art.
-* 1.1.12.2: Registered users and artists shall be able to upvote and downvote comments of other users.
-* 1.1.12.3: Registered users and artists shall be able to follow other users.
-* 1.1.12.4: Registered users and artists shall be notified about activities done by followed users.
+* 1.1.12.3: Registered users and artists shall be able to upvote and downvote comments of other users.
+* 1.1.12.4: Registered users and artists shall be able to follow other users.
+* 1.1.12.5: Registered users and artists shall be notified about activities done by followed users.
+
+### 1.1.13 Annotations
+* 1.1.13.1: Registered users shall be able to annotate text pieces with corresponding links.
+* 1.1.13.1.1: Registered users shall be able to annotate text pieces in discussion posts.
+* 1.1.13.1.2: Registered users shall be able to annotate text pieces in comment sections.
+* 1.1.13.1.3: Artists shall be able to annotate text pieces in their own exhibition descriptions and online gallery descriptions.
+* 1.1.13.1.4: Artists shall be able to annotate text pieces in their own art item descriptions.
+* 1.1.13.2: Registered users shall be able to annotate various content by adding custom labels.
+* 1.1.13.2.1: Registered users shall be able to label discussion posts.
+* 1.1.13.2.2: Artists shall be able to label their own exhibition and online galleries.
+* 1.1.13.2.3: Artists shall be able to label their own art items.
+* 1.1.13.3: Registered users shall be able to bookmark discussion posts, art items, exhibitions and online galleries.
 
 ## 1.2 System Requirements
 
@@ -206,8 +219,10 @@
 
 ## 2.1 Annotations
 
-* 2.1.1 Annotations shall comply with the [W3C Web Annotation Data Model]().
-* 2.1.2 Annotations shall follow [W3C standards]().
+* 2.1.1 Annotations shall comply with the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/#annotations
+).
+* 2.1.2 Annotations shall follow [W3C standards](https://www.w3.org/TR/annotation-model/#annotations
+).
 
 ## 2.2 Accessibility
 * 2.2.1 Platform shall support English language.
