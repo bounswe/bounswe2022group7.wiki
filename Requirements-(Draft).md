@@ -25,7 +25,7 @@
     * [1.2.6. Bidding](#126-bidding)
     * [1.2.7. Recommendation System](#127-recommendation)
     * [1.2.8. Artistic Value Calculation](#128-artistic-value-calculation)
-    * [1.2.9. Annotation](#129-annotation)
+    * [1.2.9. Annotations](#129-annotations)
 
 * [2\. Non-Functional Requirements](#2-non-functional-requirements)
   * [2.1 Annotations](#21-annotations)
@@ -141,11 +141,11 @@
 * 1.1.12.5: Registered users and artists shall be notified about activities done by followed users.
 
 ### 1.1.13 Annotations
-* 1.1.13.1: Registered users shall be able to annotate text pieces with corresponding links.
-    * 1.1.13.1.1: Registered users shall be able to annotate text pieces in discussion posts.
-    * 1.1.13.1.2: Registered users shall be able to annotate text pieces in comment sections.
-    * 1.1.13.1.3: Artists shall be able to annotate text pieces in their own exhibition descriptions and online gallery descriptions.
-    * 1.1.13.1.4: Artists shall be able to annotate text pieces in their own art item descriptions.
+* 1.1.13.1: Registered users shall be able to annotate text segments with corresponding links.
+    * 1.1.13.1.1: Registered users shall be able to annotate text segments in discussion posts.
+    * 1.1.13.1.2: Registered users shall be able to annotate text segments in comment sections.
+    * 1.1.13.1.3: Artists shall be able to annotate text segments in their own exhibition descriptions and online gallery descriptions.
+    * 1.1.13.1.4: Artists shall be able to annotate text segments in their own art item descriptions.
 * 1.1.13.2: Registered users shall be able to annotate various content by adding custom labels.
     * 1.1.13.2.1: Registered users shall be able to label discussion posts.
     * 1.1.13.2.2: Artists shall be able to label their own exhibition and online galleries.
@@ -214,17 +214,17 @@
 
 * 1.2.8.2: Custom coefficients shall be used to calculate a user's activity points.
 
-### 1.2.9 Annotation
-* 1.2.9.1: System shall allow registered users to create hyperlink for a text piece the user writes. [1.1.13.1]
-    * 1.2.9.1.1: System shall allow registered users to create hyperlink for a text piece the user writes in their discussion post.[1.1.13.1.1]
-    * 1.2.9.1.2: System shall allow registered users to create hyperlink for a text piece the user writes in comment sections for exhibitions and art items.[1.1.13.1.2]
-    * 1.2.9.1.3: System shall allow artists to create hyperlink for a text piece the artist writes in their own exhibitions' descriptions and online galleries' descriptions.[1.1.13.1.3]
-    * 1.2.9.1.4: System shall allow artists to create hyperlink for a text piece the artist writes in their own art items' descriptions.[1.1.13.1.4]
+### 1.2.9 Annotations
+* 1.2.9.1: System shall allow registered users to create hyperlink for a text segment that they write. [1.1.13.1]
+    * 1.2.9.1.1: System shall allow registered users to create hyperlink for a text segment that they write in their discussion post.[1.1.13.1.1]
+    * 1.2.9.1.2: System shall allow registered users to create hyperlink for a text segment that they write in comment sections for exhibitions and art items.[1.1.13.1.2]
+    * 1.2.9.1.3: System shall allow artists to create hyperlink for a text segment they write in their own exhibitions' descriptions and online galleries' descriptions.[1.1.13.1.3]
+    * 1.2.9.1.4: System shall allow artists to create hyperlink for a text segment they write in their own art items' descriptions.[1.1.13.1.4]
 * 1.2.9.2: System shall allow registered users to annotate content with customized textual data.[1.1.13.2]
-    * 1.2.9.2.1: System shall allow registered user to annotate discussion posts they create with corresponding customized textual data.[1.1.13.2.1]
-    * 1.2.9.2.2: System shall allow registered user to annotate the exhibitions and online galleries they create with corresponding customized textual data.[1.1.13.2.2]
-    * 1.2.9.2.3: System shall allow registered user to annotate their own art items with corresponding customized textual data.[1.1.13.2.3]
-* 1.2.9.1.3: System shall allow annotating discussion posts, art items, exhibitions and online galleries target URL being a link implying a page with collection of bookmarked items and an empty body (see [Annotations Research *Bookmarking Content* part](https://github.com/bounswe/bounswe2022group7/wiki/Annotations-Research#bookmarking-content)). [1.1.13.3]
+    * 1.2.9.2.1: System shall allow registered users to annotate discussion posts they create with corresponding customized textual data.[1.1.13.2.1]
+    * 1.2.9.2.2: System shall allow registered users to annotate the exhibitions and online galleries they create with corresponding customized textual data.[1.1.13.2.2]
+    * 1.2.9.2.3: System shall allow registered users to annotate their own art items with corresponding customized textual data.[1.1.13.2.3]
+* 1.2.9.1.3: System shall allow registered users to bookmark discussion posts, art items, exhibitions and online galleries. [1.1.13.3]
 
 # 2\. Non-Functional Requirements
 
