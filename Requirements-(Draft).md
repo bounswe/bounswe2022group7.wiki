@@ -142,7 +142,7 @@
 
 ### 1.1.13 Annotations
 * 1.1.13.1: Registered users shall be able to annotate text pieces with corresponding links.
-* 1.1.13.1.1: Registered users shall be able to annotate text pieces in discussion posts.
+    * 1.1.13.1.1: Registered users shall be able to annotate text pieces in discussion posts.
     * 1.1.13.1.2: Registered users shall be able to annotate text pieces in comment sections.
     * 1.1.13.1.3: Artists shall be able to annotate text pieces in their own exhibition descriptions and online gallery descriptions.
     * 1.1.13.1.4: Artists shall be able to annotate text pieces in their own art item descriptions.
