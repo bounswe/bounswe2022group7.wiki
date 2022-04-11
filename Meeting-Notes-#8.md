@@ -23,10 +23,10 @@ Note Taker: Demet Yayla
 - [ ] Hasan Bingölbali
 
 ## Agenda
-Review the TA feedback from the last PS
-Identify the sequence diagrams that need to be created
-Discussing how much the software design documents cover the project and whether there are any conflicts.
-Plan out the steps to be taken after the sequence diagrams are created
+- Review the TA feedback from the last PS
+- Identify the sequence diagrams that need to be created
+- Discussing how much the software design documents cover the project and whether there are any conflicts.
+- Plan out the steps to be taken after the sequence diagrams are created
 
 ## Discussions
 - Talked about the feedback from the last meeting. 
