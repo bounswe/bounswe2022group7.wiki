@@ -62,7 +62,7 @@ Action Items
 | Add the items of the next semester to the RAM sheet | Hasan Bingölbali, Demet Yayla, Erim Erkin Doğan, Atilla Türkmen, Cahit Arda Öz| 12-05-2022, 17.00 |
 |Assigning annotation node as an interface and connecting them to necessary nodes in [Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Use-Case-Diagram)|Can Atakan Uğur|12-05-2022, 17.00|
 |Fill the detailed information such as duration, reviewer etc. not filled in RAM|Everyone|12-05-2022, 23:00|
-|Benzer featurelar ile ilgil Use Case'lerin birleştirilmesi|Musa Şimşek|12-05-2022, 17.00|
+| Combining use cases containing similar features|Musa Şimşek|12-05-2022, 17.00|
 
 ## TODO For The Next Meeting:
 - Class diagram review
