@@ -142,14 +142,14 @@
 
 ### 1.1.13 Annotations
 * 1.1.13.1: Registered users shall be able to annotate text pieces with corresponding links.
-* 1.1.13.1.1: Registered users shall be able to annotate text pieces in discussion posts.
-* 1.1.13.1.2: Registered users shall be able to annotate text pieces in comment sections.
-* 1.1.13.1.3: Artists shall be able to annotate text pieces in their own exhibition descriptions and online gallery descriptions.
-* 1.1.13.1.4: Artists shall be able to annotate text pieces in their own art item descriptions.
+        * 1.1.13.1.1: Registered users shall be able to annotate text pieces in discussion posts.
+        * 1.1.13.1.2: Registered users shall be able to annotate text pieces in comment sections.
+        * 1.1.13.1.3: Artists shall be able to annotate text pieces in their own exhibition descriptions and online gallery descriptions.
+        * 1.1.13.1.4: Artists shall be able to annotate text pieces in their own art item descriptions.
 * 1.1.13.2: Registered users shall be able to annotate various content by adding custom labels.
-* 1.1.13.2.1: Registered users shall be able to label discussion posts.
-* 1.1.13.2.2: Artists shall be able to label their own exhibition and online galleries.
-* 1.1.13.2.3: Artists shall be able to label their own art items.
+        * 1.1.13.2.1: Registered users shall be able to label discussion posts.
+        * 1.1.13.2.2: Artists shall be able to label their own exhibition and online galleries.
+        * 1.1.13.2.3: Artists shall be able to label their own art items.
 * 1.1.13.3: Registered users shall be able to bookmark discussion posts, art items, exhibitions and online galleries.
 
 ## 1.2 System Requirements
