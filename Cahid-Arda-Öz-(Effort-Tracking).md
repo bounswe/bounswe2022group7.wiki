@@ -74,7 +74,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Add pages to wiki for the Class Diagram and the Sequence diagrams. Updating the wiki sidebar. | 15 minutes | Documentation | - |
 | Updating the acceptance criteria of the scenarios according to the most recent requirements. | 30 minutes | Documentation | [#58](https://github.com/bounswe/bounswe2022group7/issues/58) |
-| Reviewing the software design diagrams. Looked for ways of simplfying the search section in the requirements, use case and class diagrams. Also looked for redundencies in the class diagram. Took notes to present these to the team in the next meeting. | 60 minutes | Documentation | - |
+| Reviewing the software design diagrams. Looked for ways of simplfying the search section in the requirements, use case and class diagrams. Also looked for redundencies in the class diagram. Took notes to present these to the team in the next meeting. | 60 minutes | Documentation | [#91](https://github.com/bounswe/bounswe2022group7/issues/91) |
 </details>
 
 <details>
