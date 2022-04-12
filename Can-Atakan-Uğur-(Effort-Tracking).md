@@ -131,3 +131,17 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 </details>
 
+<details>
+<summary><strong>Week 7</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+| | | | |
+
+**Total Time:** 
+
+**Summary:** 
+
+</details>
+
