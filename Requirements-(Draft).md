@@ -6,7 +6,7 @@
     * [1.1.2. Sign In](#112-sign-in)
     * [1.1.3. Guest Users](#113-guest-users)
     * [1.1.4. Discussion Forum](#114-discussion-forum)
-    * [1.1.5. Exhibitions](#115-exhibitions)
+    * [1.1.5. Events](#115-events)
     * [1.1.6. Copyright](#116-copyright)
     * [1.1.7. Account Verification](#117-account-verification)
     * [1.1.8. Bidding](#118-bidding)
@@ -19,7 +19,7 @@
   * [1.2. System Requirements](#12-system-requirements)
     * [1.2.1. Registered User/Artist Data](#121-registered-userartist-data)
     * [1.2.2. Discussion Forum](#122-discussion-forum)
-    * [1.2.3. Exhibitions](#123-exhibitions)
+    * [1.2.3. Events](#123-events)
     * [1.2.4. Copyright](#124-copyright)
     * [1.2.5. Account Verification](#125-account-verification)
     * [1.2.6. Bidding](#126-bidding)
@@ -80,14 +80,28 @@
 * 1.1.4.2: Discussions shall include an upvoting system where registered users can upvote or downvote posts.
 * 1.1.4.3: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
 
-### 1.1.5 Exhibitions
+### 1.1.5 Events
 
-* 1.1.5.1: Artists shall be able to arrange exhibitions by themselves or collaboratively.
-* 1.1.5.2: Artists shall be able to arrange exhibitions online or physically using the platform.
-* 1.1.5.3: Users shall be able to mark their geographic locations via the platform using geotagging when they are attending a physical exhibition. [1.2.3.3]
-* 1.1.5.4: Artists shall be able to notify their followers about physical exhibitions
-* 1.1.5.5: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or physical, location, date and time, artist, curator, proximity to user location. [1.2.3.1]
-* 1.1.5.6: Users shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
+* 1.1.5.1: Artists shall be able to arrange events by themselves or collaboratively.
+* 1.1.5.2: Artists shall be able to edit events. [1.2.3.5]
+  * 1.1.5.2.1: Artists shall be able to add collaborators to events.
+  * 1.1.5.2.2: Artists shall be able to remove collaborators from events.
+  * 1.1.5.2.3: Artists shall be able to edit event information (title, description, time, etc.).  
+  * 1.1.5.2.4: Artists shall be able to edit event location in Physical Exhibitions.
+  * 1.1.5.2.5: Artists shall be able to edit external platform links in Online Galleries.
+* 1.1.5.3: Artists shall be able to remove events they created. [1.2.3.6]
+* 1.1.5.4: Artists shall be able to arrange **Online Galleries** using the platform.
+   * 1.1.5.4.1: Artists shall be able to add art items to Online Galleries.
+   * 1.1.5.4.2: Artists shall be able to remove art items from Online Galleries.
+   * 1.1.5.4.3: Artists shall be able to indicate and link an outside platform for their Online Galleries if they choose to host it in another platform.
+* 1.1.5.5: Artists shall be able to arrange **Physical Exhibitions** using the platform.
+   * 1.1.5.5.1: Artists shall be able to mark event location in Physical Exhibitions. [1.2.3.2]
+   * 1.1.5.5.2: Artists shall be able to notify their followers about Physical Exhibitions.
+   * 1.1.5.5.3: Users shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
+   * 1.1.5.5.4: Users shall be able to mark their geographic locations via the platform using geotagging when they are attending a Physical Exhibition. [1.2.3.3]
+* 1.1.5.6: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or physical, location, date and time, artist, curator, proximity to user location. [1.2.3.1]
+* 1.1.5.7: Users shall be able to indicate that their participation in the event. [1.2.3.7]
+* 1.1.5.8: Users shall be able to cancel their participation to a event. [1.2.3.7]
 
 ### 1.1.6 Copyright
 
@@ -172,12 +186,15 @@
 * 1.2.2.2: System shall include a semantic search system that associates a query with entries on the forum based on similarity. This feature will allow users and artists to find content from the titles and bodies of entries on the forum. [1.1.4.6] 
 * 1.2.2.3: System shall display entries in the discussion forum based on the upvotes received, making the most upvoted ones appear at the top.[1.1.4.2]
 
-### 1.2.3 Exhibitions
+### 1.2.3 Events
 
-* 1.2.3.1: System shall be able to filter art exhibitions based on different features. These features shall include: whether it is online or physical, location, date and time, artist, curator, proximity to user location. [1.1.5.5]
-* 1.2.3.2: System shall include a map that visually shows locations of physical events. [1.1.5.6]
-* 1.2.3.3: System shall keep track of the geotagging information of the physically held events. This information will be used to infer which physical events the user has attended. [1.1.5.3]
-* 1.2.3.4: System shall allow only the users with sufficient artistic value points to create any kind of exhibitions (online galleries, physical exhibitions, etc.)
+* 1.2.3.1: System shall be able to filter art exhibitions based on different features. These features shall include: whether it is online or physical, location, date and time, artist, curator, proximity to user location. [1.1.5.6]
+* 1.2.3.2: System shall include a map that visually shows locations of physical events. [1.1.5.5.1]
+* 1.2.3.3: System shall keep track of the geotagging information of the physically held events. This information will be used to infer which physical events the user has attended. [1.1.5.5.4]
+* 1.2.3.4: System shall allow only the users with sufficient artistic value points to create any kind of event. (Online galleries, Physical exhibitions)
+* 1.2.3.5: System shall only allow the users who created the event to edit it. [1.1.5.2]
+* 1.2.3.6: System shall only allow the users who created the event to remove it. [1.1.5.3]
+* 1.2.3.7: System shall keep track of participating users. [1.1.5.7] [1.1.5.8]
 
 ### 1.2.4 Copyright
 
