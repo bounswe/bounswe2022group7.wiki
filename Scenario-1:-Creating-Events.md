@@ -20,12 +20,15 @@
 - Already logged in to the platform and is on the home page
 
 **Acceptance Criteria**
-- 1.1.5.1: Artists shall be able to arrange exhibitions by themselves or collaboratively.
-- 1.1.5.4: Artists shall be able to notify their followers about physical exhibitions.
-- 1.2.5.1: When a user or an artist applies to be verified, system shall be able to verify their account based on calculated artistic values.
-- 1.2.1.7: System shall keep track of the geotagging information of the user whenever a user attends a physical event and activates their geotagging.
-- 1.1.5.5: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location.
-- 1.1.5.6: User shall be able to view physical exhibitions on a map showing their location.
+- 1.1.5.5: Artists shall be able to arrange Physical Exhibitions using the platform.
+- 1.1.5.5.1: Artists shall be able to mark event location in Physical Exhibitions. [1.2.3.2]
+- 1.1.5.5.2: Artists shall be able to notify their followers about Physical Exhibitions.
+- 1.1.5.5.3: Users shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
+- 1.1.9.1: The home page shall highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
+- 1.1.9.2: The home page shall be customized for registered users with upcoming events and artworks of the followed artists.
+- 1.2.3.2: System shall include a map that visually shows locations of physical events. [1.1.5.5.1]
+- 1.2.3.4: System shall allow only the users with sufficient artistic value points to create any kind of event. (Online galleries, Physical exhibitions)
+
 
 **User Story**
 <p>
