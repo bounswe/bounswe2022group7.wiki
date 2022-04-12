@@ -31,3 +31,26 @@ Here you can find weekly effort reports of Hasan Bingölbali
 
 This week we have worked on creating comprehensive senarios and their visualization.
 </details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Continue work on the questions to be asked during the customer meeting |30 mins| Documentation| - |
+| Read and review the report of customer answers |40 mins| Documentation| - |
+
+</details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attend problem session and listen for the feedback of the teaching assistant | 40 mins|Communication| -| 
+| Attend [weekly meeting #4](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234) | 50 mins|Communication| -| 
+| Continue work on requirements that required modification in accordance with the answers of the customer. Worked on the answer of the first question in the [customer report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)|40 mins| Documentation| [#69](https://github.com/bounswe/bounswe2022group7/issues/69) |
+| Review the update in requirements regarding the answer to the sixth question in the [customer report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report) and follow it's review process|20 mins| Documentation| [#80](https://github.com/bounswe/bounswe2022group7/issues/80) |
+| Attend [weekly meeting #5](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%235) | 50 mins|Communication| -|
+| Attend [weekly meeting #6](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236) | 180 mins|Communication| -| 
+| Fill the Use Case Diagram by collaborating with my teammates  | 240 mins| [#95](https://github.com/bounswe/bounswe2022group7/issues/95) |
