@@ -6,7 +6,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
-|Making research on & updating issue labels| 30 minutes|Research, Documentation|[Details](https://github.com/bounswe/bounswe2022group7/issues/14)|
+|Making research on & updating issue labels| 30 minutes|Research & Documentation|[Details](https://github.com/bounswe/bounswe2022group7/issues/14)|
 |Creating my personal Wiki page | 30 minutes | Documentation |[Details](https://github.com/bounswe/bounswe2022group7/issues/17) |
 |Making research on the format of the meeting reports | 15 minutes | Research |[Details](https://github.com/bounswe/bounswe2022group7/issues/16) |
 |Preparing a meeting report template | 30 minutes | Documentation |[Details](https://github.com/bounswe/bounswe2022group7/issues/18) |
@@ -100,9 +100,9 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 |Adding "Bidding" use case to the use case diagram| 1 hour | Design |[Details](https://github.com/bounswe/bounswe2022group7/issues/75) |
 |Team Meeting #6 | 3.5 hours | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236)|
 |Reviewing the final version of the use case diagram and making necessary updates| 1.5 hour | Design |[Details](https://github.com/bounswe/bounswe2022group7/issues/85) |
-|Meeting with Demet Yayla to review current work, and make a plan and assign the work to the team members | 1 hour | Meeting and Planning | [Details](https://github.com/bounswe/bounswe2022group7/issues/86)|
+|Meeting with Demet Yayla to review current work, and make a plan and assign the work to the team members | 1 hour | Meeting & Planning | [Details](https://github.com/bounswe/bounswe2022group7/issues/86)|
 |Creating a draft for the Class Diagram | 40 minutes |Design| [Details](https://github.com/bounswe/bounswe2022group7/issues/86)|
-|Working on the "Artist" and "ArtItem" classes" for the Class Diagram| 1 hour | Design |[Details](https://github.com/bounswe/bounswe2022group7/issues/87) |
+|Working on the "Artist" and "ArtItem" classes for the Class Diagram| 1 hour | Design |[Details](https://github.com/bounswe/bounswe2022group7/issues/87) |
 |Team Meeting #7 | 2 hours | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%237)|
 
 
@@ -112,4 +112,22 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 </details>
 
+
+<details>
+<summary><strong>Week 6</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+|Team Meeting #8 | 1.5 hour | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%238)|
+|Prepare a research document about Annotations| 2 hours |Research & Documentation| [Issue](https://github.com/bounswe/bounswe2022group7/issues/104) and the [Research Report](https://github.com/bounswe/bounswe2022group7/wiki/Annotations-Research)|
+|Write requirements related to Annotations with Demet Yayla | 1 hour | Meeting & Documentation | [Details](https://github.com/bounswe/bounswe2022group7/issues/105)|
+|Add use cases about Annotations to the Use Case Diagram | 1 hour | Design | [Details](https://github.com/bounswe/bounswe2022group7/issues/106)|
+|Edit the Class Diagram on a meeting with Demet Yayla and Cahid Arda Öz | 1.5 hour | Meeting & Design | The main purpose of the meeting was to complete [this task](https://github.com/bounswe/bounswe2022group7/issues/107). However, we noticed there were some other problems in our Class Diagram and worked on those collaboratively on Lucidchart. We updated the placement of classes, relationship between them and functions and state variables.|
+
+**Total Time:** 7h
+
+**Summary:** This week, although I am still trying my best, there are still many things to be accomplished. Since we did not have much information about annotations, it took some time for me to get familiar with the notion and explain it to my team. Both my team and myself individually, are behind our plans. I should try harder and finalize my work on the Class Diagram and complete Sequence Diagram for annotating as soon as possible. Afterwards, I shall start working on the project planning before Milestone 1.
+
+</details>
 
