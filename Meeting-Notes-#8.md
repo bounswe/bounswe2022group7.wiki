@@ -59,7 +59,7 @@ Action Items
 | Upload the last use case, class diagrams to the Wiki | Cahid Arda Öz | 11-05-2022, 17.00 |
 | Add the items covering until the end of this week to the RAM sheet | Can Atakan Uğur, Aziza Mankenova, Mehmet Emin İpekdal | 12-05-2022, 17.00 |
 | Add the items from the end of this week until the end of this semester to the RAM sheet | Ali Can Milani, Oğuz Pançuk, Musa Şimşek, Güney İzol| 12-05-2022, 17.00 |
-| Add the items of the next semester to the RAM sheet | Hasan Bingölbali, Demet Yayla, Erim Erkin Doğan, Atilla Türkmen, Cahit Arda Öz| 12-05-2022, 17.00 |
+| Add the items of the next semester to the RAM sheet | Hasan Bingölbali, Demet Yayla, Erim Erkin Doğan, Atilla Türkmen, Cahid Arda Öz| 12-05-2022, 17.00 |
 |Assigning annotation node as an interface and connecting them to necessary nodes in [Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Use-Case-Diagram)|Can Atakan Uğur, Demet Yayla|12-05-2022, 17.00|
 |Fill the detailed information such as duration, reviewer etc. not filled in RAM|Everyone|12-05-2022, 23:00|
 | Combining use cases containing similar features|Musa Şimşek|12-05-2022, 17.00|
