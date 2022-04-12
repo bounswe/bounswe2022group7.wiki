@@ -67,4 +67,18 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Contributing to and reviewing the [report from meeting 8](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%238) | 40 minutes | Documentation | [#101](https://github.com/bounswe/bounswe2022group7/issues/101) |
 </details>
 
+<details>
+<summary><strong>Week 7</strong></summary>
 
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Add pages to wiki for the Class Diagram and the Sequence diagrams. Updating the wiki sidebar. | 15 minutes | Documentation | - |
+</details>
+
+<details>
+<summary><strong>Template</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|  |  |  |  |
+</details>
