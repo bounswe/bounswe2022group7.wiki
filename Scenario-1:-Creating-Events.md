@@ -19,6 +19,14 @@
 - Uses the platform regularly to share his artwork and engage with his followers and other artists
 - Already logged in to the platform and is on the home page
 
+**Acceptance Criteria**
+- 1.1.5.1: Artists shall be able to arrange exhibitions by themselves or collaboratively.
+- 1.1.5.4: Artists shall be able to notify their followers about physical exhibitions.
+- 1.2.5.1: When a user or an artist applies to be verified, system shall be able to verify their account based on calculated artistic values.
+- 1.2.1.7: System shall keep track of the geotagging information of the user whenever a user attends a physical event and activates their geotagging.
+- 1.1.5.5: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location.
+- 1.1.5.6: User shall be able to view physical exhibitions on a map showing their location.
+
 **User Story**
 <p>
 After graduating from Mimar Sinan Fine Arts University, Mr. Tenekecioğlu decides to pursue a career on painting. He wants to meet and interact with other art enthusiasts. Moreover, due to the ongoing pandemic, he has had difficulties attracting and reaching people by old-school leaflets. He also could not easily engage with as many people as he would like to who are truly interested in the kind of work that he does. As a result he signed up to our platform to keep up with the other art lovers and overcome those aforementioned problems.
@@ -64,13 +72,3 @@ He then clicks "Create Event" button on the bottom right of the pop-up. A "Succe
 - He sees the event on the home page.
 
 ![image](https://user-images.githubusercontent.com/26660856/159450541-59c89069-e280-4dd5-b7f2-ae35662088ff.png)
-
-
-
-**Acceptance Criteria**
-- 1.1.5.1: Artists shall be able to arrange exhibitions by themselves or collaboratively.
-- 1.1.5.4: Artists shall be able to notify their followers about physical exhibitions.
-- 1.2.5.1: When a user or an artist applies to be verified, system shall be able to verify their account based on calculated artistic values.
-- 1.2.1.7: System shall keep track of the geotagging information of the user whenever a user attends a physical event and activates their geotagging.
-- 1.1.5.5: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or offline, location, date and time, artist, curator, proximity to user location.
-- 1.1.5.6: User shall be able to view physical exhibitions on a map showing their location.
