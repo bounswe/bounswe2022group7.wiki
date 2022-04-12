@@ -20,15 +20,14 @@
 * He has an artist profile in the platform.
 
 ### Acceptance Criteria
-- 1.1.1.1: Guest users shall be able to register for an account by providing an email address and a password.
-- 1.1.1.6: Guest users shall choose their account type, "Artist" or a "Regular User"
-- 1.1.6.1: Artists shall be able to demand copyright protection for their art items.
-- 1.1.6.2: Users and artists shall be able to report infringements of copyright.
-- 1.1.9.3.3 Users shall be able to report the art works and the artists for copyright infringement by filling the details about the original art work.
+
+- 1.1.11.3 Users shall be able to report an art work, an artist, a regular user, a forum post, a comment, or an online or physical exhibition.
+- 1.1.11.3.3 Users shall be able to report the art works and the artists for copyright infringement by filling the details about the original art work.
 - 1.2.4.1: System shall be able to issue copyright protection for the art items [1.1.6.1]
 - 1.2.4.2: System shall be able to provide the users with a way to send their reports about copyright infringements.
-- 1.2.4.3: After considerations, system shall take an action on the valid reports by penalizing the violator.
 - 1.2.4.3.1: System shall immediately remove the post that is deemed to be violating the copyrights of the original artist.
+- 1.2.4.3.2: System might take the actions on its sole decision including but not limited to restricting the violator's account from posting for a duration, dropping his/her verification status or his/her account's level, or even completely deleting his/her account.
+
 
 ### Scenario
 
