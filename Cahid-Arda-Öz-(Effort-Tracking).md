@@ -73,6 +73,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Add pages to wiki for the Class Diagram and the Sequence diagrams. Updating the wiki sidebar. | 15 minutes | Documentation | - |
+| Updating the acceptance criteria of the scenarios according to the most recent requirements. | 30 minutes | Documentation | [#58](https://github.com/bounswe/bounswe2022group7/issues/58) |
 </details>
 
 <details>
