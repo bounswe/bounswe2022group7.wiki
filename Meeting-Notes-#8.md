@@ -48,7 +48,7 @@ Action Items
 | Create “copyright handling” sequence diagram, update requirements and other two diagrams if need be | Cahid Arda Öz, *Oğuz Pançuk*(reviewer)| 12-05-2022, 17.00  |
 | Create “copyright reporting” sequence diagram, update requirements and other two diagrams if need be | Mehmet Emin İpekdal, *Erim Erkin Doğan*(reviewer) | 12-05-2022, 17.00  |
 | Create “writing a comment” sequence diagram, update requirements and o ther two diagrams if need be | Güney İzol, *Atilla Türkmen* (reviewer)| 12-05-2022, 17.00  |
-| Create “annotation” sequence diagram, update requirements and other two diagrams if need be | Can Atakan Uğur, Demet Yayla| 12-05-2022, 17.00  |
+| Create “annotation” sequence diagram, update requirements and other two diagrams if need be | Can Atakan Uğur, *Demet Yayla*(reviewer)| 12-05-2022, 17.00  |
 | Create “attend event” sequence diagram, update requirements and other two diagrams if need be |Musa Şimşek, *Güney İzol*(reviewer) | 12-05-2022, 17.00  |
 | Create “reply to thread” sequence diagram, update requirements and other two diagrams if need be |Hasan Bingölbali, *Mehmet Emin İpekdal*(reviewer)| 12-05-2022, 17.00  |
 | Create “search and filter” sequence diagram, update requirements and other two diagrams if need be |Oğuz Pançuk,*Cahid Arda Öz*(reviewer) | 12-05-2022, 17.00 |
