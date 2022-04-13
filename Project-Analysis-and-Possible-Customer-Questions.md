@@ -1,5 +1,7 @@
 # Project Description Analysis and Relevant Questions
 
+*Author: Cahid Arda Öz*
+
 ## Paragraph 1
 With the pandemic, virtual museums, and art galleries have become prevalent worldwide. People can partake in cultural activities by virtually visiting such places.
 
