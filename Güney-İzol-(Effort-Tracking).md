@@ -58,7 +58,7 @@ I took part in creating the Artist and ArtItem classes and also several other sm
 | -------- | ------------ | ---------------- |
 | Team Meetings (several times this week) | 5 hours | Collaboration & Planning & Design |
 | Work on the use case and class diagrams (individually) | 3 hours | Documentation & Design |
-| Create a sequence diagram for writing a comment | 1 hours | Documentation & Design |
+| Create a [sequence](https://github.com/bounswe/bounswe2022group7/issues/112) diagram for writing a comment | 1 hours | Documentation & Design |
 
 We kept working on our diagrams. We also assigned responsibilities for the milestone and project plan.
 </details>
