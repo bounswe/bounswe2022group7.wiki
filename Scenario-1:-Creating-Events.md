@@ -54,7 +54,7 @@ He then clicks "Create Event" button on the bottom right of the pop-up. A "Succe
 **Action List**
 1. Tan Tenekecioğlu visits the home page. He wants to create an event for his art exhibition. He clicks the "New Event" button.
 
-![image](https://user-images.githubusercontent.com/26660856/159450860-e29954e3-2db0-48d2-9fac-443bc9590396.png)
+![Group 93](https://user-images.githubusercontent.com/60221908/163281905-86f3ad75-1b6f-4ff3-a57b-679aecf92c29.png)
 
 
 2. He fills in the form in the pop-up window.
@@ -64,9 +64,10 @@ He then clicks "Create Event" button on the bottom right of the pop-up. A "Succe
 
 3. He submits the form by clicking on "Create Event".
 
-![image](https://user-images.githubusercontent.com/26660856/159452795-ee1ec315-8ed1-4fed-bdab-b7525f9f1d28.png)
+![Group 94](https://user-images.githubusercontent.com/60221908/163281981-7074fb57-c038-4149-8859-26f1504fa9c8.png)
 
 
 4. The event page for the event he just created comes before him. After inspecting the details of his event, he goes to the home page. He sees the event on the home page.
 
-![image](https://user-images.githubusercontent.com/26660856/159450541-59c89069-e280-4dd5-b7f2-ae35662088ff.png)
+![Group 95](https://user-images.githubusercontent.com/60221908/163282173-72e1e6af-fe79-4912-8d89-c6a87510be7c.png)
+
