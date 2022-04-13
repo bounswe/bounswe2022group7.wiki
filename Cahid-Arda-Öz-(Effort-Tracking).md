@@ -77,7 +77,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Reviewing the software design diagrams. Looked for ways of simplfying the search section in the requirements, use case and class diagrams. Also looked for redundencies in the class diagram. Took notes to present these to the team in the next meeting. | 60 minutes | Documentation | [#91](https://github.com/bounswe/bounswe2022group7/issues/91) |
 | [Team Meeting #9](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239) | 120 minutes | Meeting | - |
 | Fixing the search and filtering related requirements in the requierements file. A new section is created and items are moved there. | 30 minutes | Documentation | [#79](https://github.com/bounswe/bounswe2022group7/issues/79) |
-| Worked on creating the milestone report 1. Added the title page, table of contents, executive summary and wrote my individual contribution. | 45 minutes | Documentation | [#118](https://github.com/bounswe/bounswe2022group7/issues/118) |
+| Worked on creating the milestone report 1. Added the title page, table of contents, executive summary and wrote my individual contribution. | 90 minutes | Documentation | [#118](https://github.com/bounswe/bounswe2022group7/issues/118) |
 | Fixing the thread related requirements in the requierements file. Discussion Forum section isrenamed and it is updated. | 30 minutes | Documentation | [#117](https://github.com/bounswe/bounswe2022group7/issues/117) |
 </details>
 
