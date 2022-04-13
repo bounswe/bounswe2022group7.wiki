@@ -34,7 +34,8 @@ This week I got familiar with git and GitHub. I also created our Slack workspace
 
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
-| Review the [user scenario](https://github.com/bounswe/bounswe2022group7/issues/49) for missing & incomplete items | 1 hours | Documentation & Design |
+| Review the [user scenario](https://github.com/bounswe/bounswe2022group7/issues/49) for missing & incomplete items | 1 hour | Documentation & Design |
+| Write the [meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%237) for meeting #7 | 1 hour | Documentation & Collaboration & Planning |
 </details>
 
 <details>
