@@ -65,8 +65,32 @@ This week we have collaboratively worked on scenarios and mock-ups.
 | Review the update in requirements regarding the answer to the seventh question in the [customer report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)|20 mins| Documentation| [#80](https://github.com/bounswe/bounswe2022group7/issues/80) |
 | Attend [weekly meeting #5](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%235) | 60 mins|Communication| -|
 | Attend [weekly meeting #6](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236) | 210 mins|Communication| -| 
-| Fill out the Use Case Diagram for the "Following" use case  | 60 mins| [#78](https://github.com/bounswe/bounswe2022group7/issues/78) |
-| Work on and review requirements about discussion forum and communications, and the use case diagram with a group and on my own(fill out the Use Case Diagram for the "Following" use case). Finalized use case diagram with the first group.|240 mins| [#78](https://github.com/bounswe/bounswe2022group7/issues/78), [#83](https://github.com/bounswe/bounswe2022group7/issues/83), [#85](https://github.com/bounswe/bounswe2022group7/issues/85)|  
+| Fill out the Use Case Diagram for the "Following" use case  | 60 mins| Documentation|[#78](https://github.com/bounswe/bounswe2022group7/issues/78) |
+| Work on and review requirements about discussion forum and communications, and the use case diagram with a group and on my own(fill out the Use Case Diagram for the "Following" use case). Finalized use case diagram with the first group.|240 mins| Documentation |[#78](https://github.com/bounswe/bounswe2022group7/issues/78), [#83](https://github.com/bounswe/bounswe2022group7/issues/83), [#85](https://github.com/bounswe/bounswe2022group7/issues/85)|  
+| Attend [weekly meeting #7](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%237) | 120 mins|Communication| -| 
 
+</details>
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attend problem session and listen for the feedback of the teaching assistant | 60 mins|Communication| -| 
+| Contribute to the class diagram, fill the class of the "registered user" in the UML Class Diagram| 180 mins|Design| [#88](https://github.com/bounswe/bounswe2022group7/issues/88)| 
+| Attend [weekly meeting #8](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%238) | 90 mins|Communication| -| 
+| Work on and review the changes in requirements and use cases |30 mins| Documentation, Design |[#98](https://github.com/bounswe/bounswe2022group7/issues/98)|  
+|After reviewing the use case, and class diagrams I created a sequence diagram for "editing a profile". Before that, I had some small research about the way we create sequence diagrams.| 120 mins | Design | [#114](https://github.com/bounswe/bounswe2022group7/issues/114)|
+</details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attend problem session and listen for the feedback of the teaching assistant | 60 mins|Communication| -|
+| Attend [weekly meeting #9](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239) | 120 mins|Communication| -| 
+| Continue work on requirements, do revisions regarding the requirements about "Exhibitions"| 30 mins| Documentation | [#111](https://github.com/bounswe/bounswe2022group7/issues/114) |
+| Work on the milestone report, mostly contributed to the evaluation of tools and processes. Reviewed the other parts completed by the team members. | 60 mins | Documentation| |
 
 </details>
