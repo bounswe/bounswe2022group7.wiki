@@ -45,7 +45,7 @@ Action Items
 | Prepare meeting #9 report | Atilla Türkmen | 13-04-2022, 17.00 |
 | REQ: add admin requirements | Hasan Bingölbali, *Ali Can Milani*(reviewer) | 13-04-2022, 17.00  |
 | USE CASE: color the use cases based on feature |  Demet Yayla, *Musa Şimşek*(reviewer)| 13-04-2022, 17.00  |
-| search&filter: fix requirements, use case diagram |Güney İzol, Aziza Mankenova, *Rafet Oğuz Pançuk*(reviewer) | 13-04-2022, 17.00  |
+| search&filter: fix requirements, use case diagram | Cahid Arda Öz, Güney İzol, Aziza Mankenova, *Rafet Oğuz Pançuk*(reviewer) | 13-04-2022, 17.00  |
 | CLASS: simplfy forum and comments | Erim Erkin Doğan, Musa Şimşek, *Aziza Mankenova*(reviewer) | 13-04-2022, 17.00  |
 | CLASS: Notification engine | Atilla Türkmen, Cahid Arda Öz, *Hasan Bingölbali*(reviewer)| 13-04-2022, 17.00  |
 | CLASS: connections are missing, they are not numbered | Ali Can Milani, Mehmet Emin İpekdal, *Cahid Arda Öz*(reviewer) | 13-04-2022, 17.00  |
