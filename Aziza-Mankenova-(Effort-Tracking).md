@@ -79,7 +79,7 @@ This week we have collaboratively worked on scenarios and mock-ups.
 | Attend problem session and listen for the feedback of the teaching assistant | 60 mins|Communication| -| 
 | Contribute to the class diagram, fill the class of the "registered user" in the UML Class Diagram| 180 mins|Design| [#88](https://github.com/bounswe/bounswe2022group7/issues/88)| 
 | Attend [weekly meeting #8](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%238) | 90 mins|Communication| -| 
-| Work on and review the changes in requirements and use cases |30 mins| Documentation, Design |[#98](https://github.com/bounswe/bounswe2022group7/issues/98)|  
+| Work on and review the changes in requirements and use cases about events |30 mins| Documentation, Design |[#98](https://github.com/bounswe/bounswe2022group7/issues/98)|  
 |After reviewing the use case, and class diagrams I created a sequence diagram for "editing a profile". Before that, I had some small research about the way we create sequence diagrams.| 120 mins | Design | [#114](https://github.com/bounswe/bounswe2022group7/issues/114)|
 </details>
 
