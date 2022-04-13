@@ -44,7 +44,7 @@ Action Items
 | Create “create physical event” sequence diagram, update requirements and other two diagrams if need be | Erim Erkin Doğan, *Aziza Mankenova*(reviewer) | 12-05-2022, 17.00  |
 | Create “editing profile” sequence diagram, update requirements and other two diagrams if need be |  Aziza Mankenova, *Ali Can Milani*(reviewer)| 12-05-2022, 17.00  |
 | Create “adding art items” sequence diagram, update requirements and other two diagrams if need be |Ali Can Milani, *Musa Şimşek*(reviewer) | 12-05-2022, 17.00  |
-| Create “bidding” sequence diagram, update requirements and other two diagrams if need be | Demet Yayla,Can Atakan Uğur| 12-05-2022, 17.00  |
+| Create “bidding” sequence diagram, update requirements and other two diagrams if need be | Demet Yayla,Can *Can Atakan Uğur*(reviewer)| 12-05-2022, 17.00  |
 | Create “copyright handling” sequence diagram, update requirements and other two diagrams if need be | Cahid Arda Öz, *Oğuz Pançuk*(reviewer)| 12-05-2022, 17.00  |
 | Create “copyright reporting” sequence diagram, update requirements and other two diagrams if need be | Mehmet Emin İpekdal, *Erim Erkin Doğan*(reviewer) | 12-05-2022, 17.00  |
 | Create “writing a comment” sequence diagram, update requirements and o ther two diagrams if need be | Güney İzol, *Atilla Türkmen* (reviewer)| 12-05-2022, 17.00  |
