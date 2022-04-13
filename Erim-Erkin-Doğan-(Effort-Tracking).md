@@ -60,3 +60,21 @@ Here you can find weekly effort reports of Erim Erkin Doğan
 **Total time spent this week:** 12 hours 45 minutes
 
 </details>
+
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended to [Meeting #8](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%238) | 90 minutes | Meeting | - |
+| Added Recommendation class to class diagram | 30 minutes | Design | [#102](https://github.com/bounswe/bounswe2022group7/issues/102) |
+| Review the necessary requirements, use case and class diagrams. Create sequence diagram for "Create Physical Exhibition"| 90 minutes| Design |[#110](https://github.com/bounswe/bounswe2022group7/issues/110) |
+| Expanding and modifying requirements for "Exhibitions" to "Events" | 45 minutes | Documentation | [#111](https://github.com/bounswe/bounswe2022group7/issues/111) |
+| Attended to [Meeting #9](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239) | 120 minutes | Meeting | - |
+| Simplifying and merging classes "Comment" and "ForumThread" in class diagram |  60 minutes | Design | [#115](https://github.com/bounswe/bounswe2022group7/issues/115)|
+| Reviewing and modifying requirements about the changes in Discussion Forum and Comments | 30 minutes | Documentation | [#117](https://github.com/bounswe/bounswe2022group7/issues/117) |
+
+**Total time spent this week:** 7 hours 45 minutes
+
+</details>
