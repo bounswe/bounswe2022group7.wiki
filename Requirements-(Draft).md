@@ -15,6 +15,7 @@
     * [1.1.11. Reporting and Blocking](#1111-reporting-and-blocking)
     * [1.1.12. Communications](#1112-communications)
     * [1.1.13. Annotations](#1113-annotations)
+    * [1.1.14. Search and Filter](#1114-search-and-filter)
 
   * [1.2. System Requirements](#12-system-requirements)
     * [1.2.1. Registered User/Artist Data](#121-registered-userartist-data)
@@ -26,6 +27,7 @@
     * [1.2.7. Recommendation System](#127-recommendation)
     * [1.2.8. Artistic Value Calculation](#128-artistic-value-calculation)
     * [1.2.9. Annotations](#129-annotations)
+    * [1.2.10. Search and Filter](#1210-search-and-filter)
 
 * [2\. Non-Functional Requirements](#2-non-functional-requirements)
   * [2.1 Annotations](#21-annotations)
@@ -78,7 +80,6 @@
 
 * 1.1.4.1: Registered users and artists shall be able to publicly discuss art on the discussion forum.
 * 1.1.4.2: Discussions shall include an upvoting system where registered users can upvote or downvote posts.
-* 1.1.4.3: Users and artists shall be able to semantically search text from the titles and bodies of entries on the forum. [1.2.2.2]
 
 ### 1.1.5 Events
 
@@ -99,9 +100,8 @@
    * 1.1.5.5.2: Artists shall be able to notify their followers about Physical Exhibitions.
    * 1.1.5.5.3: Users shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
    * 1.1.5.5.4: Users shall be able to mark their geographic locations via the platform using geotagging when they are attending a Physical Exhibition. [1.2.3.3]
-* 1.1.5.6: Users shall be able to search for exhibitions and also apply feature filters while searching for exhibitions. These features shall include: whether it is online or physical, location, date and time, artist, curator, proximity to user location. [1.2.3.1]
-* 1.1.5.7: Users shall be able to indicate that their participation in the event. [1.2.3.7]
-* 1.1.5.8: Users shall be able to cancel their participation to a event. [1.2.3.7]
+* 1.1.5.6: Users shall be able to indicate that their participation in the event. [1.2.3.7]
+* 1.1.5.7: Users shall be able to cancel their participation to a event. [1.2.3.7]
 
 ### 1.1.6 Copyright
 
@@ -166,6 +166,10 @@
     * 1.1.13.2.3: Artists shall be able to label their own art items.
 * 1.1.13.3: Registered users shall be able to bookmark discussion posts, art items, exhibitions and online galleries.
 
+### 1.1.14 Search and Filter
+* Guest and registered users shall be able to use the search bar to semantically search for exhibitions, art items, users, posts on the discussion forum
+* Guest and registered users shall be able to filter the search results based on artist, location, date.
+
 ## 1.2 System Requirements
 
 ### 1.2.1 Registered User/Artist Data
@@ -183,18 +187,17 @@
 ### 1.2.2 Discussion Forum
 
 * 1.2.2.1: System shall include a text editor for creating entries on the discussion and replying to discussions. 
-* 1.2.2.2: System shall include a semantic search system that associates a query with entries on the forum based on similarity. This feature will allow users and artists to find content from the titles and bodies of entries on the forum. [1.1.4.6] 
-* 1.2.2.3: System shall display entries in the discussion forum based on the upvotes received, making the most upvoted ones appear at the top.[1.1.4.2]
+* 1.2.2.2: System shall display entries in the discussion forum based on the upvotes received, making the most upvoted ones appear at the top.[1.1.4.2]
 
 ### 1.2.3 Events
 
-* 1.2.3.1: System shall be able to filter art exhibitions based on different features. These features shall include: whether it is online or physical, location, date and time, artist, curator, proximity to user location. [1.1.5.6]
-* 1.2.3.2: System shall include a map that visually shows locations of physical events. [1.1.5.5.1]
-* 1.2.3.3: System shall keep track of the geotagging information of the physically held events. This information will be used to infer which physical events the user has attended. [1.1.5.5.4]
-* 1.2.3.4: System shall allow only the users with sufficient artistic value points to create any kind of event. (Online galleries, Physical exhibitions)
-* 1.2.3.5: System shall only allow the users who created the event to edit it. [1.1.5.2]
-* 1.2.3.6: System shall only allow the users who created the event to remove it. [1.1.5.3]
-* 1.2.3.7: System shall keep track of participating users. [1.1.5.7] [1.1.5.8]
+
+* 1.2.3.1: System shall include a map that visually shows locations of physical events. [1.1.5.5.1]
+* 1.2.3.2: System shall keep track of the geotagging information of the physically held events. This information will be used to infer which physical events the user has attended. [1.1.5.5.4]
+* 1.2.3.3: System shall allow only the users with sufficient artistic value points to create any kind of event. (Online galleries, Physical exhibitions)
+* 1.2.3.4: System shall only allow the users who created the event to edit it. [1.1.5.2]
+* 1.2.3.5: System shall only allow the users who created the event to remove it. [1.1.5.3]
+* 1.2.3.6: System shall keep track of participating users. [1.1.5.7] [1.1.5.8]
 
 ### 1.2.4 Copyright
 
@@ -242,6 +245,10 @@
     * 1.2.9.2.2: System shall allow registered users to annotate the exhibitions and online galleries they create with corresponding customized textual data.[1.1.13.2.2]
     * 1.2.9.2.3: System shall allow registered users to annotate their own art items with corresponding customized textual data.[1.1.13.2.3]
 * 1.2.9.1.3: System shall allow registered users to bookmark discussion posts, art items, exhibitions and online galleries. [1.1.13.3]
+
+### 1.2.10 Search and Filter
+* 1.2.2.2: System shall include a semantic search system that associates a query with content on the website based on similarity. Content of the website refers to the exhibitions, art items, uesrs and discussions.
+* 1.2.3.1: System shall be able to filter semantic search results based on different features. These features shall include: location, date, artist.
 
 # 2\. Non-Functional Requirements
 
