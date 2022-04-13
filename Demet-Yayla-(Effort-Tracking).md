@@ -66,5 +66,12 @@ Here you can find weekly effort reports of "Name Surname"
 |Add HomePage class to Class Diagram|1 hour 30 mins|Design & Documentation|[#100](https://github.com/bounswe/bounswe2022group7/issues/100)|
 |Clean up and upload meeting report with Cahit Arda Öz|1 hour 20 mins|Documentation|-|
 |Edit effort tracking|10 mins|Documentation|-|
+|Write requirements related to Annotations.|1 hours|Meeting & Documentation|[#105](https://github.com/bounswe/bounswe2022group7/issues/105)|
+|Review use case diagram for annotations|30 mins|Review|[#106](https://github.com/bounswe/bounswe2022group7/issues/106)|
+|Edit class diagram for adding annotations interface|2 hours 30 mins|Design & Enhancement|[#107](https://github.com/bounswe/bounswe2022group7/issues/107)|
+|Create sequence diagram for bidding|3 hours|Design|[#99](https://github.com/bounswe/bounswe2022group7/issues/99)|
+|Color the use case diagram for a more organised look as we were asked to do in PS.|30 mins|Design & Enhancement|[#116](https://github.com/bounswe/bounswe2022group7/issues/116)|
+
+
 
 </details>
