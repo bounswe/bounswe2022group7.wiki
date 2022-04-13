@@ -16,7 +16,7 @@
 - 1.1.9.1: The home page shall highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
 - 1.1.9.2: The home page shall be customized for registered users with upcoming events and artworks of the followed artists.
 - 1.1.12.4: Registered users and artists shall be able to follow other users.
-- [Search]
+- 1.1.14.1: Guest and registered users shall be able to use the search bar to semantically search for exhibitions, art items, users, posts on the discussion forum
 - 1.1.13.3: Registered users shall be able to bookmark discussion posts, art items, exhibitions and online galleries.
 
 ### Scenario
@@ -34,11 +34,6 @@ After opening the website the personalized home page appears. However, since he 
 ![image](https://user-images.githubusercontent.com/26660856/159453544-34e9baaf-948c-4f71-8d0e-6d23e69a473e.png)
 
 
-- Then he returns to the search results to finally choose the exhibition. He gets interested in one of the exhibitions happening this weekend, and clicks on it to find out more about it. After reading the reviews in the comments section, he clicks on the “Interested” button to bookmark it. This way he will not forget and will be notified one day before the event.
+- Then he returns to the search results to finally choose the exhibition. He gets interested in one of the exhibitions happening this weekend, and clicks on it to find out more about it. After reading the reviews in the comments section, he clicks on the “Interested” button to bookmark it.
 
 ![resim](https://user-images.githubusercontent.com/26660856/159455003-37451af7-a2df-4e65-a49e-53d8dccd04b2.png)
-
-
-- Then, he proceeds with the payment. After entering all the card details he successfully buys a ticket and gets a confirmation email with the exhibition details.
-
-![image](https://user-images.githubusercontent.com/57192244/159352655-f98d3f39-d710-4d55-9967-09e6bbfaf5b1.png)
