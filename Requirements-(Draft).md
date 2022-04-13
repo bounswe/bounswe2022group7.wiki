@@ -191,10 +191,9 @@
 
 * 1.2.3.1: System shall include a map that visually shows locations of physical events. [1.1.5.5.1]
 * 1.2.3.2: System shall keep track of the geotagging information of the physically held events. This information will be used to infer which physical events the user has attended. [1.1.5.5.4]
-* 1.2.3.3: System shall allow only the users with sufficient artistic value points to create any kind of event. (Online galleries, Physical exhibitions)
-* 1.2.3.4: System shall only allow the users who created the event to edit it. [1.1.5.2]
-* 1.2.3.5: System shall only allow the users who created the event to remove it. [1.1.5.3]
-* 1.2.3.6: System shall keep track of participating users. [1.1.5.7] [1.1.5.8]
+* 1.2.3.3: System shall only allow the users who created the event to edit it. [1.1.5.2]
+* 1.2.3.4: System shall only allow the users who created the event to remove it. [1.1.5.3]
+* 1.2.3.5: System shall keep track of participating users. [1.1.5.7] [1.1.5.8]
 
 ### 1.2.4 Copyright
 
