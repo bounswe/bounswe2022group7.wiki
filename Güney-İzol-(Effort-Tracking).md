@@ -49,3 +49,16 @@ This week I got familiar with git and GitHub. I also created our Slack workspace
 Our team meetings also included a large amount of design work besides the individual work outside of the meetings. I tried to actively participate in the discussions and the design works that we have done as a group in the meetings.
 
 I took part in creating the Artist and ArtItem classes and also several other small classes. I also took part in creating the use case diagram, especially in Artist related use cases.
+</details>
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Team Meetings (several times this week) | 5 hours | Collaboration & Planning & Design |
+| Work on the use case and class diagrams (individually) | 3 hours | Documentation & Design |
+| Create a sequence diagram for writing a comment | 1 hours | Documentation & Design |
+
+We kept working on our diagrams. We also assigned responsibilities for the milestone and project plan.
+</details>
