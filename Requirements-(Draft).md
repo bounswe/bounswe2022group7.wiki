@@ -47,7 +47,8 @@
 * **Registered User/Artist**: Users or artists who have signed in with an email address and password to the platform.
 * **User Level**: A number every user has that is calculated by using the user's interaction and popularity levels.
 * **Verified Account**: A user account verified on the user's demand according to the calculated artistic values.
-* **Post**: A comment written by a registered user on the discussion forum.
+* **Post**: An entry created by a registered user on the discussion forum.
+* **Reply**: A comment written by a registered user under posts on the discussion forum.
 * **Comment**: A comment written by a registered user in the comments sections of exhibitions, online galleries, collections, or pieces of art.
 
 
@@ -79,7 +80,13 @@
 ### 1.1.4 Discussion Forum
 
 * 1.1.4.1: Registered users and artists shall be able to publicly discuss art on the discussion forum.
-* 1.1.4.2: Discussions shall include an upvoting system where registered users can upvote or downvote posts.
+* 1.1.4.2: Registered users and artists shall be able to create posts in the discussion forum.
+   * 1.1.4.2.1: Registered users and artists shall be able to edit their posts in the discussion forum.
+   * 1.1.4.2.2: Registered users and artists shall be able to remove their posts in the discussion forum.
+* 1.1.4.3: Registered users and artists shall be able to reply to posts in the discussion forum.
+   * 1.1.4.3.1: Registered users and artists shall be able to edit their replies under discussion posts.
+   * 1.1.4.3.2: Registered users and artists shall be able to remove their replies under discussion posts.
+   * 1.1.4.3.3: Discussions shall include an upvoting system where registered users can upvote or downvote replies.
 
 ### 1.1.5 Events
 
@@ -149,10 +156,12 @@
 
 ### 1.1.12 Communications
 * 1.1.12.1: All users shall be able to view existing comments made by other users.
-* 1.1.12.2: Registered users and artists shall be able to comment on existing entries, which include exhibitions, online galleries, collections, or pieces of art.
+* 1.1.12.2: Registered users and artists shall be able to comment on existing entries, which include exhibitions, online galleries, collections or pieces of art.
 * 1.1.12.3: Registered users and artists shall be able to upvote and downvote comments of other users.
 * 1.1.12.4: Registered users and artists shall be able to follow other users.
 * 1.1.12.5: Registered users and artists shall be notified about activities done by followed users.
+* 1.1.12.6: Registered users and artists shall be able to remove their comments.
+* 1.1.12.7: Registered users and artists shall be able to edit their comments.
 
 ### 1.1.13 Annotations
 * 1.1.13.1: Registered users shall be able to annotate text segments with corresponding links.
