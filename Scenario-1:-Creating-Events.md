@@ -22,12 +22,11 @@
 **Acceptance Criteria**
 - 1.1.5.5: Artists shall be able to arrange Physical Exhibitions using the platform.
 - 1.1.5.5.1: Artists shall be able to mark event location in Physical Exhibitions. [1.2.3.2]
-- 1.1.5.5.2: Artists shall be able to notify their followers about Physical Exhibitions.
-- 1.1.5.5.3: Users shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
+- 1.1.5.5.2: Users shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
+- 1.1.5.8: Users shall be notified when an event is created by a followed artist.
 - 1.1.9.1: The home page shall highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
 - 1.1.9.2: The home page shall be customized for registered users with upcoming events and artworks of the followed artists.
-- 1.2.3.2: System shall include a map that visually shows locations of physical events. [1.1.5.5.1]
-- 1.2.3.4: System shall allow only the users with sufficient artistic value points to create any kind of event. (Online galleries, Physical exhibitions)
+- 1.2.3.1: System shall include a map that visually shows locations of physical events. [1.1.5.5.1]
 
 
 **User Story**
