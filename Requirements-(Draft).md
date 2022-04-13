@@ -104,11 +104,11 @@
    * 1.1.5.4.3: Artists shall be able to indicate and link an outside platform for their Online Galleries if they choose to host it in another platform.
 * 1.1.5.5: Artists shall be able to arrange **Physical Exhibitions** using the platform.
    * 1.1.5.5.1: Artists shall be able to mark event location in Physical Exhibitions. [1.2.3.2]
-   * 1.1.5.5.2: Artists shall be able to notify their followers about Physical Exhibitions.
-   * 1.1.5.5.3: Users shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
-   * 1.1.5.5.4: Users shall be able to mark their geographic locations via the platform using geotagging when they are attending a Physical Exhibition. [1.2.3.3]
+   * 1.1.5.5.2: Users shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
+   * 1.1.5.5.3: Users shall be able to mark their geographic locations via the platform using geotagging when they are attending a Physical Exhibition. [1.2.3.3]
 * 1.1.5.6: Users shall be able to indicate that their participation in the event. [1.2.3.7]
 * 1.1.5.7: Users shall be able to cancel their participation to a event. [1.2.3.7]
+* 1.1.5.8: Users shall be notified when an event is created by a followed artist.
 
 ### 1.1.6 Copyright
 
