@@ -167,8 +167,8 @@
 * 1.1.13.3: Registered users shall be able to bookmark discussion posts, art items, exhibitions and online galleries.
 
 ### 1.1.14 Search and Filter
-* Guest and registered users shall be able to use the search bar to semantically search for exhibitions, art items, users, posts on the discussion forum
-* Guest and registered users shall be able to filter the search results based on artist, location, date.
+* 1.1.14.1: Guest and registered users shall be able to use the search bar to semantically search for exhibitions, art items, users, posts on the discussion forum
+* 1.1.14.2: Guest and registered users shall be able to filter the search results based on artist, location, date.
 
 ## 1.2 System Requirements
 
@@ -247,8 +247,8 @@
 * 1.2.9.1.3: System shall allow registered users to bookmark discussion posts, art items, exhibitions and online galleries. [1.1.13.3]
 
 ### 1.2.10 Search and Filter
-* 1.2.2.2: System shall include a semantic search system that associates a query with content on the website based on similarity. Content of the website refers to the exhibitions, art items, uesrs and discussions.
-* 1.2.3.1: System shall be able to filter semantic search results based on different features. These features shall include: location, date, artist.
+* 1.2.10.1: System shall include a semantic search system that associates a query with content on the website based on similarity. Content of the website refers to the exhibitions, art items, uesrs and discussions.
+* 1.2.10.2: System shall be able to filter semantic search results based on different features. These features shall include: location, date, artist.
 
 # 2\. Non-Functional Requirements
 
