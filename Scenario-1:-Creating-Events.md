@@ -53,25 +53,21 @@ Mr. Tan Tenekecioğlu logs in to our platform two weeks before his exhibition. S
 He then clicks "Create Event" button on the bottom right of the pop-up. A "Success" pop-up notifies the user that his event is successfully created. The created event shows up on his and his followers' home pages. His followers also get notification about the new event.
 
 **Action List**
-- Tan Tenekecioğlu visits the home page.
-
-- He wants to create an event for his art exhibition. He clicks the "New Event" button.
+1. Tan Tenekecioğlu visits the home page. He wants to create an event for his art exhibition. He clicks the "New Event" button.
 
 ![image](https://user-images.githubusercontent.com/26660856/159450860-e29954e3-2db0-48d2-9fac-443bc9590396.png)
 
 
-- He fills in the form in the pop-up window.
+2. He fills in the form in the pop-up window.
 
 ![image](https://user-images.githubusercontent.com/26660856/159452020-7c17754a-e8b0-4f30-938f-25d2d2a9b953.png)
 
 
-- He submits the form by clicking on "Create Event".
+3. He submits the form by clicking on "Create Event".
 
 ![image](https://user-images.githubusercontent.com/26660856/159452795-ee1ec315-8ed1-4fed-bdab-b7525f9f1d28.png)
 
 
-- The event page for the event he just created comes before him.
-- After inspecting the details of his event, he goes to the home page.
-- He sees the event on the home page.
+4. The event page for the event he just created comes before him. After inspecting the details of his event, he goes to the home page. He sees the event on the home page.
 
 ![image](https://user-images.githubusercontent.com/26660856/159450541-59c89069-e280-4dd5-b7f2-ae35662088ff.png)
