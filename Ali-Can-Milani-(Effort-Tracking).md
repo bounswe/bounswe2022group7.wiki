@@ -63,6 +63,6 @@ Here you can find weekly effort reports of Ali Can Milani
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting of the Group | 2 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239) |
-| Working on [Sequance Diagram]'s Discussion Forum Page | 1.5 hours| Documentation  | [#96](https://github.com/bounswe/bounswe2022group7/issues/91) |
+| Working on [Sequance Diagram]'s Discussion Forum Page | 1.5 hours| Documentation  | [#96](https://github.com/bounswe/bounswe2022group7/issues/96) |
 
 </details>
