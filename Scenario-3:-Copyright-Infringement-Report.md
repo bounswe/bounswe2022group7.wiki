@@ -29,18 +29,16 @@
 
 ### Scenario
 
-1. He sees the art piece named "Bloody Night" in the home page, looking exactly the same as his own piece "Starry Night", just with a red filter. He gets frustrated and decides to report the painting.
-
-2. He taps on the art piece "Bloody Night" from the home page.
+1. He sees the art piece named "Bloody Night" in the home page, looking exactly the same as his own piece "Starry Night", just with a red filter. He gets frustrated and decides to report the painting, so he taps on the art piece "Bloody Night" on the home page.
 
 <img src="https://user-images.githubusercontent.com/56476673/163481906-898e0f44-af91-4bf8-9b5f-d613447802a8.png" height="600">
 
-3. Then, he expands the additional functions and chooses the function named "Report Copyright Infringement".
+2. Then, he expands the additional functions and chooses the function named "Report Copyright Infringement".
 
 <img src="https://user-images.githubusercontent.com/56476673/163482110-2d229e6a-dfef-43f8-8f9e-dbd02a87013a.png" height="600">
 
 
-4. Fills the details about the report. These details include:
+3. Fills the details about the report. These details include:
 - Name of the original art piece
 - Copyright owner of the original art piece
 - An external link for the original art piece with details
@@ -48,14 +46,14 @@
 
 <img src="https://user-images.githubusercontent.com/56476673/163480956-728acc7e-f088-45bd-a008-f889b6910b3a.png" height="600">
 
-5. He taps on send and waits for the report to be processed.
+4. He taps on send and waits for the report to be processed.
 
 <img src="https://user-images.githubusercontent.com/56476673/163481012-c1cf0978-e9d0-493f-a1e3-47268b853705.png" height="600">
 
-6. Later on, he gets a notification about the result of his report.
+5. Later on, he gets a notification about the result of his report.
 
 <img src="https://user-images.githubusercontent.com/56476673/163482335-9d0f3013-0047-4fd6-bc46-fc1fd08d29f4.png" height="600">
 
-7. He taps on the notification and sees that the art piece that he reported is now removed from the platform.
+6. He taps on the notification and sees that the art piece that he reported is now removed from the platform.
 
 <img src="https://user-images.githubusercontent.com/56476673/163482261-2c63c555-bd10-493e-a83d-ff8323796786.png" height="600">
