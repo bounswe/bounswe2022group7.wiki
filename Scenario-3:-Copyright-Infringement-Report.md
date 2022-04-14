@@ -29,7 +29,7 @@
 
 ### Scenario
 
-1. He sees the art piece named "Bloody Night" in the home page, looking exactly the same as his own piece "Starry Night", just with a red filter. He gets frustrated and decides to report the painting, so he taps on the art piece "Bloody Night" on the home page.
+1. He sees the art piece named "Bloody Night" in the home page, looking exactly the same as his own piece "Starry Night", just with a red filter. He gets frustrated and decides to report the painting, so he taps on it on the home page.
 
 <img src="https://user-images.githubusercontent.com/56476673/163481906-898e0f44-af91-4bf8-9b5f-d613447802a8.png" height="600">
 
