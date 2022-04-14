@@ -16,7 +16,7 @@
     * [1.1.12. Communications](#1112-communications)
     * [1.1.13. Annotations](#1113-annotations)
     * [1.1.14. Search and Filter](#1114-search-and-filter)
-    * [1.1.15. Admin User](#1114-admin-user)
+    * [1.1.15. Admin User](#1115-admin-user)
 
   * [1.2. System Requirements](#12-system-requirements)
     * [1.2.1. Registered User/Artist Data](#121-registered-userartist-data)
