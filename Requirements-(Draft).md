@@ -173,6 +173,8 @@
 
 * 1.1.15.1: Admin user shall be able to view the copyright infringement reports.
 * 1.1.15.2: Admin user shall be able to accept or reject a copyright infringement report. When the report is accepted, the art item will be removed.
+* 1.1.15.3: Admin user shall be able to remove events from the platform.
+* 1.1.15.4: Admin user shall be able to remove replies from threads.
 
 ## 1.2 System Requirements
 
