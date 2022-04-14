@@ -55,5 +55,18 @@ Here you can find weekly effort reports of Atilla Türkmen
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- |
-|Complete "Notifications" and "Comment" classes in UML class diagram|60 minutes|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/94)|
+|Complete "Notifications" and "Comment" classes in UML class diagram|60 minutes|Documentation - Design|[Issue](https://github.com/bounswe/bounswe2022group7/issues/94)|
+|[7. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%237)|120 mins|Meeting|-|
+|Create notification engine in UML class diagram|30 minutes|Documentation - Design|[Issue](https://github.com/bounswe/bounswe2022group7/issues/97)|
+|[8. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%238)|90 mins|Meeting|-|
+</details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- |
+|Create sequence diagram for adding art item|60 minutes|Design|[Issue](https://github.com/bounswe/bounswe2022group7/issues/113)|
+|[9. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239)|120 mins|Meeting|-|
+|Take notes in meeting and write [Meeting Notes #9](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239) to wiki|30 mins|Documentation|-|
 </details>
