@@ -38,7 +38,7 @@ Note Taker: Atilla Türkmen
 - Discussion about annotated class
 - Review sequence diagrams
 
-Action Items
+## Action Items
 
 | Item | Responsible Person | Due Date |
 | - | - | - |
