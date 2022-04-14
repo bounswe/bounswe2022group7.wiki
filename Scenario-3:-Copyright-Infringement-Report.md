@@ -37,32 +37,29 @@
 
 2. He taps on the art piece.
 
-![image](https://user-images.githubusercontent.com/57192244/159186700-bc0cdfa2-ca3a-453a-a2b3-1c8d1f85518d.png)
+<img src="https://user-images.githubusercontent.com/56476673/163481906-898e0f44-af91-4bf8-9b5f-d613447802a8.png" height="600">
 
-3. Then, he expands the additional functions and chooses the function named "Report".
+3. Then, he expands the additional functions and chooses the function named "Report Copyright Infringement".
 
-![image](https://user-images.githubusercontent.com/57192244/159187228-f453fcd5-85e9-41bf-ae8b-a9cab924456a.png)
+<img src="https://user-images.githubusercontent.com/56476673/163482110-2d229e6a-dfef-43f8-8f9e-dbd02a87013a.png" height="600">
 
-4. He selects "Copyright Infringement".
 
-![image](https://user-images.githubusercontent.com/57192244/159186724-8c5ebf85-5134-46b9-afc2-2c5246c5ec37.png)
-
-5. Fills the details about the report. These details include:
+4. Fills the details about the report. These details include:
 - Name of the original art piece
 - Copyright owner of the original art piece
 - An external link for the original art piece with details
 - Description of the report
 
-![image](https://user-images.githubusercontent.com/57192244/159187349-cb8ad715-f10a-4794-8e2c-4f261be6b72a.png)
+<img src="https://user-images.githubusercontent.com/56476673/163480956-728acc7e-f088-45bd-a008-f889b6910b3a.png" height="600">
 
-6. He taps on send and waits for the report to be processed.
+5. He taps on send and waits for the report to be processed.
 
-![image](https://user-images.githubusercontent.com/57192244/159187407-2924499e-d633-44fe-9306-9eb948382113.png)
+<img src="https://user-images.githubusercontent.com/56476673/163481012-c1cf0978-e9d0-493f-a1e3-47268b853705.png" height="600">
 
-7. Later on, he gets a notification about the result of his report.
+6. Later on, he gets a notification about the result of his report.
 
-![image](https://user-images.githubusercontent.com/57192244/159186958-0be87ee0-8a43-4e7c-af37-8770e9a314cb.png)
+<img src="https://user-images.githubusercontent.com/56476673/163482335-9d0f3013-0047-4fd6-bc46-fc1fd08d29f4.png" height="600">
 
-8. He taps on the notification and sees that the art piece that he reported is now removed from the platform.
+7. He taps on the notification and sees that the art piece that he reported is now removed from the platform.
 
-![image](https://user-images.githubusercontent.com/57192244/159187449-bba9329a-846e-492a-86f2-49ef563999a5.png)
+<img src="https://user-images.githubusercontent.com/56476673/163482261-2c63c555-bd10-493e-a83d-ff8323796786.png" height="600">
