@@ -36,7 +36,7 @@ Note Taker: Demet Yayla
 - Projects section can be useful. Reviewed [one from past years](https://github.com/bounswe/bounswe2020group2/projects/6).
 - Reviewed [project libre](https://www.projectlibre.com/)
 
-Action Items
+## Action Items
 
 | Item | Responsible Person | Due Date |
 | - | - | - |
