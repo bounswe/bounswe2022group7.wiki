@@ -81,6 +81,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Fixing the thread related requirements in the requierements file. Discussion Forum section isrenamed and it is updated. | 30 minutes | Documentation | [#117](https://github.com/bounswe/bounswe2022group7/issues/117) |
 | Fixing the mock-ups of scenario 2 according to the feedback of the TA. | 30 minutes | Documentation | [#72](https://github.com/bounswe/bounswe2022group7/issues/72) |
 | Worked on simplifying the use case diagram. Updated the admin related use cases and moved all the use cases around to make the use case diagram more visually pleasing. Then reviewed the Requirements and the Use Case diagram together to make sure they match. | 120 minutes | Documentation | [#89](https://github.com/bounswe/bounswe2022group7/issues/89), [#124](https://github.com/bounswe/bounswe2022group7/issues/124) |
+| Created the Project Planning document and added the items covering the dates from the beginning of the course until the Milestone 1 meeting. | 120 minutes | Documentation | - |
 </details>
 
 <details>
