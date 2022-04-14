@@ -16,6 +16,7 @@
     * [1.1.12. Communications](#1112-communications)
     * [1.1.13. Annotations](#1113-annotations)
     * [1.1.14. Search and Filter](#1114-search-and-filter)
+    * [1.1.15. Admin User](#1114-admin-user)
 
   * [1.2. System Requirements](#12-system-requirements)
     * [1.2.1. Registered User/Artist Data](#121-registered-userartist-data)
@@ -167,6 +168,11 @@
 ### 1.1.14 Search and Filter
 * 1.1.14.1: Guest and registered users shall be able to use the search bar to semantically search for exhibitions, art items, users, threads on the discussion forum
 * 1.1.14.2: Guest and registered users shall be able to filter the search results based on artist, location, date.
+
+### 1.1.15 Admin User
+
+* 1.1.15.1: Admin user shall be able to view the copyright infringement reports.
+* 1.1.15.2: Admin user shall be able to accept or reject a copyright infringement report. When the report is accepted, the art item will be removed.
 
 ## 1.2 System Requirements
 
