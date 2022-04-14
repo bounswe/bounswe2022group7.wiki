@@ -80,7 +80,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Worked on creating the milestone report 1. Added the title page, table of contents, executive summary and wrote my individual contribution. | 90 minutes | Documentation | [#118](https://github.com/bounswe/bounswe2022group7/issues/118) |
 | Fixing the thread related requirements in the requierements file. Discussion Forum section isrenamed and it is updated. | 30 minutes | Documentation | [#117](https://github.com/bounswe/bounswe2022group7/issues/117) |
 | Fixing the mock-ups of scenario 2 according to the feedback of the TA. | 30 minutes | Documentation | [#72](https://github.com/bounswe/bounswe2022group7/issues/72) |
-| Worked on simplifying the use case diagram. Updated the admin related use cases and moved all the use cases around to make the use case diagram more visually pleasing.  | 120 minutes | Documentation | [#89](https://github.com/bounswe/bounswe2022group7/issues/89), [#124](https://github.com/bounswe/bounswe2022group7/issues/124) |
+| Worked on simplifying the use case diagram. Updated the admin related use cases and moved all the use cases around to make the use case diagram more visually pleasing. Then reviewed the Requirements and the Use Case diagram together to make sure they match. | 120 minutes | Documentation | [#89](https://github.com/bounswe/bounswe2022group7/issues/89), [#124](https://github.com/bounswe/bounswe2022group7/issues/124) |
 </details>
 
 <details>
