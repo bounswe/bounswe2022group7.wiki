@@ -21,21 +21,17 @@
 
 ### Acceptance Criteria
 
-- 1.1.11.3 Users shall be able to report an art work, an artist, a regular user, a forum post, a comment, or an online or physical exhibition.
-- 1.1.11.3.3 Users shall be able to report the art works and the artists for copyright infringement by filling the details about the original art work.
+- 1.1.11.3 Users shall be able to report the art works and the artists for copyright infringement by filling the details about the original art work.
 - 1.2.4.1: System shall be able to issue copyright protection for the art items [1.1.6.1]
 - 1.2.4.2: System shall be able to provide the users with a way to send their reports about copyright infringements.
 - 1.2.4.3.1: System shall immediately remove the post that is deemed to be violating the copyrights of the original artist.
 - 1.2.4.3.2: System might take the actions on its sole decision including but not limited to restricting the violator's account from posting for a duration, dropping his/her verification status or his/her account's level, or even completely deleting his/her account.
 
-
 ### Scenario
 
 1. He sees the art piece named "Bloody Night" in the home page, looking exactly the same as his own piece "Starry Night", just with a red filter. He gets frustrated and decides to report the painting.
 
-![](https://user-images.githubusercontent.com/56476673/159114522-76815996-8726-4a4a-a687-61d66c5676aa.png)
-
-2. He taps on the art piece.
+2. He taps on the art piece from the home page.
 
 <img src="https://user-images.githubusercontent.com/56476673/163481906-898e0f44-af91-4bf8-9b5f-d613447802a8.png" height="600">
 
