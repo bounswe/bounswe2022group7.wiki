@@ -50,7 +50,7 @@
 
 ### Software Design
 
-- [Requirements Draft](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft))
+- [Requirements](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft))
 - [Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Use-Case-Diagram)
 - [Class Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group7/wiki/Sequence-Diagrams)
