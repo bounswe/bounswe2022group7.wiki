@@ -69,4 +69,5 @@ Here you can find weekly effort reports of Atilla Türkmen
 |Create sequence diagram for adding art item|60 minutes|Design|[Issue](https://github.com/bounswe/bounswe2022group7/issues/113)|
 |[9. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239)|120 mins|Meeting|-|
 |Take notes in meeting and write [Meeting Notes #9](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239) to wiki|30 mins|Documentation|-|
+|[Documented who made which sequence diagram and who reviewed it in wiki page](https://github.com/bounswe/bounswe2022group7/wiki/Sequence-Diagrams)|15 mins|Documentation|-|
 </details>
