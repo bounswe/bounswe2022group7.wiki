@@ -49,9 +49,15 @@ This page contains the sequence diagrams created for our platform.
 *Reviewer: Hasan Bingölbali*
 
 # 7 - Editing Profile Page
+
 ![Edittingprofile](https://user-images.githubusercontent.com/60221908/163604269-46a81587-c620-4f7c-b98d-e55043fcfad0.png)
 
 *Aziza Mankenova*
 
 *Reviewer: Ali Can Milani*
 
+# 8 - Editing Online Gallery
+
+![Sequence diagram - Create Physical Exhibiton](https://user-images.githubusercontent.com/60221908/163605260-9c2516c4-e10d-455e-96ea-facdc001d84c.png)
+
+*Erim Erkin Doğan*
