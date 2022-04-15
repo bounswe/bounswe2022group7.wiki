@@ -32,4 +32,7 @@ This page contains the sequence diagrams created for our platform.
 
 *Atilla Türkmen*
 
-*Reviewer: Hasan Bingölbali*
+# 7 - Editing Profile Page
+![Edittingprofile](https://user-images.githubusercontent.com/60221908/163604269-46a81587-c620-4f7c-b98d-e55043fcfad0.png)
+
+*Aziza Mankenova*
