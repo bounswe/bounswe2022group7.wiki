@@ -26,3 +26,8 @@ This page contains the sequence diagrams created for our platform.
 
 ![image](https://user-images.githubusercontent.com/57228345/163219199-f124f833-6d7c-429d-8c47-c4c9acbcc7e2.png)
 
+# Adding Art Item
+
+![Screenshot 2022-04-14 233842](https://user-images.githubusercontent.com/59166549/163471799-3965cf1c-493c-4917-bd72-cb935ca168da.png)
+
+*Atilla Türkmen*
