@@ -18,7 +18,7 @@ This page contains the sequence diagrams created for our platform.
 
 # 3 - Write Comment
 
-![image](https://user-images.githubusercontent.com/57228345/163219002-fb1e945e-fa68-4f5e-94ff-736c0ab16081.png)
+![Sequence diagram - Write a comment](https://user-images.githubusercontent.com/60221908/163604868-b2ddb6d6-3bad-4202-8a7e-27bdec20fdb1.png)
 
 *Güney İzol*
 
