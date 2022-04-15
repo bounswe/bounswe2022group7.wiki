@@ -20,6 +20,10 @@ This page contains the sequence diagrams created for our platform.
 
 ![image](https://user-images.githubusercontent.com/57228345/163219002-fb1e945e-fa68-4f5e-94ff-736c0ab16081.png)
 
+*Güney İzol*
+
+*Reviewer: Atilla Türkmen*
+
 # 4 - Create Physical Event
 
 ![image](https://user-images.githubusercontent.com/57228345/163219080-c0c0d477-bdaf-47bf-b230-f2b7b3ac05e8.png)
