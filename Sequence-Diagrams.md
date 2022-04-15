@@ -31,4 +31,5 @@ This page contains the sequence diagrams created for our platform.
 ![Screenshot 2022-04-14 233842](https://user-images.githubusercontent.com/59166549/163471799-3965cf1c-493c-4917-bd72-cb935ca168da.png)
 
 *Atilla Türkmen*
+
 *Reviewer: Hasan Bingölbali*
