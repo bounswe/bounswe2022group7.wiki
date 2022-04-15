@@ -45,7 +45,9 @@ Also, the page that contains links to each member's effort tracker can be found 
 - [Class Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group7/wiki/Sequence-Diagrams)
 
-### 📆 [Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Project-Plan)
+### 📆 Planning
+- [Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Project-Plan)
+- [RAM](https://github.com/bounswe/bounswe2022group7/wiki/RAM)
 
 ### 🙋❓ Customer Meeting
 - [Project Analysis and Possible Customer Questions](https://github.com/bounswe/bounswe2022group7/wiki/Project-Analysis-and-Possible-Customer-Questions)
