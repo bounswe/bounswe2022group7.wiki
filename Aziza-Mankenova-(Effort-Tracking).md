@@ -91,7 +91,7 @@ This week we have collaboratively worked on scenarios and mock-ups.
 | Attend problem session and listen for the feedback of the teaching assistant | 60 mins|Communication| -|
 | Attend [weekly meeting #9](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239) | 120 mins|Communication| -| 
 | Continue work on requirements, do revisions regarding the requirements about "Exhibitions"| 30 mins| Documentation | [#111](https://github.com/bounswe/bounswe2022group7/issues/111) |
-| Work on the milestone report, mostly contributed to the evaluation of tools and processes. Reviewed the other parts completed by the team members. | 60 mins | Documentation| [#127](https://github.com/bounswe/bounswe2022group7/issues/127) |
+| Work on the milestone report, mostly contributed to the evaluation of tools and processes. Reviewed the other parts completed by the team members. Add my personal contributions to the table | 60 mins | Documentation| [#127](https://github.com/bounswe/bounswe2022group7/issues/127) |
 |Update the mockups of [scenario 1](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-1:-Creating-Events) according to the given feedback. |30 mins |Design|[#72](https://github.com/bounswe/bounswe2022group7/issues/72)|
 |Add the action items to the RAM sheet. Design and format was customized. Equally assign the future action items in the RAM|150 mins| Documentation|[#120](https://github.com/bounswe/bounswe2022group7/issues/120)|
 |Do the revisions of the sequence diagram of physical exhibition creation| 30 mins| Design| [#110](https://github.com/bounswe/bounswe2022group7/issues/110)|
