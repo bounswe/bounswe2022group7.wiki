@@ -14,6 +14,8 @@ This page contains the sequence diagrams created for our platform.
 
 *Demet Yayla*
 
+*Reviewer: Can Atakan Uğur*
+
 # 3 - Write Comment
 
 ![image](https://user-images.githubusercontent.com/57228345/163219002-fb1e945e-fa68-4f5e-94ff-736c0ab16081.png)
