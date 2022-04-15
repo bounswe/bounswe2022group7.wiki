@@ -1,6 +1,11 @@
 # First Semester: CMPE352
 ## Detailed Task Sheet
+<img width="1431" alt="Screen Shot 2022-04-15 at 20 17 54" src="https://user-images.githubusercontent.com/56476673/163601043-b04776a3-256c-4271-8ce3-7dbd3413bdad.png">
+<img width="1431" alt="Screen Shot 2022-04-15 at 20 18 15" src="https://user-images.githubusercontent.com/56476673/163601046-b1eeef07-cd12-43cc-9c6e-5166eb2c99e3.png">
+
 ## Gantt Chart
+<img width="1437" alt="Screen Shot 2022-04-15 at 20 16 06" src="https://user-images.githubusercontent.com/56476673/163601101-7776d61a-bb61-4ca9-8a78-c8df65ee33e8.png">
+<img width="1437" alt="Screen Shot 2022-04-15 at 20 17 01" src="https://user-images.githubusercontent.com/56476673/163601106-cc9631f1-02f6-44bc-9635-cf16881c2084.png">
 
 # Second Semester: CMPE451
 ## Detailed Task Sheet
