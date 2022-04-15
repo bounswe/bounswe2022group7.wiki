@@ -1,3 +1,2 @@
-Class Diagram is available as a PDF on this [link](https://github.com/bounswe/bounswe2022group7/files/8471047/UML.class.-.Page.2.pdf).
-
+![UML class - FINAL VERS](https://user-images.githubusercontent.com/56476673/163608157-a4072250-4b38-4c43-96eb-dea928067385.png)
 
