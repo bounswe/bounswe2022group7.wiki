@@ -34,7 +34,7 @@ This page contains the sequence diagrams created for our platform.
 
 # 5 - Annotation
 
-![image](https://user-images.githubusercontent.com/57228345/163219199-f124f833-6d7c-429d-8c47-c4c9acbcc7e2.png)
+![Sequence diagram - Annotation](https://user-images.githubusercontent.com/60221908/163605431-22388632-2620-486e-8d50-e5b801f398a9.png)
 
 *Can Atakan Uğur*
 
