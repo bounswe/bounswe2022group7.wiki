@@ -1,32 +1,32 @@
 This page contains the sequence diagrams created for our platform.
 
-# Handle Copyright Infringement Report
+# 1 - Handle Copyright Infringement Report
 
 ![image](https://user-images.githubusercontent.com/57228345/163219357-4557f16e-3dcb-4baf-ba6c-ea7dcaa915d8.png)
 
 *Cahid Arda Öz*
 
-# Bidding
+# 2 - Bidding
 
 ![image](https://user-images.githubusercontent.com/57228345/163218877-5d9843f0-38e6-477a-a0c3-3bab210297c5.png)
 
 *Demet Yayla*
 
-# Write Comment
+# 3 - Write Comment
 
 ![image](https://user-images.githubusercontent.com/57228345/163219002-fb1e945e-fa68-4f5e-94ff-736c0ab16081.png)
 
-# Create Physical Event
+# 4 - Create Physical Event
 
 ![image](https://user-images.githubusercontent.com/57228345/163219080-c0c0d477-bdaf-47bf-b230-f2b7b3ac05e8.png)
 
 *Erim Erkin Doğan*
 
-# Annotation
+# 5 - Annotation
 
 ![image](https://user-images.githubusercontent.com/57228345/163219199-f124f833-6d7c-429d-8c47-c4c9acbcc7e2.png)
 
-# Adding Art Item
+# 6 - Adding Art Item
 
 ![Screenshot 2022-04-14 233842](https://user-images.githubusercontent.com/59166549/163471799-3965cf1c-493c-4917-bd72-cb935ca168da.png)
 
