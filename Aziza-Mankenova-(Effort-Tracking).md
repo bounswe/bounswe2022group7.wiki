@@ -96,6 +96,7 @@ This week we have collaboratively worked on scenarios and mock-ups.
 |Add the action items to the RAM sheet. Design and format was customized. Equally assign the future action items in the RAM|150 mins| Documentation|[#120](https://github.com/bounswe/bounswe2022group7/issues/120)|
 |Do the revisions of the sequence diagram of physical exhibition creation| 30 mins| Design| [#110](https://github.com/bounswe/bounswe2022group7/issues/110)|
 |Review the requirements regarding the merge of classes about Forum and Comment | 20 mins| Design | [#115](https://github.com/bounswe/bounswe2022group7/issues/115)|
+|Complete the milestone report with deliverables with the groupmates in the meeting| 120 mins | Documentation | [#118](https://github.com/bounswe/bounswe2022group7/issues/118) |
 
 
 </details>
