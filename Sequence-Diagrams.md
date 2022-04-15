@@ -96,4 +96,5 @@ This page contains the sequence diagrams created for our platform.
 
 *Reviewed during a group meeting*
 
+**Created using the lucid.app and plantuml.com**
 
