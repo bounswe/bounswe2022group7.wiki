@@ -6,6 +6,8 @@ This page contains the sequence diagrams created for our platform.
 
 *Cahid Arda Öz*
 
+*Reviewer: Oğuz Pançuk*
+
 # 2 - Bidding
 
 ![image](https://user-images.githubusercontent.com/57228345/163218877-5d9843f0-38e6-477a-a0c3-3bab210297c5.png)
