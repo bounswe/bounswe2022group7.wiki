@@ -10,7 +10,7 @@ This page contains the sequence diagrams created for our platform.
 
 # 2 - Bidding
 
-![image](https://user-images.githubusercontent.com/57228345/163218877-5d9843f0-38e6-477a-a0c3-3bab210297c5.png)
+![Sequence diagram - Bidding](https://user-images.githubusercontent.com/60221908/163604796-86eca5f8-642d-48e5-9038-90cb4e781117.png)
 
 *Demet Yayla*
 
