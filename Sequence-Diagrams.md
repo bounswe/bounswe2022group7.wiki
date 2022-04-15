@@ -70,11 +70,15 @@ This page contains the sequence diagrams created for our platform.
 
 *Ali Can Milani*
 
+*Reviewed during a group meeting*
+
 # 10 - Registration
 
 ![image](https://user-images.githubusercontent.com/60221908/163605885-49c4eeb6-986a-48e8-8366-837a4101bec8.png)
 
 *Güney İzol*
+
+*Reviewed during a group meeting*
 
 # 11 - Login
 
@@ -82,10 +86,14 @@ This page contains the sequence diagrams created for our platform.
 
 *Güney İzol*
 
-# 12 - Auctioning
+*Reviewed during a group meeting*
 
+# 12 - Auction
 
+![Sequence diagram - Auction](https://user-images.githubusercontent.com/60221908/163606462-9fa8f444-471a-4949-882d-c1571cad6edc.png)
 
 *Demet Yayla*
+
+*Reviewed during a group meeting*
 
 
