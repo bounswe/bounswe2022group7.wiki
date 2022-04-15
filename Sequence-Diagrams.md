@@ -61,3 +61,31 @@ This page contains the sequence diagrams created for our platform.
 ![Sequence diagram - Create Physical Exhibiton](https://user-images.githubusercontent.com/60221908/163605260-9c2516c4-e10d-455e-96ea-facdc001d84c.png)
 
 *Erim Erkin Doğan*
+
+*Reviewer: Aziza Mankenova*
+
+# 9 - Discussion Forum 
+
+![Sequence diagram - Discussion Forum](https://user-images.githubusercontent.com/60221908/163605674-c53a2e79-c504-45be-a156-3324dc11342b.png)
+
+*Ali Can Milani*
+
+# 10 - Registration
+
+![image](https://user-images.githubusercontent.com/60221908/163605885-49c4eeb6-986a-48e8-8366-837a4101bec8.png)
+
+*Güney İzol*
+
+# 11 - Login
+
+![image](https://user-images.githubusercontent.com/60221908/163605989-40257a67-8047-40bf-86e8-3bb91297a9bb.png)
+
+*Güney İzol*
+
+# 12 - Auctioning
+
+
+
+*Demet Yayla*
+
+
