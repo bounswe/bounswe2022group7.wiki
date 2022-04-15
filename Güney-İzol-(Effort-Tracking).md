@@ -63,3 +63,16 @@ I took part in creating the Artist and ArtItem classes and also several other sm
 
 We kept working on our diagrams. We also assigned responsibilities for the milestone and project plan.
 </details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Team Meetings (several times this week) | 6 hours | Collaboration & Planning & Design |
+| Work on the use case and class diagrams (individually) | 1 hours | Documentation & Design |
+| Create sequence diagrams for writing [registration](https://github.com/bounswe/bounswe2022group7/issues/131) and [login](https://github.com/bounswe/bounswe2022group7/issues/132) | 2 hours | Documentation & Design |
+| Contribute to the RAM | 1 hour | Documentation |
+| Write the [evaluation of the deliverables](https://github.com/bounswe/bounswe2022group7/issues/122) for the report | 2 hours | Documentation |
+
+</details>
