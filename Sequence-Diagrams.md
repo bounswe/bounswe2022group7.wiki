@@ -2,7 +2,7 @@ This page contains the sequence diagrams created for our platform.
 
 # 1 - Handle Copyright Infringement Report
 
-![image](https://user-images.githubusercontent.com/57228345/163219357-4557f16e-3dcb-4baf-ba6c-ea7dcaa915d8.png)
+![image](https://user-images.githubusercontent.com/60221908/163604670-7574774b-3e97-4bd7-b3ab-7fe210a92da5.png)
 
 *Cahid Arda Öz*
 
