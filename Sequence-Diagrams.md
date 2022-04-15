@@ -30,6 +30,8 @@ This page contains the sequence diagrams created for our platform.
 
 *Erim Erkin Doğan*
 
+*Reviewer: Aziza Mankenova*
+
 # 5 - Annotation
 
 ![image](https://user-images.githubusercontent.com/57228345/163219199-f124f833-6d7c-429d-8c47-c4c9acbcc7e2.png)
