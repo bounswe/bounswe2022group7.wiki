@@ -26,7 +26,7 @@ This page contains the sequence diagrams created for our platform.
 
 # 4 - Create Physical Event
 
-![image](https://user-images.githubusercontent.com/57228345/163219080-c0c0d477-bdaf-47bf-b230-f2b7b3ac05e8.png)
+![Sequence diagram - Create Physical Exhibiton](https://user-images.githubusercontent.com/60221908/163605127-3887c40b-071c-440e-95c7-5b8b600afef2.png)
 
 *Erim Erkin Doğan*
 
