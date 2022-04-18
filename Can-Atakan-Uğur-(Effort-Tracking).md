@@ -137,9 +137,21 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
-| | | | |
+|Team Meeting #9 | 2 hours | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239). Please note that we communicated via other communication channels to divide the extra work between us, too. So, the action items shown in these notes are not complete and we worked on many additional tasks.|
+|Reviewing the sequence diagram for "Bidding" | 30 minutes | Design | [Details](https://github.com/bounswe/bounswe2022group7/issues/99) |
+|Working on the "Annotated" interface | 1 hour | Design | [Details](https://github.com/bounswe/bounswe2022group7/issues/107) |
+|Creating the sequence diagram for "Annotations" | 1 hour | Design | [Details](https://github.com/bounswe/bounswe2022group7/issues/108) |
+|Studying the details about the UML Class Diagram model | 40 minutes | Research | On a group meeting, we made some research as to how the relationships are formed in UML Class Diagrams. The resource we mostly followed can be found [here](https://courses.cs.washington.edu/courses/cse403/16au/lectures/L07.pdf). |
+|Reconstructing the entire UML Class Diagram with correct relationships, and fixing the problems in classes | 2 hours | Meeting & Design | We collaboratively worked on Lucidchart.|
+|Updating Scenario 3 | 40 minutes | Documentation | [Details](https://github.com/bounswe/bounswe2022group7/issues/126)|
+|Updating the mock-ups for Scenario 3 | 1 hour | Design | [Details](https://github.com/bounswe/bounswe2022group7/issues/125)|
+|Completing the Project Plan | 3.5 hours | Planning | Issues: [#129](https://github.com/bounswe/bounswe2022group7/issues/129), [#133](https://github.com/bounswe/bounswe2022group7/issues/133). <br/> [Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Project-Plan)|
+|Filling my column in RAM and make minor edits on the format of the file | 30 minutes | Planning | [Details](https://github.com/bounswe/bounswe2022group7/issues/130)|
+|Filling my individual contributions in the Milestone 1 Report | 1 hour | Documentation | [Milestone 1 Report](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/M1-Group-7-Deliverables.pdf)|
+|Submission Meeting | 2.5 hours | Meeting & Documentation | Exported the final versions of the diagrams, and combined all deliverables in a single file. <br/><br/> Updated the repository with the final versions of deliverables. Here are some revisions and commits made by me: [Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Use-Case-Diagram/a26004c0d07364099e336e38c945dc125ad3646d), [Class Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Class-Diagram/d7330a2db1c8971bed33ac8cf534577540a2287c), [RAM](https://github.com/bounswe/bounswe2022group7/wiki/RAM/e26fb7347c3f332ed651da1d798aaeb8c46d83c3), [Milestone Report](https://github.com/bounswe/bounswe2022group7/commit/fae572992ef47e4500b5b354176f50e98c5b520a) <br/><br/> Reviewed all jobs that are "Pending Review" during the meeting and concluded them to finalize all deliverables. The issues for these jobs were marked as "Completed" and closed accordingly to keep the repository updated. These reviews can be observed in these issue comments: [#118](https://github.com/bounswe/bounswe2022group7/issues/118#issuecomment-1100303180), [#121](https://github.com/bounswe/bounswe2022group7/issues/121#issuecomment-1100303980), [#124](https://github.com/bounswe/bounswe2022group7/issues/124#issuecomment-1100302150), [#127](https://github.com/bounswe/bounswe2022group7/issues/127#issuecomment-1100301155), [#134](https://github.com/bounswe/bounswe2022group7/issues/134#issuecomment-1100300142).|
+|Making minor fixes on the Milestone 1 Report, after the discussions with the TA | 1 hour | Documentation | [Details](https://github.com/bounswe/bounswe2022group7/issues/136)|
 
-**Total Time:** 
+**Total Time:** 17h 20m
 
 **Summary:** 
 
