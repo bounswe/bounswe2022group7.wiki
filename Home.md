@@ -33,36 +33,37 @@ Weekly personal effort trackers can be found in the sidebar.
 
 Also, the page that contains links to each member's effort tracker can be found [here](https://github.com/bounswe/bounswe2022group7/wiki/Weekly-Effort-Tracking).
 
-### 👥 User Scenarios & Mockups
+## 👥 User Scenarios & Mockups
 - [Scenario 1: Creating Events](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-1:-Creating-Events)
 - [Scenario 2: Semantic Search and Discussion](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-2)
 - [Scenario 3: Copyright Infringement Report](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-3:-Copyright-Infringement-Report)
 
-### Software Design
+## Software Design
 
 - [Requirements](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft))
 - [Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Use-Case-Diagram)
 - [Class Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group7/wiki/Sequence-Diagrams)
 
-### 📆 Planning
-- [Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Project-Plan)
-- [RAM](https://github.com/bounswe/bounswe2022group7/wiki/RAM)
-
-### 🙋❓ Customer Meeting
+## 🙋❓ Customer Meeting
 - [Project Analysis and Possible Customer Questions](https://github.com/bounswe/bounswe2022group7/wiki/Project-Analysis-and-Possible-Customer-Questions)
 - [Customer Meeting Report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)
 
-### 📚 Research
+## 📆 Planning
+- [Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Project-Plan)
+- [RAM](https://github.com/bounswe/bounswe2022group7/wiki/RAM)
+
+
+## 📚 Research
 
 - [Repository Search](https://github.com/bounswe/bounswe2022group7/wiki/Repository-Research)
 - [Using Git and Github](https://github.com/bounswe/bounswe2022group7/wiki/Using-Git-and-Github)
 - [Similar Website Research](https://github.com/bounswe/bounswe2022group7/wiki/Similar-Website-Research)
 - [Annotations Research](https://github.com/bounswe/bounswe2022group7/wiki/Annotations-Research)
 
-### 📑 Templates
+## 📑 Templates
 
 - [Meeting Note Template](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Note-Template)
 - [Weekly Effort Reports Template](https://github.com/bounswe/bounswe2022group7/wiki/Weekly-Effort-Reports-Template)
 
-### 📞 [Communication Plan](https://github.com/bounswe/bounswe2022group7/wiki/Communication-Plan)
+## 📞 [Communication Plan](https://github.com/bounswe/bounswe2022group7/wiki/Communication-Plan)
