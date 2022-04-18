@@ -55,13 +55,14 @@
 - [Class Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group7/wiki/Sequence-Diagrams)
 
-### 📆 Planning
-- [Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Project-Plan)
-- [RAM](https://github.com/bounswe/bounswe2022group7/wiki/RAM)
-
 ### 🙋❓ Customer Meeting
 - [Project Analysis and Possible Customer Questions](https://github.com/bounswe/bounswe2022group7/wiki/Project-Analysis-and-Possible-Customer-Questions)
 - [Customer Meeting Report](https://github.com/bounswe/bounswe2022group7/wiki/Customer-Meeting-Report)
+
+### 📆 Planning
+- [Communication Plan 📞](https://github.com/bounswe/bounswe2022group7/wiki/Communication-Plan)
+- [Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Project-Plan)
+- [RAM](https://github.com/bounswe/bounswe2022group7/wiki/RAM)
 
 ### 📚 Research
 
@@ -74,5 +75,3 @@
 
 - [Meeting Note Template](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Note-Template)
 - [Weekly Effort Reports Template](https://github.com/bounswe/bounswe2022group7/wiki/Weekly-Effort-Reports-Template)
-
-### 📞 [Communication Plan](https://github.com/bounswe/bounswe2022group7/wiki/Communication-Plan)
