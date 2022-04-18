@@ -120,10 +120,10 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
 |Team Meeting #8 | 1.5 hour | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%238)|
-|Prepare a research document about Annotations| 2 hours |Research & Documentation| [Issue](https://github.com/bounswe/bounswe2022group7/issues/104) and the [Research Report](https://github.com/bounswe/bounswe2022group7/wiki/Annotations-Research)|
-|Write requirements related to Annotations with Demet Yayla | 1 hour | Meeting & Documentation | [Details](https://github.com/bounswe/bounswe2022group7/issues/105)|
-|Add use cases about Annotations to the Use Case Diagram | 1 hour | Design | [Details](https://github.com/bounswe/bounswe2022group7/issues/106)|
-|Edit the Class Diagram on a meeting with Demet Yayla and Cahid Arda Öz | 1.5 hour | Meeting & Design | The main purpose of the meeting was to complete [this task](https://github.com/bounswe/bounswe2022group7/issues/107). However, we noticed there were some other problems in our Class Diagram and worked on those collaboratively on Lucidchart. We updated the placement of classes, relationship between them and functions and state variables.|
+|Preparing a research document about Annotations| 2 hours |Research & Documentation| [Issue](https://github.com/bounswe/bounswe2022group7/issues/104) and the [Research Report](https://github.com/bounswe/bounswe2022group7/wiki/Annotations-Research)|
+|Writing requirements related to Annotations with Demet Yayla | 1 hour | Meeting & Documentation | [Details](https://github.com/bounswe/bounswe2022group7/issues/105)|
+|Adding use cases about Annotations to the Use Case Diagram | 1 hour | Design | [Details](https://github.com/bounswe/bounswe2022group7/issues/106)|
+|Editing the Class Diagram on a meeting with Demet Yayla and Cahid Arda Öz | 1.5 hour | Meeting & Design | The main purpose of the meeting was to complete [this task](https://github.com/bounswe/bounswe2022group7/issues/107). However, we noticed there were some other problems in our Class Diagram and worked on those collaboratively on Lucidchart. We updated the placement of classes, relationship between them and functions and state variables.|
 
 **Total Time:** 7h
 
