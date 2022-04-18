@@ -156,7 +156,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 **Total Time:** 19h
 
-**Summary:** It was an extraordinary week! I checked every aspect of our Milestone 1 deliverables and the report. Actively assumed significant responsibilities to complete our tasks before the due date. I lead the Submission Meeting and participated in the process of creating the final deliverables. Submitted our work before the deadline.
+**Summary:** It was an extraordinary week! I checked every aspect of our Milestone 1 deliverables and the report. Actively assumed significant responsibilities to complete our tasks before the due date. I led the Submission Meeting and participated in the process of creating the final deliverables. Submitted our work before the deadline.
 
 </details>
 
