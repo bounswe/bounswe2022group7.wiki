@@ -1,8 +1,7 @@
 This page contains the sequence diagrams created for our platform.
 
 # 1 - Handle Copyright Infringement Report
-
-![image](https://user-images.githubusercontent.com/60221908/163604670-7574774b-3e97-4bd7-b3ab-7fe210a92da5.png)
+![1  Handle Copyright Infringement Report](https://user-images.githubusercontent.com/57228345/163859310-cc8c667f-55fd-4a34-b919-69602e64c8cf.png)
 
 *Cahid Arda Öz*
 
@@ -10,7 +9,7 @@ This page contains the sequence diagrams created for our platform.
 
 # 2 - Bidding
 
-![Sequence diagram - Bidding](https://user-images.githubusercontent.com/60221908/163604796-86eca5f8-642d-48e5-9038-90cb4e781117.png)
+![2  Bidding](https://user-images.githubusercontent.com/57228345/163859431-79225199-4a07-4bd1-9a26-84cd14801985.png)
 
 *Demet Yayla*
 
@@ -18,7 +17,7 @@ This page contains the sequence diagrams created for our platform.
 
 # 3 - Write Comment
 
-![Sequence diagram - Write a comment](https://user-images.githubusercontent.com/60221908/163604868-b2ddb6d6-3bad-4202-8a7e-27bdec20fdb1.png)
+![3  Write a comment](https://user-images.githubusercontent.com/57228345/163859493-ea2e0635-c0f5-4551-8c86-fa8187d14254.png)
 
 *Güney İzol*
 
@@ -26,55 +25,55 @@ This page contains the sequence diagrams created for our platform.
 
 # 4 - Create Physical Event
 
-![Sequence diagram - Create Physical Exhibiton](https://user-images.githubusercontent.com/60221908/163605127-3887c40b-071c-440e-95c7-5b8b600afef2.png)
+![4  Create Physical Event](https://user-images.githubusercontent.com/57228345/163859559-e7714b7f-5f59-4c20-8a19-b072cc203e09.png)
 
 *Erim Erkin Doğan*
 
 *Reviewer: Aziza Mankenova*
 
-# 5 - Annotation
+# 5 - Editing Online Gallery
 
-![Sequence diagram - Annotation](https://user-images.githubusercontent.com/60221908/163605431-22388632-2620-486e-8d50-e5b801f398a9.png)
+![5  Edit Online Gallery](https://user-images.githubusercontent.com/57228345/163859794-e66af20f-ad55-4413-87ce-909c671a6d52.png)
+
+*Erim Erkin Doğan*
+
+*Reviewer: Aziza Mankenova*
+
+# 6 - Annotation
+
+![6  Annotation](https://user-images.githubusercontent.com/57228345/163859683-dc18fcc0-6447-4c2d-be86-42fa6ac3c6a2.png)
 
 *Can Atakan Uğur*
 
 *Reviewer: Demet Yayla*
 
-# 6 - Adding Art Item
+# 7 - Discussion Forum 
 
-![Screenshot 2022-04-14 233842](https://user-images.githubusercontent.com/59166549/163471799-3965cf1c-493c-4917-bd72-cb935ca168da.png)
-
-*Atilla Türkmen*
-
-*Reviewer: Hasan Bingölbali*
-
-# 7 - Editing Profile Page
-
-![Edittingprofile](https://user-images.githubusercontent.com/60221908/163604269-46a81587-c620-4f7c-b98d-e55043fcfad0.png)
-
-*Aziza Mankenova*
-
-*Reviewer: Ali Can Milani*
-
-# 8 - Editing Online Gallery
-
-![Sequence diagram - Create Physical Exhibiton](https://user-images.githubusercontent.com/60221908/163605260-9c2516c4-e10d-455e-96ea-facdc001d84c.png)
-
-*Erim Erkin Doğan*
-
-*Reviewer: Aziza Mankenova*
-
-# 9 - Discussion Forum 
-
-![Sequence diagram - Discussion Forum](https://user-images.githubusercontent.com/60221908/163605674-c53a2e79-c504-45be-a156-3324dc11342b.png)
+![7  Discussion Forum](https://user-images.githubusercontent.com/57228345/163859938-8d09ae21-63f4-45cf-a33e-6a8fb820aeb3.png)
 
 *Ali Can Milani*
 
 *Reviewed during a group meeting*
 
+# 8 - Auction
+
+![Sequence diagram - 8  Auction](https://user-images.githubusercontent.com/57228345/163860365-9e00a84a-739b-4e7a-bf5c-6d19bc1ae43a.png)
+
+*Demet Yayla*
+
+*Reviewed during a group meeting*
+
+# 9 - Editing Profile
+
+![9  Editing Profile](https://user-images.githubusercontent.com/57228345/163859988-fa31e06b-757c-4476-a229-d1d7d8efded0.png)
+
+*Aziza Mankenova*
+
+*Reviewer: Ali Can Milani*
+
 # 10 - Registration
 
-![image](https://user-images.githubusercontent.com/60221908/163605885-49c4eeb6-986a-48e8-8366-837a4101bec8.png)
+![10  Registration](https://user-images.githubusercontent.com/57228345/163860083-5a67e9f0-0d2e-4050-afe4-6821791ca21e.png)
 
 *Güney İzol*
 
@@ -82,19 +81,19 @@ This page contains the sequence diagrams created for our platform.
 
 # 11 - Login
 
-![image](https://user-images.githubusercontent.com/60221908/163605989-40257a67-8047-40bf-86e8-3bb91297a9bb.png)
+![11  Login](https://user-images.githubusercontent.com/57228345/163860098-8a09ee7d-65df-4055-8d14-84286a5fbd95.png)
 
 *Güney İzol*
 
 *Reviewed during a group meeting*
 
-# 12 - Auction
+# 12 - Adding Art Item
 
-![Sequence diagram - Auction](https://user-images.githubusercontent.com/60221908/163606462-9fa8f444-471a-4949-882d-c1571cad6edc.png)
+![12  Adding Art Item](https://user-images.githubusercontent.com/57228345/163859850-f477fc34-38da-4650-ba12-a417b423e91c.png)
 
-*Demet Yayla*
+*Atilla Türkmen*
 
-*Reviewed during a group meeting*
+*Reviewer: Hasan Bingölbali*
 
 **Created using the [lucid.app](lucid.app) and [plantuml.com](plantuml.com)**
 
