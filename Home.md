@@ -38,7 +38,7 @@ Also, the page that contains links to each member's effort tracker can be found 
 - [Scenario 2: Semantic Search and Discussion](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-2)
 - [Scenario 3: Copyright Infringement Report](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-3:-Copyright-Infringement-Report)
 
-## Software Design
+## 🗂 Software Design
 
 - [Requirements](https://github.com/bounswe/bounswe2022group7/wiki/Requirements-(Draft))
 - [Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Use-Case-Diagram)
