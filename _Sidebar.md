@@ -64,6 +64,9 @@
 - [Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Project-Plan)
 - [RAM](https://github.com/bounswe/bounswe2022group7/wiki/RAM)
 
+### 🚵‍♂️ Milestones
+- [Milestone Report 1](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/M1-Group-7-Deliverables.pdf)
+
 ### 📚 Research
 
 - [Repository Search](https://github.com/bounswe/bounswe2022group7/wiki/Repository-Research)
