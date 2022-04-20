@@ -97,6 +97,17 @@ This week we have collaboratively worked on scenarios and mock-ups.
 |Do the revisions of the sequence diagram of physical exhibition creation| 30 mins| Design| [#110](https://github.com/bounswe/bounswe2022group7/issues/110)|
 |Review the requirements regarding the merge of classes about Forum and Comment | 20 mins| Design | [#115](https://github.com/bounswe/bounswe2022group7/issues/115)|
 |Complete the milestone report with deliverables with the groupmates in the meeting| 120 mins | Documentation | [#118](https://github.com/bounswe/bounswe2022group7/issues/118) |
+|Add all the sequence diagrams to the wiki page indicating the name of the creator and the reviewer | 20 mins | Design | -|
 
+
+</details>
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attend problem session regarding the git | 100 mins|Communication| -|
+| As was told in a problem session I should make a first commit to our practice app in a new branch. Add .env to .gitignore file | 10 mins| Documentation | [#137]((https://github.com/bounswe/bounswe2022group7/issues/137))|
 
 </details>
