@@ -31,3 +31,43 @@ Here you can find weekly effort reports of Musa Şimşek
 |preparing scenario mockups |315 mins |documentation |[#52](https://github.com/bounswe/bounswe2022group7/issues/52)
 
 </details>
+
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|team meeting on Zoom |40 mins |meeting |- |
+
+</details>
+
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| team meeting on Zoom | 50 mins | meeting | [meeting #4](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%234) |
+| updated requirements draft in parts related to customer's answer to Question 8 | 105 mins | documentation | [#63](https://github.com/bounswe/bounswe2022group7/issues/63) |
+| team meeting on Zoom | 60 mins | meeting | [meeting #5](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%235) |
+| searching and filtering use cases to use case diagram. | 40 mins | design | [#79](https://github.com/bounswe/bounswe2022group7/issues/79) |
+| team meeting on Zoom | 210 mins | meeting | [Meeting #6](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%236) |
+| finish the use case diagram. |270 mins | documentation| [#84](https://github.com/bounswe/bounswe2022group7/issues/84) |
+| class diagrams for "Searching", "Filtering", "Ordering" and children of them| 85 mins | design | [#95]https://github.com/bounswe/bounswe2022group7/issues/95 |
+| team meeting on Zoom | 120 mins | meeting | [Meeting #7](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%237) |
+
+</details>
+
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+
+| team meeting on Zoom | 120 mins | meeting | [Meeting #9](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239) |
+| Simplifying and merging classes "Comment" and "ForumThread" in class diagram |  60 mins | design | [#115](https://github.com/bounswe/bounswe2022group7/issues/115)|
+| reviewing and modifying Scenario 2 | 30 minutes | documentation | [#119](https://github.com/bounswe/bounswe2022group7/issues/119) |
+
+</details>
