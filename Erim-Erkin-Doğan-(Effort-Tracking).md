@@ -78,3 +78,20 @@ Here you can find weekly effort reports of Erim Erkin Doğan
 **Total time spent this week:** 7 hours 45 minutes
 
 </details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Created Sequence Diagram for use case "Create Physical Exhibition" | 80 minutes | Design | [#110](https://github.com/bounswe/bounswe2022group7/issues/110) |
+| Created Sequence Diagram for use case "Edit Online Gallery" | 45 minutes | Design | [#134](https://github.com/bounswe/bounswe2022group7/issues/134) |
+| Updated Scenario 1 | 15 minutes | Documentation | [#121](https://github.com/bounswe/bounswe2022group7/issues/121) |
+| Reconstructing the entire UML Class Diagram with correct relationships, and fixing the problems in classes. | 90 minutes | Design & Meeting | We have met and worked colloboratively using LucidCharts |
+| Filling my column in RAM | 30 minutes | Planning | - |
+| Filling my individual contributions in the Milestone 1 Report | 60 minutes | Documentation | [Report](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/M1-Group-7-Deliverables.pdf) |
+| Adding list and status of deliverables to Milestone 1 Report | 30 minutes | Documentation | [#118](https://github.com/bounswe/bounswe2022group7/issues/118) | 
+
+**Total time spent this week:** 6 hours 30 minutes
+
+</details>
