@@ -52,7 +52,7 @@ Note Taker: Can Atakan Uğur
 | Make research about unit testing and document it | Demet Yayla, Mehmet Emin İpekdal | 28/04/2022, 21:00 | |
 | Make research about dockerization and document it | Can Atakan Uğur, Musa Şimşek | 28/04/2022, 21:00 |[#140](https://github.com/bounswe/bounswe2022group7/issues/140)|
 | Make research about AWS and deployment and document it | Cahid Arda Öz, Rafet Oğuz Pançuk | 28/04/2022, 21:00 | |
-| Make research about testing API/RESTClient and using Postman and document it | Aziza Mankenova | 28/04/2022, 21:00 | |
+| Make research about testing API/RESTClient and using Postman and document it | Aziza Mankenova | 28/04/2022, 21:00 | [#141](https://github.com/bounswe/bounswe2022group7/issues/141)|
 | Communicate with the TA about the situation about the change in the group communicator | Cahid Arda Öz | 28/04/2022, 21:00 | - |
 
 
