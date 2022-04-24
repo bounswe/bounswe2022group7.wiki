@@ -56,13 +56,23 @@ Here you can find weekly effort reports of Ali Can Milani
 | Working on [UML Class Diagram]'s "ForumPage" class | 1.5 hours| Documentation  | [#91](https://github.com/bounswe/bounswe2022group7/issues/91) |
 | Meeting of the Group | 1 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%237) |
 | Updating the [UML Class Diagram]'s "ForumPage" class according to the Meeting | 1 hours| Documentation  | [#91](https://github.com/bounswe/bounswe2022group7/issues/91) |
-
 </details>
+
+<details>
 <summary><strong>Week 7</strong></summary>
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting of the Group | 2 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239) |
 | Working on [Sequance Diagram]'s Discussion Forum Page | 1.5 hours| Documentation  | [#96](https://github.com/bounswe/bounswe2022group7/issues/96) |
+
+</details>
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Meeting of the Group | 1 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310) |
 
 </details>
