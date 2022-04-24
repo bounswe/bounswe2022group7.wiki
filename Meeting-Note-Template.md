@@ -28,11 +28,11 @@ Note Taker:
 
 ## Action Items
 
-| **Item** | **Responsible Person** | **Due Date** | ** Relevant Issue** |
-| -------- | ------------ | ---------------- |
-| | | |
-| | | |
-| | | |
+| **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** |
+| - | - | - | - |
+| | | | | |
+| | | | | |
+| | | | | |
 
 ## Conclusions
 Can be included if needed.
