@@ -11,6 +11,7 @@
 - [Meeting Notes #7 - 05/04/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%237)
 - [Meeting Notes #8 - 10/04/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%238)
 - [Meeting Notes #9 - 12/04/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239)
+- [Meeting Notes #10 - 24/04/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310)
 
 
 ### 🧑‍💻 Team Members
