@@ -86,6 +86,16 @@ Here you can find weekly effort reports of Cahid Arda Öz
 </details>
 
 <details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| [Team Meeting #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310) | 60 minutes | Meeting | - |
+| Updating the name of the practice_app directory as practice-app | 10 minutes | Practice App Development | [fb782bf](https://github.com/bounswe/bounswe2022group7/commit/fb782bf4c9d72159ef3136dc3e792135ef1b4064) |
+|  |  |  |  |
+</details>
+
+<details>
 <summary><strong>Template</strong></summary>
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
