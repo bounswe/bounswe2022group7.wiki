@@ -1,4 +1,4 @@
-This page contains the findings that resulted from the research on AWS. Details can be found in [#142](https://github.com/bounswe/bounswe2022group7/issues/142)
+This page contains the research we made on AWS. Details can be found in [#142](https://github.com/bounswe/bounswe2022group7/issues/142).
 
 # AWS
 
