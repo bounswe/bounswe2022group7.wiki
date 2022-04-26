@@ -75,6 +75,9 @@
 - [Similar Website Research](https://github.com/bounswe/bounswe2022group7/wiki/Similar-Website-Research)
 - [Annotations Research](https://github.com/bounswe/bounswe2022group7/wiki/Annotations-Research)
 
+Practice App Research:
+- [AWS Research](https://github.com/bounswe/bounswe2022group7/wiki/AWS-Research)
+
 ### 📑 Templates
 
 - [Meeting Note Template](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Note-Template)
