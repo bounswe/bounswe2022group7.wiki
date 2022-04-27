@@ -71,6 +71,7 @@ Here you can find weekly effort reports of "Name Surname"
 |Edit class diagram for adding annotations interface and enhancing it globally with Atakan and Cahid on parallel|2 hours 30 mins|Design & Enhancement|[#107](https://github.com/bounswe/bounswe2022group7/issues/107)|
 |Create sequence diagram for bidding|3 hours|Design|[#99](https://github.com/bounswe/bounswe2022group7/issues/99)|
 |Color the use case diagram for a more organised look as we were asked to do in PS.|30 mins|Design & Enhancement|[#116](https://github.com/bounswe/bounswe2022group7/issues/116)|
+|Attend to [Meeting #9]|2 hours|Meeting|[](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239)|
 
 
 
