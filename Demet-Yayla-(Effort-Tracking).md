@@ -100,6 +100,6 @@ Here you can find weekly effort reports of "Name Surname"
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-|Attend to [Meeting #10]|1 hour|Meeting||
+|Attend to [Meeting #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310)|1 hour|Meeting||
 
 </details>
