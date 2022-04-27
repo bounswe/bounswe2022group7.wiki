@@ -63,6 +63,7 @@ Here you can find weekly effort reports of "Name Surname"
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 |Attend to [Meeting #8](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%238)|1 hour 30 mins|Meeting|-|
+|Create meeting notes for [Meeting #8](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%238)|1 hour|Documentation & Planning|(https://github.com/bounswe/bounswe2022group7/issues/101)|
 |Add HomePage class to Class Diagram|1 hour 30 mins|Design & Documentation|[#100](https://github.com/bounswe/bounswe2022group7/issues/100)|
 |Clean up and upload meeting report with Cahit Arda Öz|1 hour 20 mins|Documentation|-|
 |Edit effort tracking|10 mins|Documentation|-|
@@ -71,8 +72,26 @@ Here you can find weekly effort reports of "Name Surname"
 |Edit class diagram for adding annotations interface and enhancing it globally with Atakan and Cahid on parallel|2 hours 30 mins|Design & Enhancement|[#107](https://github.com/bounswe/bounswe2022group7/issues/107)|
 |Create sequence diagram for bidding|3 hours|Design|[#99](https://github.com/bounswe/bounswe2022group7/issues/99)|
 |Color the use case diagram for a more organised look as we were asked to do in PS.|30 mins|Design & Enhancement|[#116](https://github.com/bounswe/bounswe2022group7/issues/116)|
-|Attend to [Meeting #9]|2 hours|Meeting|[](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239)|
-
+|Attend to [Meeting #9](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239)|2 hours|Meeting|[]()|
 
 
 </details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Updating Scenario 3 | 40 minutes | Documentation | [Details](https://github.com/bounswe/bounswe2022group7/issues/126)|
+|Updating the mock-ups for Scenario 3 | 1 hour | Design | [Details](https://github.com/bounswe/bounswe2022group7/issues/125)|
+|Review "Annotate" Use Case in sequence diagram|45 minutes|Review|[#108](https://github.com/bounswe/bounswe2022group7/issues/108)|
+|Creating sequence diagram for auction|2 hours|Design|[#128](https://github.com/bounswe/bounswe2022group7/issues/128)|
+|Contribute to finalize the Milestone Report by writing the **Executive Summary**, contributing to finalization of RAM.|3 hours|Documentation|[#118](https://github.com/bounswe/bounswe2022group7/issues/118)|
+|Filling my individual contributions in the Milestone 1 Report|1 hours|Documentation|[#118](https://github.com/bounswe/bounswe2022group7/issues/118)|
+|Filling my column in RAM and make minor edits on the format of the file|30 minutes|Documentation||
+|Contributing to the completion of the Milestone Report (Merging the files etc) in a meeting with group meeting.|Documentation|1 hour|[#118](https://github.com/bounswe/bounswe2022group7/issues/118)|
+|Add the action items to the RAM sheet. Design and format was customized. Equally assign the future action items in the RAM|150 mins|Documentaiton|[#120](https://github.com/bounswe/bounswe2022group7/issues/120)|
+
+
+</details>
+
