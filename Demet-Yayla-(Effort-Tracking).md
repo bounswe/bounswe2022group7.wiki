@@ -89,7 +89,7 @@ Here you can find weekly effort reports of "Name Surname"
 |Contribute to finalize the Milestone Report by writing the *Executive Summary*, contributing to finalization of RAM.|3 hours|Documentation|[#118](https://github.com/bounswe/bounswe2022group7/issues/118)|
 |Filling my individual contributions in the Milestone 1 Report|1 hours|Documentation|[#118](https://github.com/bounswe/bounswe2022group7/issues/118)|
 |Filling my column in RAM and make minor edits on the format of the file|30 minutes|Documentation||
-|Contributing to the completion of the Milestone Report (Merging the files etc) in a meeting with group meeting.|Documentation|1 hour|[#118](https://github.com/bounswe/bounswe2022group7/issues/118)|
+|Contributing to the completion of the Milestone Report (Merging the files etc) in a meeting with group meeting.|1 hour|Documentation|[#118](https://github.com/bounswe/bounswe2022group7/issues/118)|
 |Add the action items to the RAM sheet. Design and format was customized. Equally assign the future action items in the RAM.|150 mins|Documentaiton|[#120](https://github.com/bounswe/bounswe2022group7/issues/120)|
 
 
