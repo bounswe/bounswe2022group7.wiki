@@ -93,6 +93,13 @@ Here you can find weekly effort reports of "Name Surname"
 |Add the action items to the RAM sheet. Design and format was customized. Equally assign the future action items in the RAM.|150 mins|Documentaiton|[#120](https://github.com/bounswe/bounswe2022group7/issues/120)|
 
 
-
 </details>
 
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attend to [Meeting #10]|1 hour|Meeting||
+
+</details>
