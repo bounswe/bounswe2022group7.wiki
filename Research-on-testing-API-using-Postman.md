@@ -36,4 +36,5 @@ The initial screen will look like this:
 
 ## References 
 - [Postman](www.postman.com)
+- [Writing tests](https://learning.postman.com/docs/writing-scripts/test-scripts/)
 - [API testing using Postman](https://www.softwaretestinghelp.com/api-testing-using-postman/)
