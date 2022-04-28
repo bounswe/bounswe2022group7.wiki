@@ -46,7 +46,7 @@ Note Taker: Can Atakan Uğur
 | Item | Responsible Person | Due Date | Relevant Issue |
 | - | - | - | - |
 | Rename the `practice_app` folder as `practice-app` | Cahid Arda Öz | 28/04/2022, 21:00 | - |
-| Make research about the review process and pull requests on Github and document it | Ali Can Milani | 28/04/2022, 21:00 | |
+| Make research about the review process and pull requests on Github and document it | Ali Can Milani | 28/04/2022, 21:00 | [#144](https://github.com/bounswe/bounswe2022group7/issues/144) |
 | Make research about Flask framework and document it | Atilla Türkmen, Erim Erkin Doğan | 28/04/2022, 21:00 | [#143](https://github.com/bounswe/bounswe2022group7/issues/143)|
 | Make research about the tools/frameworks that we will use for front-end (possibly ReactJS) and document it | Güney İzol, Hasan Bingölbali | 28/04/2022, 21:00 | |
 | Make research about unit testing and document it | Demet Yayla, Mehmet Emin İpekdal | 28/04/2022, 21:00 | |
