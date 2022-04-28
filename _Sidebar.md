@@ -77,6 +77,7 @@
 
 Practice App Research:
 - [AWS Research](https://github.com/bounswe/bounswe2022group7/wiki/AWS-Research)
+- [Research on testing API using Postman](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-testing-API-using-Postman)
 
 ### 📑 Templates
 
