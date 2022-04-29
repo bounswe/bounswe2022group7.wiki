@@ -89,11 +89,12 @@ Here you can find weekly effort reports of Cahid Arda Öz
 <summary><strong>Week 9</strong></summary>
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
-| -------- | ------------ | ---------------- |  ---------------- | 
+| -------- | ------------ | ---------------- |  ---------------- |
+| Attended PS | 60 minutes | Meeting | - |
+| Created initial files for [practice-app](https://github.com/bounswe/bounswe2022group7/tree/practice_app/practice-app) on the [practice-app](https://github.com/bounswe/bounswe2022group7/tree/practice_app) branch. Created a [PR](https://github.com/bounswe/bounswe2022group7/pull/138). | 60 minutes | practice-app | [#137](https://github.com/bounswe/bounswe2022group7/issues/137), [#138 (PR)](https://github.com/bounswe/bounswe2022group7/pull/138) |
 | [Team Meeting #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310) | 60 minutes | Meeting | - |
 | Updating the name of the practice_app directory as practice-app | 10 minutes | Practice App Development | [fb782bf](https://github.com/bounswe/bounswe2022group7/commit/fb782bf4c9d72159ef3136dc3e792135ef1b4064) |
 | Research on AWS. In [Team Meeting #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310), we split the topics that need to be researched into groups. I researched AWS and tried to answer some questions relevant to our project. I created the [AWS Research](https://github.com/bounswe/bounswe2022group7/wiki/AWS-Research) our wiki about the results. | 90 minutes | Research | [#142](https://github.com/bounswe/bounswe2022group7/issues/142) |
-| Attended PS | 60 minutes | Meeting | - |
 
 </details>
 
