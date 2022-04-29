@@ -93,6 +93,17 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | [Team Meeting #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310) | 60 minutes | Meeting | - |
 | Updating the name of the practice_app directory as practice-app | 10 minutes | Practice App Development | [fb782bf](https://github.com/bounswe/bounswe2022group7/commit/fb782bf4c9d72159ef3136dc3e792135ef1b4064) |
 | Research on AWS. In [Team Meeting #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310), we split the topics that need to be researched into groups. I researched AWS and tried to answer some questions relevant to our project. I created the [AWS Research](https://github.com/bounswe/bounswe2022group7/wiki/AWS-Research) our wiki about the results. | 90 minutes | Research | [#142](https://github.com/bounswe/bounswe2022group7/issues/142) |
+| Attended PS | 60 minutes | Meeting | - |
+
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended PS. Asked questions in the PS and via Slack to clarify points about the practice app | 120 minutes | Meeting | See group7 channel on the bounswe Slack |
+| Research Docker boilerplates we can use as reference | 60 minutes | Research | - |
 </details>
 
 <details>
