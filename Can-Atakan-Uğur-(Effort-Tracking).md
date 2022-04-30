@@ -167,11 +167,30 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
-| | | | |
+|Team Meeting #10 | 1 hours | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310)|
+|Taking notes during the team meeting | - | Planning |I was the note taker in the customer meeting. It does not take extra time.|
+|Preparing meeting notes for Team Meeting #10| 40 minutes| Documentation | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310) and the [issue](https://github.com/bounswe/bounswe2022group7/issues/139) for this task. |
+|Make research on different frameworks | 40 minutes | Research | I made some individual research on Flask, Django and .NET.|
+
+
+**Total Time:** 2h 20m
+
+**Summary:** This week, it was like a break for me after such a busy week. Participated in the meeting and conversations about the planning for the Practice App.
+
+</details>
+
+
+<details>
+<summary><strong>Week 9</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+|||||
 
 **Total Time:** 
 
-**Summary:**
+**Summary:** 
 
 </details>
 
