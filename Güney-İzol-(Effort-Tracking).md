@@ -76,3 +76,24 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 | Write the [evaluation of the deliverables](https://github.com/bounswe/bounswe2022group7/issues/122) for the report | 2 hours | Documentation |
 
 </details>
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Team Meetings | 3 hour | Collaboration & Planning & Design |
+| Prepare the final version of deliverables with teammates | 2 hours | Documentation & Design |
+
+</details>
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Team Meeting | 1 hours | Collaboration & Planning & Design |
+| Research for possible frameworks for the practice app | 7-8 hours | Implementation |
+| Keep learning about Git and GitHub | 2 hours | Collaboration & Tools |
+
+</details>
