@@ -93,7 +93,7 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
 | Team Meeting | 1 hours | Collaboration & Planning & Design |
-| Research for possible frameworks for the practice app | 7-8 hours | Implementation |
+| Learn Django framework | 7-8 hours | Implementation |
 | Keep learning about Git and GitHub | 2 hours | Collaboration & Tools |
 
 </details>
