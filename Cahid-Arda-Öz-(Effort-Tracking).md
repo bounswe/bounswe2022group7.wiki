@@ -105,6 +105,8 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Attended PS. Asked questions in the PS and via Slack to clarify points about the practice app | 120 minutes | Meeting | See group7 channel on the bounswe Slack |
 | Research Docker boilerplates we can use as reference | 60 minutes | Research | - |
+| [Team Meeting #11](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311) | 60 minutes | Meeting | - |
+| Worked on creating the basis of the practice app frontend. Wrote the issue [#147](https://github.com/bounswe/bounswe2022group7/issues/147). Created [practice-app/front-end-base](https://github.com/bounswe/bounswe2022group7/tree/practice-app/front-end-base) branch and added the [base.html](https://github.com/bounswe/bounswe2022group7/blob/practice-app/front-end-base/practice-app/website/templates/base.html) file. | 60 minutes | Practice App - Front End Basis | [#147](https://github.com/bounswe/bounswe2022group7/issues/147) |
 </details>
 
 <details>
