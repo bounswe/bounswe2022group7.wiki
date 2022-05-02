@@ -166,4 +166,4 @@ You can use this command to tag a specific Docker image:
 * [Docker Docs - Build your Python image](https://docs.docker.com/language/python/build-images/)
 * [How to Dockerize a Flask Application](https://www.freecodecamp.org/news/how-to-dockerize-a-flask-app/)
 * [How to Upload Docker Image to Docker Hub](https://programatically.com/how-to-upload-docker-image-to-docker-hub)
-* All video resources listed above are also used while preparing this research report. 
+* All video resources listed [above](https://github.com/bounswe/bounswe2022group7/wiki/Docker-Research#video-resources-for-dockerizing-flask-applications) are also used while preparing this research report. 
