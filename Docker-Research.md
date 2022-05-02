@@ -18,7 +18,7 @@ This guide assumes that you have:
 
 ## Step 1: Register for an Account on Docker Hub
 
-### Go to [Docker Hub](hub.docker.com) and register
+### Go to [Docker Hub](https://hub.docker.com) and register
 * Having an account on Docker Hub makes it easier to use Docker Desktop and provides a more convenient deployment process.
 * While registering you will have to select a Docker ID. You can think of it as a username.
 
@@ -35,7 +35,9 @@ User manuals:
 * [Mac](https://docs.docker.com/desktop/mac/)
 * [Windows](https://docs.docker.com/desktop/windows/)
 
-### Sign in to your Docker Hub account
+Installation links show step by step how to install Docker Desktop properly.
+
+### Sign in to your Docker Hub account in Docker Desktop
 
 ## Step 3: Prepare the Example Application
 ### Create a simple web server
@@ -125,7 +127,7 @@ $ docker build --tag python-docker .
  => writing image sha256:8cae92a8fbd6d091ce687b71b31252056944b09760438905b726625831564c4c
  => naming to docker.io/library/python-docker
 ```
-The `tag` parameter is optional, and if you leave it empty, `latest` will be used.
+The `tag` parameter is optional, it is used in case of need to tag a newly created docker image with a given tag id(_python-docker_ in our case). If you do not use tag option, `latest` will be used.
 
 ## Step 7: View and Tag Images
 
