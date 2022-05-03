@@ -100,7 +100,6 @@ python-docker
 ```
 
 ### Notes
-* In our project, since we will also use a database, the directory structure should be consistent with where the database is created.
 * We may also use `EXPOSE <PORT-NUMBER>` to expose the application to a specific port.
 
 ## Step 6: Build the Image
@@ -127,7 +126,8 @@ $ docker build --tag python-docker .
  => writing image sha256:8cae92a8fbd6d091ce687b71b31252056944b09760438905b726625831564c4c
  => naming to docker.io/library/python-docker
 ```
-The `tag` parameter is optional, it is used in case of need to tag a newly created docker image with a given tag id(_python-docker_ in our case). If you do not use tag option, `latest` will be used.
+
+The `tag` parameter is optional, it is used in case of need to tag a newly created docker image (_python-docker_ in our case) with a given tag id. If you do not use tag option, `latest` will be used. Please note that we left off the optional tag for now to help simplify things above.
 
 ## Step 7: View and Tag Images
 
