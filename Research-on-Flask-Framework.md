@@ -11,14 +11,15 @@ More info about Flask can be found in [its documentation page](https://flask.pal
 ### Advantages
 * Flask is easier to understand and implement
 * Integrated support for testing
-* You can only have the features you want thanks to its microframework approach
+* Flexible, you can only have the features you want thanks to its microframework approach
+* Scalable, you can build a simple app and grow it later
+* Helpful and well written documentation
 
 ### Disadvantages
 * Harder to maintain with extensions
 * Community is smaller compared to Django
-* Not suitable for big applications.
+* Not suitable for big applications
 * Need to manually add extensions about ORM, Authentication
-
 
 ## Tutorials
 
