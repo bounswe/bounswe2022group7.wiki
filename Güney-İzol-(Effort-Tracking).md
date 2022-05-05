@@ -97,3 +97,13 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 | Keep learning about Git and GitHub | 2 hours | Collaboration & Tools |
 
 </details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Learn Flask framework | 2 hours | Implementation |
+| Keep learning about Git and GitHub | 1 hours | Collaboration & Tools |
+
+</details>
