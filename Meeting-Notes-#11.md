@@ -60,7 +60,7 @@ Assignees which will work on data structures should consider these features as r
 | Item | Responsible Person | Due Date | Relevant Issue |
 | - | - | - | - |
 | Creating Frontend Templates | Cahid Arda Öz, Ali Can Milani, Atilla Türkmen, Demet Yayla | 06/05/2022, 14:00 | [#147](https://github.com/bounswe/bounswe2022group7/issues/147) |
-| Backend  - Apis | Musa Şimşek, Erim Erkin Doğan, Güney İzol, Hasan Bingölbali | 06/05/2022, 14:00 | - |
+| Backend  - Apis | Musa Şimşek, Erim Erkin Doğan, Güney İzol, Hasan Bingölbali | 06/05/2022, 14:00 | [#152] |
 | Creating Models and Database | Can Atakan Uğur, Aziza Mankenova, Mehmet Emin İpekdal, Rafet Oğuz Pançuk | 06/05/2022, 14:00 | [#148](https://github.com/bounswe/bounswe2022group7/issues/148)|
 
 ## Conclusions
