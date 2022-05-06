@@ -48,9 +48,9 @@ TestLoader.discover()
 #### Options:
 ```
 -v, --verbose
--s, --start-directory <directory> 	directory to start discovery 	default: .
--p, --pattern <pattern>  		pattern to match test files   	default: test*.py
--t, --top-level-directory <directory>	top level directory of project	default: start directory
+-s, --start-directory <directory> 	directory to start discovery 	**default:** .
+-p, --pattern <pattern>  		pattern to match test files   	**default:** test*.py
+-t, --top-level-directory <directory>	top level directory of project	**default:** start directory
 ```
 
 Package name can be passed as well as path as start directory.
@@ -60,7 +60,7 @@ For a globally installed package, if there is another copy of it you call, attem
 ## Organizing Test Code
 The basic building blocks of unit testing are test cases which are represented by unittest.TestCase instances in our case. To make your own test cases you must write subclasses of TestCase.
 
-We can organize <ins>repetitive setup</ins> in test cases below a method setup() which will automatically be called before every test we run. Exception in setUp() will prevent execution of test method. Any exception from its call be considered as error, not failure.
+We can organize <ins>repetitive setup</ins> in test cases below a method setup() which will automatically be called before every test we run. Exception in **setUp()** will prevent execution of test method. Any exception from its call be considered as error, not failure.
 
 We can organize repetitive tidy up with tearDown() after test method has been run. Executed even if the method call before it ended with exception, but an error from latest-called setup() method will prevent it from executing.
 
