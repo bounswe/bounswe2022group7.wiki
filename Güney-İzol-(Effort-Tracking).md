@@ -109,7 +109,7 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 </details>
 
 <details>
-<summary><strong>Week 10</strong></summary>
+<summary><strong>Week 11</strong></summary>
 
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
