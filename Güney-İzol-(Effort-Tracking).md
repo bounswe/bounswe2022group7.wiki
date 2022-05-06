@@ -103,7 +103,8 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
-| Learn Flask framework | 2 hours | Implementation |
+| Learn Flask framework | 12 hours | Implementation |
+| Create a [sign up endpoint](https://github.com/bounswe/bounswe2022group7/issues/152#issuecomment-1119743484) using Flask | 1 hour | Implementation |
 | Keep learning about Git and GitHub | 1 hours | Collaboration & Tools |
 
 </details>
