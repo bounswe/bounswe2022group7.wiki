@@ -113,6 +113,7 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
-| Create a [sign up endpoint](https://github.com/bounswe/bounswe2022group7/issues/152#issuecomment-1119743484) using Flask | 1 hour | Implementation |
+| Learn Flask framework | 6 hours | Implementation |
+| Create signup, login, logout [endpoints](https://github.com/bounswe/bounswe2022group7/issues/152#issuecomment-1119743484) using Flask | 3 hours | Implementation |
 
 </details>
