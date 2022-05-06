@@ -4,29 +4,32 @@ Text fixture encapsulates preparations needed to perform tests and following cle
 # Unittest
 
 ## Command-Line Interface
-python -m unittest test_module1 test_module2 ---> used for testing from modules
+```
+python -m unittest test_module1 test_module2 		---> used for testing from modules
 
-python -m unittest test_module.TestClass ---> used for testing from classes
+python -m unittest test_module.TestClass 		---> used for testing from classes
 
-python -m unittest test_module.TestClass.test_method ---> used for testing from methods
+python -m unittest test_module.TestClass.test_method 	---> used for testing from methods
 
-python -m unittest tests/test_something.py ---> used for testing modules with specific paths
+python -m unittest tests/test_something.py 		---> used for testing modules with specific paths
+```
 
 ### Flags and options
 ```
-python -m unittest –h ---> gives list of command-line options
+python -m unittest –h 	---> gives list of command-line options
 
--v flag ---> higher verbosity for tests
+-v flag 		---> higher verbosity for tests
 
--b, --buffer ---> output for passed test is discarded from buffer and is normally echoed on test fail or error.
+-b, --buffer 		---> output for passed test is discarded from buffer and is normally echoed on test fail or error.
 
--c, --catch ---> single CTRL-C during rest run waits for the current unit test case to finish and then reports all the results so far.
+-c, --catch 		---> single CTRL-C during rest run waits for the current unit test case to finish and then reports all the results so far.
 
--f, --failfast ---> stops test run on first error/failure
+-f, --failfast 		---> stops test run on first error/failure
 
 -k ---> case sensitive pattern matching for given input substring of method name
 
 --locals ---> shows local variables in tracebacks
+```
 
 ## Test Discovery
 It runs the test modules or test packages importable from the top-level directory of the project.
@@ -43,26 +46,41 @@ TestLoader.discover()
 ```
 
 #### Options:
-  - -v, --verbose
-  - -s, --start-directory <directory> 		directory to start discovery 	**default:** .
-  - -p, --pattern <pattern>  		pattern to match test files   	default: test*.py
-  - -t, --top-level-directory <directory>	top level directory of project	default: start directory
+```
+-v, --verbose
+-s, --start-directory <directory> 	directory to start discovery 	default: .
+-p, --pattern <pattern>  		pattern to match test files   	default: test*.py
+-t, --top-level-directory <directory>	top level directory of project	default: start directory
+```
 
 Package name can be passed as well as path as start directory.
+
 For a globally installed package, if there is another copy of it you call, attempt to test discovery could happen from the wrong place. For this situation, test discovery will exit with a warning. As for supplying start directory as a package name rather than path, no such problem occurs and test discovery assumes it did a correct import.
-Organizing Test Code
+
+## Organizing Test Code
 The basic building blocks of unit testing are test cases which are represented by unittest.TestCase instances in our case. To make your own test cases you must write subclasses of TestCase.
-We can organize repetitive setup in test cases below a method setup() which will automatically be called before every test we run. Exception in setUp() will prevent execution of test method. Any exception from its call be considered as error, not failure.
-We can organize repetitive tidy up with tearDown() after test method has been run. Executed even if the method call before it ended with exception, but an error from latest-called setup() method will prevent it from executing. 
+
+We can organize <ins>repetitive setup</ins> in test cases below a method setup() which will automatically be called before every test we run. Exception in setUp() will prevent execution of test method. Any exception from its call be considered as error, not failure.
+
+We can organize repetitive tidy up with tearDown() after test method has been run. Executed even if the method call before it ended with exception, but an error from latest-called setup() method will prevent it from executing.
+
 Any exception from these two method calls are considered as error, not failure.
-TestSuite is for customized organization of TestCase methods in class. 
+
+TestSuite is for customized organization of TestCase methods in class.
+
+<img width="329" alt="image" src="https://user-images.githubusercontent.com/57192244/167130665-f9ce1eff-fd5b-4022-8f7a-078946522309.png">
+
  
-It is advantageous to place test code in a separate module from this above regulating module. 
-Re-using Old Test Code
+It is advantageous to place test code in a separate module from this above regulating module.
+
+## Re-using Old Test Code
 FunctionTestCase(testFunc, setUp = None, tearDown = None, description = None)
+
 PS: Not a recommended use.
-Skipping Tests and Expected Failures
-Below methods are for skipping classes and methods in different ways. The <reason> can be observed if tests are called with –v. 
+
+## Skipping Tests and Expected Failures
+Below methods are for skipping classes and methods in different ways. The <reason> can be observed if tests are called with –v.
+
 Terminology: <reason> is a string describing the reason the method/class is being skipped.
 An example orientation of method placement in code:
  
