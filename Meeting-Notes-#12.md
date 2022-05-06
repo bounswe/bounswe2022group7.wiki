@@ -31,9 +31,10 @@ Note Taker: Aziza Mankenova
 
 ## Discussions
 - Cahid Arda presented ad explained the frontend base created by the frontend team, Güney presented the backend base developments and Can Atakan presented the database base developments. 
-- The database to be used is the SQLite.
+- The database to be used is SQLite.
+- Decided to use [Swagger](https://swagger.io/) for the documentation of the API.
 - Pull requests to merge the database, backend and frontend were performed during the meeting. The final merged changes can be found in the practice_app branch.
-- The following external APIs that were suggested during the meeting :
+- The following external APIs were suggested during the meeting :
    * [Random data API](https://random-data-api.com/)
    * [Bad Words API](https://apilayer.com/marketplace/description/bad_words-api)
    * [Imgur API](https://rapidapi.com/imgur/api/imgur-9/)
@@ -53,6 +54,7 @@ Note Taker: Aziza Mankenova
    * View content on the platform (home page), search
    * Find events nearby
 - Everyone should create a new branch after implementing their features. The naming convention for the branch should be like this: "practice-app/feature/create-event"
+- Need to clarify if we can use 2 Flask applications with TA.
 
 
 
