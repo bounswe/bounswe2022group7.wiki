@@ -75,13 +75,13 @@
 - [Using Git and Github](https://github.com/bounswe/bounswe2022group7/wiki/Using-Git-and-Github)
 - [Similar Website Research](https://github.com/bounswe/bounswe2022group7/wiki/Similar-Website-Research)
 - [Annotations Research](https://github.com/bounswe/bounswe2022group7/wiki/Annotations-Research)
-- [Unittest Research](https://github.com/bounswe/bounswe2022group7/wiki/Unittest-Research)
 - **Practice App Research:**
    - [AWS Research](https://github.com/bounswe/bounswe2022group7/wiki/AWS-Research)
    - [Research on testing API using Postman](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-testing-API-using-Postman)
    - [Pull Request and Review Tools Research](https://github.com/bounswe/bounswe2022group7/wiki/Pull-Request-and-Review-Tools-Research)
    - [Research on Flask Framework](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-Flask-Framework)
    - [Docker Research](https://github.com/bounswe/bounswe2022group7/wiki/Docker-Research)
+   - [Unittest Research](https://github.com/bounswe/bounswe2022group7/wiki/Unittest-Research)
 
 ### 📑 Templates
 
