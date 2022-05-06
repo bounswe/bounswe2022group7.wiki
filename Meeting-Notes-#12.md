@@ -69,7 +69,7 @@ Note Taker: Aziza Mankenova
 | View and add comments on the discussion forum | Aziza Mankenova | Can Atakan Uğur | 10/05/2022, 20:00 | |
 | Search a word from Wikipedia | Atilla Türkmen | Demet Yayla | 10/05/2022, 20:00 | |
 | View user profile, edit profile information | | Erim Erkin Doğan | 10/05/2022, 20:00 | |
-| View and add participants of event| | Güney İzol | 10/05/2022, 20:00 | |
+| View and add participants of event| Erim Erkin Doğan | Güney İzol | 10/05/2022, 20:00 | |
 | Report copyright infringement, view copyright infringement reports, remove art item | | Hasan Bingölbali | 10/05/2022, 20:00 | |
 | Request verification, view verification requests, approve/reject verification request | |Mehmet Emin İpekdal| 10/05/2022, 20:00 | |
 | View content on the platform (home page), search| | Musa Şimşek | 10/05/2022, 20:00 | |
