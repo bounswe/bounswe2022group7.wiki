@@ -210,7 +210,7 @@ These should be implemented as functions:
 
 If an exception raises in setUpModule, it blocks running of tests in the module and tearDownModule is also not run. If the exception is a SkipTest exception, the class will be reported as having been skipped instead of as an error. If it is needed the code to run even in the case of an exception, use:
 
-**unittest.addModuleCleanup(function, /, *args, * *kwargs)**
+**unittest.addModuleCleanup(function, /, *args, **kwargs )**
 
 Add a function to be called after tearDownModule() to cleanup resources used during test. Functions will be called in reverse order (LIFO).
  
