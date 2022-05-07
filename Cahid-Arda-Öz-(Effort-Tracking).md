@@ -116,7 +116,9 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting with the team working on front end foundations for practice app | 60 minutes | Meeting | [#147](https://github.com/bounswe/bounswe2022group7/issues/147) |
 | Did research on HTML, JS and Flask. Filled the [base.html](https://github.com/bounswe/bounswe2022group7/blob/7bf6ba91067ea993e878e8f4f1aff1b49c19cbd6/practice-app/website/templates/base.html) file [as explained in the issue #147](https://github.com/bounswe/bounswe2022group7/issues/147#issuecomment-1117278509). Created the [create_event.html](https://github.com/bounswe/bounswe2022group7/blob/f0add293f42d7a565b66cbbc881f2fcc86de9138/practice-app/website/templates/create_event.html) [as explained in the issue #147](https://github.com/bounswe/bounswe2022group7/issues/147#issuecomment-1117286509) | 300 minutes | Coding | [#147](https://github.com/bounswe/bounswe2022group7/issues/147) |
+| [Team Meeting #12](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2312) | 150 minutes | Meeting | - |
 </details>
+
 
 <details>
 <summary><strong>Template</strong></summary>
