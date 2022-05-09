@@ -125,6 +125,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Add the missing files needed to run the practice application. | 30 minutes | Coding | [#157](https://github.com/bounswe/bounswe2022group7/issues/157) |
+| Started working on the event related features. Details explained in the related issue. | 60 minutes | Coding | [#158](https://github.com/bounswe/bounswe2022group7/issues/158) |
 </details>
 
 <details>
