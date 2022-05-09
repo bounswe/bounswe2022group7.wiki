@@ -63,7 +63,7 @@ Note Taker: Aziza Mankenova
 | Item | Responsible Person |Reviewer| Due Date | Relevant Issue |
 | - | - | - | - | - |
 | View, add art items | Can Atakan Uğur |  Ali Can Milani | 10/05/2022, 20:00 | |
-| View, add events| Cahid Arda Öz | Atilla Türkmen |  10/05/2022, 20:00 | |
+| View, add events| Cahid Arda Öz | Atilla Türkmen |  10/05/2022, 20:00 | [#158](https://github.com/bounswe/bounswe2022group7/issues/158) |
 | View, create discussion forum| Demet Yayla| Aziza Mankenova | 10/05/2022, 20:00 | |
 | Signup, login, logout | Güney İzol| Cahid Arda Öz | 10/05/2022, 20:00 ||
 | View and add comments on the discussion forum | Aziza Mankenova | Can Atakan Uğur | 10/05/2022, 20:00 | |
