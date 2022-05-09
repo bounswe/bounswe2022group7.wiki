@@ -119,6 +119,13 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | [Team Meeting #12](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2312) | 150 minutes | Meeting | - |
 </details>
 
+<details>
+<summary><strong>Week 12</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Add the missing files needed to run the practice application. | 30 minutes | Coding | [#157](https://github.com/bounswe/bounswe2022group7/issues/157) |
+</details>
 
 <details>
 <summary><strong>Template</strong></summary>
