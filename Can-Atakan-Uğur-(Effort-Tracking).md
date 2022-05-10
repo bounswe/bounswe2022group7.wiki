@@ -167,7 +167,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
-|Team Meeting #10 | 1 hours | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310)|
+|Team Meeting #10 | 1 hour | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310)|
 |Taking notes during the team meeting | - | Planning |I was the note taker in this meeting. It does not take extra time.|
 |Preparing meeting notes for Team Meeting #10| 40 minutes| Documentation | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310) and the [issue](https://github.com/bounswe/bounswe2022group7/issues/139) for this task. |
 |Make research on different frameworks | 40 minutes | Research | I made some individual research on Flask, Django and .NET.|
@@ -186,11 +186,16 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
-|||||
+|Make research about dockerization and document it|2.5 hours|Research & Documentation| I studied docker and prepared [Docker Research Report](https://github.com/bounswe/bounswe2022group7/wiki/Docker-Research). The relevant issue can be found on [#140](https://github.com/bounswe/bounswe2022group7/issues/140).|
+|Check the other research reports about Practice App prepared by the other members  | 45 minutes | Research | | 
+|Team Meeting #11 | 1 hour | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311)|
+|Database Foundation Team Meeting | 1.5 hour | Meeting | To create the basis for the database structure, participated in the meeting with other team members, namely Aziza Mankenova and Mehmet Emin İpekdal. The planning after the meeting can be found [here](https://github.com/bounswe/bounswe2022group7/issues/148#issuecomment-1117648768). |
+|Worked on the foundation of basis for the database structure of Practice App  | 3 hours | Practice App - Database Foundation | - Created a plan for the database foundation team in [#148](https://github.com/bounswe/bounswe2022group7/issues/148).<br/><br/> - Created the relevant [branch](https://github.com/bounswe/bounswe2022group7/tree/practice-app/database-base) in the repository.<br/><br/> - Added basic `__init.py__` & `models.py` files to the branch that I created. The progress of this job can be observed in [#149](https://github.com/bounswe/bounswe2022group7/issues/149). |
 
-**Total Time:** 
 
-**Summary:** 
+**Total Time:** 8h 45m
+
+**Summary:** Since we had decided to divide into teams for building the basic structure before we start to implement our parts, and I was in the database foundation team, I actively worked on tracking the job and added the basic files to the branch that I created. Observed the progress in the repository closely.
 
 </details>
 
