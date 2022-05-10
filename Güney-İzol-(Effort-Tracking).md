@@ -124,6 +124,6 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
 | Keep learning Flask framework | 5 hours | Implementation |
-| Change signup and login [endpoints](https://github.com/bounswe/bounswe2022group7/pull/160) from session-based authentication to token-based authentication | 3 hours | Implementation |
+| [Change](https://github.com/bounswe/bounswe2022group7/pull/160) signup and login endpoints from session-based authentication to token-based authentication | 3 hours | Implementation |
 
 </details>
