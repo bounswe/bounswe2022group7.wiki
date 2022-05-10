@@ -117,3 +117,13 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 | Create signup, login, logout [endpoints](https://github.com/bounswe/bounswe2022group7/issues/152#issuecomment-1119743484) using Flask | 3 hours | Implementation |
 
 </details>
+
+<details>
+<summary><strong>Week 12</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Keep learning Flask framework | 5 hours | Implementation |
+| Change signup and login [endpoints](https://github.com/bounswe/bounswe2022group7/pull/160) from session-based authentication to token-based authentication | 3 hours | Implementation |
+
+</details>
