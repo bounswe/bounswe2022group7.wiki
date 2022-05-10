@@ -186,16 +186,33 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
-|Make research about dockerization and document it|2.5 hours|Research & Documentation| I studied docker and prepared [Docker Research Report](https://github.com/bounswe/bounswe2022group7/wiki/Docker-Research). The relevant issue can be found on [#140](https://github.com/bounswe/bounswe2022group7/issues/140).|
-|Check the other research reports about Practice App prepared by the other members  | 45 minutes | Research | | 
+|Making research about dockerization and documenting it|2.5 hours|Research & Documentation| I studied docker and prepared [Docker Research Report](https://github.com/bounswe/bounswe2022group7/wiki/Docker-Research). The relevant issue can be found on [#140](https://github.com/bounswe/bounswe2022group7/issues/140).|
+|Checking the other research reports about Practice App prepared by the other members  | 45 minutes | Research | | 
 |Team Meeting #11 | 1 hour | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311)|
 |Database Foundation Team Meeting | 1.5 hour | Meeting | To create the basis for the database structure, participated in the meeting with other team members, namely Aziza Mankenova and Mehmet Emin İpekdal. The planning after the meeting can be found [here](https://github.com/bounswe/bounswe2022group7/issues/148#issuecomment-1117648768). |
-|Worked on the foundation of basis for the database structure of Practice App  | 3 hours | Practice App - Database Foundation | - Created a plan for the database foundation team in [#148](https://github.com/bounswe/bounswe2022group7/issues/148).<br/><br/> - Created the relevant [branch](https://github.com/bounswe/bounswe2022group7/tree/practice-app/database-base) in the repository.<br/><br/> - Added basic `__init.py__` & `models.py` files to the branch that I created. The progress of this job can be observed in [#149](https://github.com/bounswe/bounswe2022group7/issues/149). |
+|Working on the foundation of basis for the database structure of Practice App  | 3 hours | Practice App - Database Foundation | - Created a plan for the database foundation team in [#148](https://github.com/bounswe/bounswe2022group7/issues/148).<br/><br/> - Created the relevant [branch](https://github.com/bounswe/bounswe2022group7/tree/practice-app/database-base) in the repository.<br/><br/> - Added basic `__init.py__` & `models.py` files to the branch that I created. The progress of this job can be observed in [#149](https://github.com/bounswe/bounswe2022group7/issues/149). |
 
 
 **Total Time:** 8h 45m
 
 **Summary:** Since we had decided to divide into teams for building the basic structure before we start to implement our parts, and I was in the database foundation team, I actively worked on tracking the job and added the basic files to the branch that I created. Observed the progress in the repository closely.
+
+</details>
+
+
+<details>
+<summary><strong>Week 10</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+|Implementing the `ArtItem`, `ForumPost`, `PostComment`, and `EventDiscussionComment` models for the database basis | 1.5 hour |Practice App - Implementation | [Issue](https://github.com/bounswe/bounswe2022group7/issues/150) and [Commit](https://github.com/bounswe/bounswe2022group7/commit/fdd037048f3ee852155e89451709405c6b413675)|
+|Reviewing the implementations of `Event`, `Participant`, `User`, `Artist` models for the database basis | 30 minutes |Practice App - Implementation | [Issue](https://github.com/bounswe/bounswe2022group7/issues/151) and [Commit](https://github.com/bounswe/bounswe2022group7/commit/2a596f7db4be9481832adf42fdccbde0aa83a225)|
+|Team Meeting #12 | 2.5 hours | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2312) <br/><br/>  In this meeting, we merged all the fundamental structures that we prepared (front-end basis, back-end basis, and database basis). I actively monitored the pull requests and the structure in the other branches, during the meeting. We made sure that everything was correct before merging. You can check [my review](https://github.com/bounswe/bounswe2022group7/pull/154#pullrequestreview-965076756) on one of the pull requests. |
+
+**Total Time:** 4h 30m
+
+**Summary:** Started the implementation with the basics. Reviewed the works of the other team members both during the meeting and regularly through our repository. Also, participated in the planning of our future work in Meeting #12. I am able to catch up with our progressive work. 
 
 </details>
 
