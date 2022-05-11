@@ -119,5 +119,22 @@ Here you can find weekly effort reports of "Name Surname"
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 |Attended [meeting #11](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311)|60 mins|Meeting||
+</details>
+
+
+<details>
+<summary><strong>Week 11</strong></summary>
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Meeting with the team working on front end foundations for practice app|1 hour|Meeting|#147|
 |To fulfill the task I was assigned in [meeting 11](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311) we divided some frontend possible HTML cases among the frontend subteam created in meeting. I added [entry_pool.html](https://github.com/bounswe/bounswe2022group7/blob/practice-app/front-end-base/practice-app/website/templates/entry_pool.html) and [view_and_post_to_specific_entry.html](https://github.com/bounswe/bounswe2022group7/blob/practice-app/front-end-base/practice-app/website/templates/view_and_post_to_specific_entry.html). Learned html, javascript, css and flask from scratch enough to be abke to fulfill the task|16 hours|Coding and Learning|#147|
+|Attended [team meeting #12](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2312)|2 hours 30 mins|Meeting||
+</details>
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Worked on posting to forum and viewing a forum in Practice-App.|15 hours|Coding|#161|
+
 </details>
