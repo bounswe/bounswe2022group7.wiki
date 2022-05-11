@@ -103,3 +103,21 @@ Here you can find weekly effort reports of "Name Surname"
 |Attend to [Meeting #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310)|1 hour|Meeting||
 
 </details>
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Research on unit testing in Python for the task I was assigned in [Meeting Notes #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310). Documentation can be found [here](https://github.com/bounswe/bounswe2022group7/wiki/Unittest-Research)|6 hour|Research and Documentation|[#145]|
+
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended [meeting #11](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311)|60 mins|Meeting||
+|To fulfill the task I was assigned in [meeting 11](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311) we divided some frontend possible HTML cases among the frontend subteam created in meeting. I added [entry_pool.html](https://github.com/bounswe/bounswe2022group7/blob/practice-app/front-end-base/practice-app/website/templates/entry_pool.html) and [view_and_post_to_specific_entry.html](https://github.com/bounswe/bounswe2022group7/blob/practice-app/front-end-base/practice-app/website/templates/view_and_post_to_specific_entry.html). Learned html, javascript, css and flask from scratch enough to be abke to fulfill the task|16 hours|#147|
+</details>
