@@ -72,7 +72,7 @@ Note Taker: Aziza Mankenova
 | View and add participants of event| Erim Erkin Doğan | Güney İzol | 10/05/2022, 20:00 | |
 | Report copyright infringement, view copyright infringement reports, remove art item | | Hasan Bingölbali | 10/05/2022, 20:00 | |
 | Request verification, view verification requests, approve/reject verification request | Musa Şimşek |Mehmet Emin İpekdal| 10/05/2022, 20:00 | |
-| View content on the platform (home page), search| | Musa Şimşek | 10/05/2022, 20:00 | |
+| View content on the platform (home page), search| | Musa Şimşek | 10/05/2022, 20:00 | [#162](https://github.com/bounswe/bounswe2022group7/issues/162)|
 | Find events nearby | | Rafet Oğuz Pançuk | 10/05/2022, 20:00 | |
 
 
