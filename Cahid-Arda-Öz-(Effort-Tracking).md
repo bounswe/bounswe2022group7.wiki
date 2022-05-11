@@ -126,6 +126,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Add the missing files needed to run the practice application. | 30 minutes | Coding | [#157](https://github.com/bounswe/bounswe2022group7/issues/157) |
 | Started working on the event related features. Details explained in the related issue. | 280 minutes | Coding | [#158](https://github.com/bounswe/bounswe2022group7/issues/158) |
+| Reviewed token based authentication update. Did research on using Tokens | 120 minutes | Review and Research | [#160](https://github.com/bounswe/bounswe2022group7/pull/160) |
 </details>
 
 <details>
