@@ -68,13 +68,13 @@ When we are commiting to the database, unexpected errors may occur. In order to 
 
 | Item | Responsible Person |Reviewer| Due Date | Relevant Issue |
 | - | - | - | - | - |
-| Create `test` folder in the `website` directory for testing files | Cahid Arda Öz | - | 14/05/2022, 20:00 | |
 | Create a page on Wiki on Practice App API documentation and add the link to the sidebar | Erim Erkin Doğan | - | 14/05/2022, 20:00 | |
 | Styling your own HTML templates with Bootstrap | Musa Şimşek | Demet Yayla | 14/05/2022, 20:00 | |
 | Prepare the docker configuration for the project | Erim Erkin Doğan, Can Atakan, Uğur | Cahid Arda Öz | 14/05/2022, 20:00 | |
 | Deploy the app on an EC2 instance using github actions. ([For refence](https://github.com/aws-samples/build-and-deploy-docker-images-to-aws-using-ec2-image-builder)) | Cahid Arda Öz, Aziza Mankenova | Erim Erkin Doğan | 14/05/2022, 20:00 | |
 
 ## Conclusions
+- Each team member will create a `test` folder in the `website` directory and add their test files there in their own branch. Test files shall be named as `test_xxx.py`.
 - We need to make sure that we don't get an unexpected error from the database. In order to avoid unexpected errors, we should use try/catch blocks whenever we are interacting with the database. We will return a HTTP code starting with `5xx` in that case. This response will be handled in the frontend.
 - Apparently we will need to prepare requirements for the group submission. Each team member will write the requirements for the features they are handling.
 - Unclaimed features listed in [Meeting #12](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2312/) will be claimed by other team members if they are not claimed soon.
