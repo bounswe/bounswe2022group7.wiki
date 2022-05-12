@@ -1,7 +1,7 @@
 Unit tests are usually written before integration tests. They are usually written by the developer. 
 Text fixture encapsulates preparations needed to perform tests and following cleanup actions. 
 
-# UPDATE:
+# Initial information on using in local:
 - unittest is a standard module which you don't need to install if you have python installed.
 - [Here](https://www.patricksoftwareblog.com/unit-testing-a-flask-application/) is a useful link to build and run a unittest.
 
