@@ -128,6 +128,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Started working on the event related features. Details explained in the related issue. | 280 minutes | Coding | [#158](https://github.com/bounswe/bounswe2022group7/issues/158) |
 | Reviewed token based authentication update. Did research on using Tokens | 120 minutes | Review and Research | [#160](https://github.com/bounswe/bounswe2022group7/pull/160) |
 | Attending and preparing notes for [Team Meeting #13](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311) | 120 minutes | Meeting | [#164](https://github.com/bounswe/bounswe2022group7/issues/164) |
+| Started working on the home page and search feature. Details explained in the related issue. | 280 minutes | Coding | [#166](https://github.com/bounswe/bounswe2022group7/issues/166) |
 </details>
 
 <details>
