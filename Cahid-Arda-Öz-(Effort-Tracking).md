@@ -129,7 +129,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Reviewed token based authentication update. Did research on using Tokens | 120 minutes | Review and Research | [#160](https://github.com/bounswe/bounswe2022group7/pull/160) |
 | Attending and preparing notes for [Team Meeting #13](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311) | 120 minutes | Meeting | [#164](https://github.com/bounswe/bounswe2022group7/issues/164) |
 | Worked on the home page and search feature. Details explained in the related issue. | 300 minutes | Coding | [#166](https://github.com/bounswe/bounswe2022group7/issues/166) |
-| Reviewed and approved [#170](https://github.com/bounswe/bounswe2022group7/issues/170) | 20 minutes | Coding | - |
+| Reviewed and approved [#170](https://github.com/bounswe/bounswe2022group7/issues/170) | 20 minutes | Review| - |
 </details>
 
 <details>
