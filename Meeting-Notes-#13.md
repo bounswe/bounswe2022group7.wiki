@@ -70,8 +70,8 @@ When we are commiting to the database, unexpected errors may occur. In order to 
 | - | - | - | - | - |
 | Create a page on Wiki on Practice App API documentation and add the link to the sidebar | Erim Erkin Doğan | - | 14/05/2022, 20:00 | |
 | Styling your own HTML templates with Bootstrap | Musa Şimşek | Demet Yayla | 14/05/2022, 20:00 | |
-| Prepare the docker configuration for the project | Erim Erkin Doğan, Can Atakan, Uğur | Cahid Arda Öz | 14/05/2022, 20:00 | |
-| Deploy the app on an EC2 instance using github actions. ([For refence](https://github.com/aws-samples/build-and-deploy-docker-images-to-aws-using-ec2-image-builder)) | Cahid Arda Öz, Aziza Mankenova | Erim Erkin Doğan | 14/05/2022, 20:00 | |
+| Prepare the docker configuration for the project | Erim Erkin Doğan, Can Atakan, Uğur | Cahid Arda Öz | 14/05/2022, 20:00 | [#170](https://github.com/bounswe/bounswe2022group7/issues/170) |
+| Deploy the app on an EC2 instance using github actions. ([For refence](https://github.com/aws-samples/build-and-deploy-docker-images-to-aws-using-ec2-image-builder)) | Cahid Arda Öz, Aziza Mankenova | Erim Erkin Doğan | 14/05/2022, 20:00 | [#171](https://github.com/bounswe/bounswe2022group7/issues/171) |
 
 ## Conclusions
 - Each team member will create a `test` folder in the `website` directory and add their test files there in their own branch. Test files shall be named as `test_xxx.py`.
