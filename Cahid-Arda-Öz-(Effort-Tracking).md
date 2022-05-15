@@ -131,6 +131,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Worked on the home page and search feature. Details explained in the related issue. | 300 minutes | Coding | [#166](https://github.com/bounswe/bounswe2022group7/issues/166) |
 | Reviewed and approved [#170](https://github.com/bounswe/bounswe2022group7/issues/170) | 20 minutes | Review | - |
 | Created a Free-Tier AWS account. Created an EC2 instance. Configured access to the EC2. Deployed the app on EC2. | 200 minutes | Deployment | [#171](https://github.com/bounswe/bounswe2022group7/issues/171) |
+| Started writing the personal deliverable. | 240 minutes | Report | - |
 </details>
 
 <details>
