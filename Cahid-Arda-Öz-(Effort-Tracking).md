@@ -127,11 +127,13 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Add the missing files needed to run the practice application. | 30 minutes | Coding | [#157](https://github.com/bounswe/bounswe2022group7/issues/157) |
 | Worked on event related features. Details explained in the related issue. | 540 minutes | Coding | [#158](https://github.com/bounswe/bounswe2022group7/issues/158) |
 | Reviewed token based authentication update. Did research on using Tokens | 120 minutes | Review and Research | [#160](https://github.com/bounswe/bounswe2022group7/pull/160) |
-| Attending and preparing notes for [Team Meeting #13](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311) | 120 minutes | Meeting | [#164](https://github.com/bounswe/bounswe2022group7/issues/164) |
+| Attending and preparing notes for [Team Meeting #13](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2313) | 120 minutes | Meeting | [#164](https://github.com/bounswe/bounswe2022group7/issues/164) |
 | Worked on the home page and search feature. Details explained in the related issue. | 300 minutes | Coding | [#166](https://github.com/bounswe/bounswe2022group7/issues/166) |
 | Reviewed and approved [#170](https://github.com/bounswe/bounswe2022group7/issues/170) | 20 minutes | Review | - |
 | Created a Free-Tier AWS account. Created an EC2 instance. Configured access to the EC2. Deployed the app on EC2. | 200 minutes | Deployment | [#171](https://github.com/bounswe/bounswe2022group7/issues/171) |
 | Started writing the personal deliverable. | 240 minutes | Report | - |
+| Attending and preparing notes for [Team Meeting #14](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2314) | 60 minutes | Meeting |  |
+| Designed and implemented the Token System for Frontend | 180 minutes | Implementation | [#179](https://github.com/bounswe/bounswe2022group7/pull/179) |
 </details>
 
 <details>
