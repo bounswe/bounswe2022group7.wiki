@@ -17,24 +17,21 @@ Description
 
 - <h4>Request Header</h4>
    
-   ``` 
+   ```HTTP Header
    HEADER INFO
    ```
 - <h4>Request Parameters:</h4> 
 
-   ```
-   PARAMETERS/
-   ```
+  - **PARAMETER**
+    - **Description:** Sample desc.
+    - **Type:** Type of Parameter
+
 - <h4>Request Body:</h4>
 
    - **Type:** JSON/FormData/Argument
-
-
-
-
-  ```JSON
-  Request BODY
-  ```
+    ```JSON
+    Request BODY
+    ```
 
 ***
 <h3> Response </h3>
@@ -48,6 +45,8 @@ Description
        Response Header
      ```
    - **Response Body**:
+     - **Type**: JSON, etc.
+
      ```JSON
      Response Body
      ```
@@ -58,6 +57,7 @@ Description
        Response Header
      ```
    - **Response Body**:
+     - **Type**: JSON, etc.
      ```JSON
      Response Body
      ```
