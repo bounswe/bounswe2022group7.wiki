@@ -70,7 +70,7 @@ Description
 
 The user can create, edit, view and participate in events. This category handles these features.
 
-<details><summary><h2>View Participants For a event</h2></summary>
+<details><summary><h2>View Participants</h2></summary>
 
 With an event_id given as a query parameter, this endpoint lists all participants for the event with given "event_id"
 
@@ -124,7 +124,7 @@ With an event_id given as a query parameter, this endpoint lists all participant
 
 Adds participant(s) to the event with given ID.
 
-- **Endpoint address**: `/api/participants/add`
+- **Endpoint address**: `/api/participants`
 - **Authorization:** Required
 
 ***
@@ -189,14 +189,14 @@ Adds participant(s) to the event with given ID.
 
 Removes participant(s) from the event with given ID.
 
-- **Endpoint address**: `/api/participants/remove`
+- **Endpoint address**: `/api/participants`
 - **Authorization:** Required
 
 ***
 
 <h3> Request </h3>
 
-- **Request Type:** POST
+- **Request Type:** DELETE
 - <h4>Request Header</h4>
 
    - **TOKEN_STRING**: Auth token returned after login
