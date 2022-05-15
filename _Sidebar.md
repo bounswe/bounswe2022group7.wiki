@@ -47,6 +47,16 @@
 - [Musa Şimşek](https://github.com/bounswe/bounswe2022group7/wiki/Musa-%C5%9Eim%C5%9Fek-(Effort-Tracking))
 - [Rafet Oğuz Pançuk](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk-(Effort-Tracking))
 
+### 🛠 Practice App
+- [API Documentation](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-API-Documentation)
+- **Research:**
+   - [AWS Research](https://github.com/bounswe/bounswe2022group7/wiki/AWS-Research)
+   - [Research on testing API using Postman](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-testing-API-using-Postman)
+   - [Pull Request and Review Tools Research](https://github.com/bounswe/bounswe2022group7/wiki/Pull-Request-and-Review-Tools-Research)
+   - [Research on Flask Framework](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-Flask-Framework)
+   - [Docker Research](https://github.com/bounswe/bounswe2022group7/wiki/Docker-Research)
+   - [Unittest Research](https://github.com/bounswe/bounswe2022group7/wiki/Unittest-Research)
+
 ### 👥 User Scenarios & Mockups
 - [Scenario 1: Creating Events](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-1:-Creating-Events)
 - [Scenario 2: Semantic Search and Discussion](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-2)
@@ -77,13 +87,7 @@
 - [Using Git and Github](https://github.com/bounswe/bounswe2022group7/wiki/Using-Git-and-Github)
 - [Similar Website Research](https://github.com/bounswe/bounswe2022group7/wiki/Similar-Website-Research)
 - [Annotations Research](https://github.com/bounswe/bounswe2022group7/wiki/Annotations-Research)
-- **Practice App Research:**
-   - [AWS Research](https://github.com/bounswe/bounswe2022group7/wiki/AWS-Research)
-   - [Research on testing API using Postman](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-testing-API-using-Postman)
-   - [Pull Request and Review Tools Research](https://github.com/bounswe/bounswe2022group7/wiki/Pull-Request-and-Review-Tools-Research)
-   - [Research on Flask Framework](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-Flask-Framework)
-   - [Docker Research](https://github.com/bounswe/bounswe2022group7/wiki/Docker-Research)
-   - [Unittest Research](https://github.com/bounswe/bounswe2022group7/wiki/Unittest-Research)
+
 
 ### 📑 Templates
 
