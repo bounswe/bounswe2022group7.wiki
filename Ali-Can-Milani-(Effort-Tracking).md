@@ -111,5 +111,7 @@ Here you can find weekly effort reports of Ali Can Milani
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting of the Group | 1 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2314) |
+| Reseaching an external API to use in copyright infringement reports| 1 hour | Research| [#180](https://github.com/bounswe/bounswe2022group7/issues/180#issuecomment-1127536078), [Image Similarity API](https://deepai.org/machine-learning-model/image-similarity#:~:text=Image%20Similarity%20compares%20two%20images,of%20'0'%20being%20identical.)|
+
 
 </details>
