@@ -70,7 +70,7 @@ Note Taker: Aziza Mankenova
 | Search a word from Wikipedia | Atilla Türkmen | Demet Yayla | 10/05/2022, 20:00 |[#175](https://github.com/bounswe/bounswe2022group7/issues/175) |
 | View user profile, edit profile information | Atilla Türkmen | Erim Erkin Doğan | 10/05/2022, 20:00 |[#172](https://github.com/bounswe/bounswe2022group7/issues/172) |
 | View and add participants of event| Erim Erkin Doğan | Güney İzol | 10/05/2022, 20:00 | [#165](https://github.com/bounswe/bounswe2022group7/issues/165) |
-| Report copyright infringement, view copyright infringement reports, remove art item | Ali Can Milani| Hasan Bingölbali | 10/05/2022, 20:00 | |
+| Report copyright infringement, view copyright infringement reports, remove art item | Ali Can Milani| Hasan Bingölbali | 10/05/2022, 20:00 | [#180](https://github.com/bounswe/bounswe2022group7/issues/180) |
 | Request verification, view verification requests, approve/reject verification request | Musa Şimşek |Mehmet Emin İpekdal| 10/05/2022, 20:00 | [#162](https://github.com/bounswe/bounswe2022group7/issues/162) |
 | View content on the platform (home page), search| Cahid Arda Öz | Musa Şimşek | 10/05/2022, 20:00 | |
 | Find events nearby | | Rafet Oğuz Pançuk | 10/05/2022, 20:00 | |
