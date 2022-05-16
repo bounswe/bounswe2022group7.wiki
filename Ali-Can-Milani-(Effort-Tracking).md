@@ -85,5 +85,31 @@ Here you can find weekly effort reports of Ali Can Milani
 | Research on Pull Request and Review Tools | 1 hour | Research |  [#144](https://github.com/bounswe/bounswe2022group7/issues/144) |
 | Reading the research team members made | 1 hour | Review | |
 
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| SpringBreak | | | |
+
+</details>
+
+<details>
+<summary><strong>Week 11</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Catching up the developments in springbreak | 4 hour | Review | |
+
+</details>
+
+<details>
+<summary><strong>Week 12</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Meeting of the Group | 1 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2314) |
 
 </details>
