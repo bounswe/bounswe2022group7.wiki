@@ -250,5 +250,209 @@ Removes participant(s) from the event with given ID.
         ```
 
 </details>
+
+<details><summary><h2>Create Event</h2></summary>
+
+Create a new physical event on the platform as an artist.
+
+- **Endpoint address**: `/api/event`
+- **Authorization:** Required
+
+***
+
+<h3> Request </h3>
+
+- **Request Type:** POST
+
+- <h4>Request Header</h4>
+
+   - **TOKEN_STRING**: Auth token returned after login/signup
+     ```HTTP Header
+     Authorization: Bearer TOKEN_STRING
+     ```
+
+- <h4>Request Body:</h4>
+
+   - **Description:** A JSON file that contains the information required to create the event
+   - **Type:** JSON
+
+     ```JSON
+     {
+         "title": "Bismarck Day",
+         "description": "Day where we celebrate Bismarck",
+         "poster_link": "https://upload.wikimedia.org/wikipedia/commons/9/92/Bundesarchiv_Bild_146-2005-0057%2C_Otto_von_Bismarck_%28cropped%29.jpg",
+         "date": "2022-04-01",
+         "city": "Berlin"
+     }
+     ```
+
+***
+<h3> Response </h3>
+
+<h4> Response Status </h4>
+
+- '201' (CREATED):
+
+   - **Response Body**: A JSON that contains the id of the new event is returned
+     - **Type**: JSON
+
+     ```JSON
+     {
+         "id":2
+     }
+     ```
+
+- '400' (BAD REQUEST):
+
+   - **Response Body**: If the "date" value in the request JSON is not in the correct format, an error is returned. 
+     - **Type**: JSON
+
+     ```JSON
+     {
+         "error": "Date you have entered is not valid. Format is \"%Y-%m-%d\". You entered \"<DATE>\"."
+     }
+     ```
+
+- '400' (BAD REQUEST):
+
+   - **Response Body**: If the request doesn't contain all of the necessary fields, an error is returned.
+     - **Type**: JSON
+
+     ```JSON
+     {
+         "error": "You have not provided some of the required fields. You are missing: <MISSING FIELDS>"
+     }
+     ```
+
+- '409' (CONFLICT):
+
+   - **Response Body**: If the event title in the request body already exists on the platform, an error is returned.
+     - **Type**: JSON
+
+     ```JSON
+     {
+         "error": "Please enter a title that doesn't exist in the platform."
+     }
+     ```
+
 </details>
 
+<details><summary><h2>View Event</h2></summary>
+
+Get the data of an event on the platform. Contains an external API reference.
+
+- **Endpoint address**: `/api/search/<event_id>`
+- **Authorization:** Not-required
+
+***
+
+<h3> Request </h3>
+
+- **Request Type:** GET
+
+***
+<h3> Response </h3>
+
+<h4> Response Status </h4>
+
+- '200' (SUCCESS):
+
+   - **Response Body**:
+     - **Type**: JSON
+
+     ```JSON
+     {
+         "artist_id":3,
+         "artist_name":"Otto von Bismarck",
+         "city":"Berlin",
+         "date":"Fri, 01 Apr 2022 00:00:00 GMT",
+         "description":"Day where we celebrate Bismarck",
+         "id":2,
+         "poster_link":"https://upload.wikimedia.org/wikipedia/commons/9/92/ Bundesarchiv_Bild_146-2005-0057%2C_Otto_von_Bismarck_%28cropped%29.jpg",
+         "title":"Bismarck Day",
+         "weather":{
+             "temp":"13.17 C",
+             "weather":"Rain"
+         }
+     }
+     ```
+
+- '404' (NOT FOUND):
+
+   - **Response Body**:
+     - **Type**: JSON
+
+     ```JSON
+     {
+         "error": "There are no events with the id <EVENT_ID>."
+     }
+     ```
+
+</details>
+
+</details>
+
+<details>
+<summary><h1>Home & Search</h1></summary>
+
+The user can view content on the platform. User can use a keyword to filter the content on the platform. This category handles these features.
+
+<details><summary><h2>View Content</h2></summary>
+
+Description
+
+- **Endpoint address**: `/api/search`
+- **Authorization:** Not-required
+
+***
+
+<h3> Request </h3>
+
+- **Request Type:** GET
+
+
+- <h4>Request Parameters:</h4> 
+
+  - **query**
+    - **Description:** Optional. Used as a keyword when filtering the content if provided
+    - **Type:** string
+
+***
+<h3> Response </h3>
+
+<h4> Response Status </h4>
+
+- '200' (SUCCESS):
+
+   - **Response Body**:
+     - **Type**: JSON
+
+     ```JSON
+     {
+        "art_items":[
+        ],
+        "events":[
+            {
+                "artist_id":3,
+                "city":"Berlin",
+                "date":"Fri, 01 Apr 2022 00:00:00 GMT",
+                "description":"Day where we celebrate Bismarck",
+                "id":2,
+                "poster_link":"https://upload.wikimedia.org/wikipedia/commons/9/92/ Bundesarchiv_Bild_146-2005-0057%2C_Otto_von_Bismarck_%28cropped%29.jpg",
+                "title":"Bismarck Day"
+            },
+            {
+                "artist_id":2,
+                "city":"Istanbul",
+                "date":"Fri, 29 Jul 2022 00:00:00 GMT",
+                "description":"Day where we celebrate Aivazovsky",
+                "id":1,
+                "poster_link":"https://upload.wikimedia.org/wikipedia/commons/c/c6/Aivazovsky_-_Self-portrait_1874. jpg",
+                "title":"Aivazovsky Day"
+            }
+        ]
+     }
+     ```
+
+</details>
+</details>
