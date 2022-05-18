@@ -1,12 +1,12 @@
 
 ## Meeting Information
 ```
-Date:
-Time: 
-Online/Offline:
-Location:
-Duration:
-Note Taker:
+Date: 18/05/2022
+Time: 19.15
+Online/Offline: Online
+Location: Zoom
+Duration: 80 minutes
+Note Taker: Demet Yayla
 ```
 
 ## Attendees
