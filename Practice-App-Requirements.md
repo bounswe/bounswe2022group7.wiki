@@ -18,7 +18,11 @@ VIEW, CREATE, PARTICIPATE
 * 1.1.4.4. The art item shall include a name, a description, and an image.
 
 ### 1.1.5. Discussions
-COMMENTS, POSTS
+* 1.1.5.1 Users shall be able to open Forum Get page to view all posts that has been sent.
+* 1.1.5.2 Users shall be able to open Forum Post page.
+    * 1.1.5.2.1 Logged-in user can send post to be seen in Forum page
+    * 1.1.5.2.2 Non-logged-in user gets redirected to error page when attempting to post to forum.
+
 
 ### 1.1.6. Admin & Copyright Reports & Verification
 COPYRIGHT INFRINGEMENT REPORTS
@@ -40,7 +44,10 @@ VIEW, CREATE, PARTICIPATE
 * 1.2.4.3. System shall be able to create a new art item object in the platform via the Art Item creation page.
 
 ### 1.2.5. Discussions
-COMMENTS, POSTS
+* System shall enable user to view all the forum posts existing in database.
+* System shall not give permission to non-logged-in users to add new post to the database.
+* System shall enable logged-in users to add a new post to the database.
+* System shall censor the main body of the posts being sent for bad words.
 
 ### 1.2.6. Admin Panel
 COPYRIGHT INFRINGEMENT REPORTS, VERIFICATION REQUESTS
