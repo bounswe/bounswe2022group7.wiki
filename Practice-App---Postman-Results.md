@@ -38,3 +38,27 @@ Image 2
 <img width="1354" alt="Screen Shot 2022-05-18 at 16 22 12" src="https://user-images.githubusercontent.com/56476673/169057933-60890348-cd65-4de5-9cdc-dd6502086736.png">
 
 </details>
+
+<details>
+<summary><strong>Create Event (Cahid Arda Öz)</strong></summary>
+
+![image](https://user-images.githubusercontent.com/57228345/169150914-5feff59d-e7a6-4c65-8ce5-327f0d1f460b.png)
+
+
+</details>
+
+<details>
+<summary><strong>View Event (Cahid Arda Öz)</strong></summary>
+
+![image](https://user-images.githubusercontent.com/57228345/169151249-4076c362-3381-4f85-b70e-2dadb481cb1b.png)
+
+
+</details>
+
+<details>
+<summary><strong>Home (Cahid Arda Öz)</strong></summary>
+
+![image](https://user-images.githubusercontent.com/57228345/169150947-828e6203-008a-4e55-afaf-4328d0d72ea0.png)
+
+
+</details>
