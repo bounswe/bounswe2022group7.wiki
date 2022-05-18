@@ -47,11 +47,15 @@ VIEW, CREATE, PARTICIPATE
 * 1.2.4.2. System shall be able to find and show the dominant color in an Art Item.
 * 1.2.4.3. System shall be able to create a new art item object in the platform via the Art Item creation page.
 
-### 1.2.5. Discussions
-* System shall enable user to view all the forum posts existing in database.
-* System shall not give permission to non-logged-in users to add new post to the database.
-* System shall enable logged-in users to add a new post to the database.
-* System shall censor the main body of the posts being sent for bad words.
+### 1.2.5. Discussion Forums
+* 1.2.5.1 System shall enable user to view all the forum posts existing in database.
+* 1.2.5.2 System shall not give permission to non-logged-in users to add new post to the database.
+* 1.2.5.3 System shall enable logged-in users to add a new post to the database.
+* 1.2.5.4 System shall censor the main body of the posts being sent for bad words.
+* 1.2.5.5 System shall be able to showcase the information about each of the discussion posts with the comments on a separate page
+* 1.2.5.6 System shall not give permission to non-logged-in users to add new comments under the discussion posts.
+* 1.2.5.7 System shall enable logged-in users to add a new comment under the discussion posts.
+* 1.2.5.7 System shall enable provide the translation of each comment into Turkish.
 
 ### 1.2.6. Admin Panel
 COPYRIGHT INFRINGEMENT REPORTS, VERIFICATION REQUESTS
