@@ -1,0 +1,54 @@
+# 1. Functional Requirements
+
+## 1.1. User Requirements
+
+### 1.1.1. Account Functions
+SIGN UP, SIGN IN, VERIFICATION
+
+### 1.1.2. User Types
+ARTIST, REGISTERED USER, GUEST
+
+### 1.1.3. Events
+VIEW, CREATE, PARTICIPATE
+
+### 1.1.4. Art Items
+* 1.1.4.1. Users shall be able to view an art item in the platform.
+* 1.1.4.2. Users shall be able to view dominant colors in an art item.
+* 1.1.4.3. Artists shall be able to create an art item in the platform.
+* 1.1.4.4. The art item shall include a name, a description, and an image.
+
+### 1.1.5. Discussions
+COMMENTS, POSTS
+
+### 1.1.6. Admin & Copyright Reports & Verification
+COPYRIGHT INFRINGEMENT REPORTS
+
+## 1.2. System Requirements
+
+### 1.2.1. Account Functions
+SIGN UP, SIGN IN, VERIFICATION
+
+### 1.2.2. User Types
+ARTIST, REGISTERED USER, GUEST
+
+### 1.2.3. Events
+VIEW, CREATE, PARTICIPATE
+
+### 1.2.4. Art Items
+* 1.2.4.1. System shall be able to showcase an art item in its Art Item page.
+* 1.2.4.2. System shall be able to find and show the dominant color in an Art Item.
+* 1.2.4.3. System shall be able to create a new art item object in the platform via the Art Item creation page.
+
+### 1.2.5. Discussions
+COMMENTS, POSTS
+
+### 1.2.6. Admin Panel
+COPYRIGHT INFRINGEMENT REPORTS, VERIFICATION REQUESTS
+
+# 2\. Non-Functional Requirements
+## 2.1. Security
+* 2.1.1. The passwords of users shall be encrypted in the database
+
+## 2.2. Accessibility
+* 2.2.1. Platform shall support English language.
+* 2.2.2 Platform shall be accessible via modern web browsers (Chrome, Opera, Safari, Firefox, Edge)
