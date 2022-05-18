@@ -44,7 +44,6 @@ Note Taker: Demet Yayla
 |Creating a wiki page for collecting Postman outputs. |Cahid Arda Öz| | | |
 |Creating a ReadMe file on how to run our program. |Cahid Arda Öz| | | |
 | Creating a document for Swagger output collection.|Erim Erkin Doğan | | | |
-
 |Finish design documentations and reports. |Everyone|||
 |Finishing the work on branches and merging them to practice_api branch (BEWARE if you have any erors in your tests don't merge them it will give errors with CICD)|Everyone|||
 |Tool evaluation|Assignees matched below|||
