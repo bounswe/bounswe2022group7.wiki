@@ -9,7 +9,9 @@ SIGN UP, SIGN IN, VERIFICATION
 ARTIST, REGISTERED USER, GUEST
 
 ### 1.1.3. Events
-VIEW, CREATE, PARTICIPATE
+1.1.3.1. Users shall be able to view the events on the website
+1.1.3.2. Users shall be able to view the weather forecast for the location of the event
+1.1.3.3. Users shall be able to create events
 
 ### 1.1.4. Art Items
 * 1.1.4.1. Users shall be able to view an art item in the platform.
@@ -25,8 +27,10 @@ VIEW, CREATE, PARTICIPATE
 * 1.1.5.3 Users shall be able to view a discussion post's details, such as title, description, image, creator, date, and the comments below it.
 * 1.1.5.4 Logged-in users shall be able to add new comments to the discussion post, providing the body of the comment and a link to the content URI.
 
+### 1.1.6 Home
 
-
+1.1.6.1. Users shall be able to view the content on the platform (art items, events).
+1.1.6.2. Users shall be able to search for content on the platform.
 
 ### 1.1.6. Admin & Copyright Reports & Verification
 COPYRIGHT INFRINGEMENT REPORTS
