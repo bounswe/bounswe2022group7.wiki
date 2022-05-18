@@ -58,6 +58,7 @@
    - [Research on Flask Framework](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-Flask-Framework)
    - [Docker Research](https://github.com/bounswe/bounswe2022group7/wiki/Docker-Research)
    - [Unittest Research](https://github.com/bounswe/bounswe2022group7/wiki/Unittest-Research)
+- [Practice App - Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Project-Plan)
 
 ### 👥 User Scenarios & Mockups
 - [Scenario 1: Creating Events](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-1:-Creating-Events)
