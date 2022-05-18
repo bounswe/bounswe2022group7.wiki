@@ -50,6 +50,7 @@
 - [Rafet Oğuz Pançuk](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk-(Effort-Tracking))
 
 ### 🛠 Practice App
+- [Practice App Requirements](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Requirements)
 - [API Documentation](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-API-Documentation)
 - [Practice App - Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Project-Plan)
 - **Research:**
