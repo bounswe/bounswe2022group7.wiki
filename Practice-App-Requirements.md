@@ -17,11 +17,15 @@ VIEW, CREATE, PARTICIPATE
 * 1.1.4.3. Artists shall be able to create an art item in the platform.
 * 1.1.4.4. The art item shall include a name, a description, and an image.
 
-### 1.1.5. Discussions
+### 1.1.5. Discussion Forums
 * 1.1.5.1 Users shall be able to open Forum Get page to view all posts that has been sent.
 * 1.1.5.2 Users shall be able to open Forum Post page.
     * 1.1.5.2.1 Logged-in user can send post to be seen in Forum page
     * 1.1.5.2.2 Non-logged-in user gets redirected to error page when attempting to post to forum.
+* 1.1.5.3 Users shall be able to view a discussion post's details, such as title, description, image, creator, date, and the comments below it.
+* 1.1.5.4 Logged-in users shall be able to add new comments to the discussion post, providing the body of the comment and a link to the content URI.
+
+
 
 
 ### 1.1.6. Admin & Copyright Reports & Verification
