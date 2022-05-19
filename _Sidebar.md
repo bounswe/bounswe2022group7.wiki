@@ -58,6 +58,7 @@
 </details>
 
 ### 🛠 Practice App
+
 - [Practice App - Requirements](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Requirements)
 - [Practice App - Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Use-Case-Diagram)
 - [Practice App - UML Class Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-UML-Class-Diagram)
