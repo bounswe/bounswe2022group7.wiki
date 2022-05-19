@@ -119,6 +119,6 @@ Here you can find weekly effort reports of Ali Can Milani
 | Meeting of the Group | 1 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2315) |
 | Working on the Copyright Infringement Requirements | 25 minutes | Design | [Requirements Page](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Requirements) |
 | Preparing Swagger documentation for Copyright Reports | 1 hour | Documentation | [#210](https://github.com/bounswe/bounswe2022group7/issues/210) |
-| Testing endpoints using Postman | 1 hour | Testing | [#211]( https://github.com/bounswe/bounswe2022group7/issues/211) |
+| Testing endpoints using Postman | 1 hour | Testing | [#211]( https://github.com/bounswe/bounswe2022group7/issues/211), [Postman Results Page](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Postman-Results) |
 | Unit testing for Copyright Report endpoints | 2.5 hour | Testing | [#212](https://github.com/bounswe/bounswe2022group7/issues/212) |
 </details>
