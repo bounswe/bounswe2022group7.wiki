@@ -456,3 +456,25 @@ Description
 
 </details>
 </details>
+
+<details>
+<summary><h1>Copyright Infringement Report</h1></summary>
+
+<details>
+<summary><h2>Create Copyright Report</h2></summary>
+Documentation for reporting a copyright infringement:
+<img width="1250" src="https://user-images.githubusercontent.com/47609112/169283064-6899bbc5-d981-4bad-8b86-914a510fd48e.png">
+</details>
+
+<details>
+<summary><h2>View Copyright Report</h2></summary>
+ Documentation for viewing the reports:
+<img width="1250" src="https://user-images.githubusercontent.com/47609112/169283203-c3d6884a-cdf9-4b0f-a5f5-1e49c5d97123.png">
+</details>
+
+<details>
+<summary><h2>Remove Reported Art Item</h2></summary>
+Documentation for deleting the reported art item:
+<img width="1250" src="https://user-images.githubusercontent.com/47609112/169289524-7200e63f-288f-486f-b68f-5d74ebfb4111.png">
+</details>
+</details>
