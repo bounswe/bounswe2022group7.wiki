@@ -3,7 +3,8 @@
 ## 1.1. User Requirements
 
 ### 1.1.1. Account Functions
-SIGN UP, SIGN IN, VERIFICATION
+* 1.1.1.1 A visitor shall be able to sign up by providing email, password, first name, last name and whether an artist account is desired or not.
+* 1.1.1.2 A user shall be able to log in by providing email and password.
 
 ### 1.1.2. User Types
 ARTIST, REGISTERED USER, GUEST
@@ -39,10 +40,13 @@ ARTIST, REGISTERED USER, GUEST
 
 ### 1.1.8. Verification
 
+### 1.1.9 Art Galleries
+* 1.1.9.1 Users shall be able to view a list of 5 available art galleries worldwide.
+
 ## 1.2. System Requirements
 
 ### 1.2.1. Account Functions
-SIGN UP, SIGN IN, VERIFICATION
+* 1.2.1.1 System shall return an access token following a successful sign up or login event.
 
 ### 1.2.2. User Types
 ARTIST, REGISTERED USER, GUEST
@@ -68,6 +72,8 @@ VIEW, CREATE, PARTICIPATE
 ### 1.2.6. Admin Panel
 COPYRIGHT INFRINGEMENT REPORTS, VERIFICATION REQUESTS
 
+### 1.2.9 Art Galleries
+* 1.2.9.1 System shall return a list of 5 available art galleries worldwide to a user when demanded.
 # 2\. Non-Functional Requirements
 ## 2.1. Security
 * 2.1.1. The passwords of users shall be encrypted in the database
