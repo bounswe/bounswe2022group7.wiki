@@ -141,3 +141,17 @@ Image 2
 ![image](https://user-images.githubusercontent.com/57228345/169150947-828e6203-008a-4e55-afaf-4328d0d72ea0.png)
 
 </details>
+
+<details>
+<summary><strong>Wikipedia Search (Atilla Türkmen)</strong></summary>
+
+![168970877-7b6e266a-44db-4d9e-bd91-9688beeff538](https://user-images.githubusercontent.com/59166549/169363365-be478a07-3933-4767-8950-257b2cbc506c.png)
+
+</details>
+
+<details>
+<summary><strong>View Profile (Atilla Türkmen)</strong></summary>
+
+![168999213-3b0952e3-370e-4e22-ba8a-53ffee3eb291](https://user-images.githubusercontent.com/59166549/169363650-0e7dae0d-36fa-4f5d-9c8e-aa560d7527d6.png)
+
+</details>
