@@ -32,8 +32,10 @@ ARTIST, REGISTERED USER, GUEST
 1.1.6.1. Users shall be able to view the content on the platform (art items, events).
 1.1.6.2. Users shall be able to search for content on the platform.
 
-### 1.1.6. Admin & Copyright Reports & Verification
-COPYRIGHT INFRINGEMENT REPORTS
+### 1.1.7. Admin & Copyright Reports & Verification
+1.1.7.1. Users shall be able to report copyright infringement
+1.1.7.2. Users shall be able to view copyright infringement reports
+1.1.7.3. Users shall be able to remove an reported art item
 
 ## 1.2. System Requirements
 
