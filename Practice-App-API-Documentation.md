@@ -478,3 +478,22 @@ Documentation for deleting the reported art item:
 <img width="1250" src="https://user-images.githubusercontent.com/47609112/169289524-7200e63f-288f-486f-b68f-5d74ebfb4111.png">
 </details>
 </details>
+
+<details>
+<summary><h1>Discussion Forum Post Comments</h1></summary>
+
+<details>
+<summary><h2>Create Post Comments</h2></summary>
+Documentation for creating a post comment:
+<img width="1250" src="https://user-images.githubusercontent.com/60221908/169420297-6bd6a956-4818-499c-9e20-9e13bd96e44f.png">
+
+</details>
+
+<details>
+<summary><h2>View Discussion Forum Post with Comments</h2></summary>
+ Documentation for viewing the discussion forum post with comments:
+<img width="1250" src="https://user-images.githubusercontent.com/60221908/169420354-b7280c54-1676-46d0-85a3-ec085f304748.png">
+
+</details>
+
+</details>
