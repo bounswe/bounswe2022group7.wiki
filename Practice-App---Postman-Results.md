@@ -155,3 +155,33 @@ Image 2
 ![168999213-3b0952e3-370e-4e22-ba8a-53ffee3eb291](https://user-images.githubusercontent.com/59166549/169363650-0e7dae0d-36fa-4f5d-9c8e-aa560d7527d6.png)
 
 </details>
+
+<details>
+<summary><strong>Create Comment under the Discussion Forum Post(Aziza Mankenova)</strong></summary>
+
+### `POST` requests to `/api/forum_comment_post`
+
+* Success, status code: 201
+![image](https://user-images.githubusercontent.com/60221908/169414013-3b8d0973-a52b-4ac7-ab98-e8af8175a392.png)
+
+* Error, status code: 400
+![image](https://user-images.githubusercontent.com/60221908/169414029-6a846be0-677b-4e16-9d49-99b79f03efc5.png)
+
+* Error, status code: 401 (unauthorized)
+![image](https://user-images.githubusercontent.com/60221908/169414054-1ed51733-52b6-4d85-ac81-706cc80c2320.png)
+
+</details>
+
+<details>
+<summary><strong>View Forum Post with (Aziza Mankenova)</strong></summary>
+
+### `GET` requests to `/api/get_discussion_post/<post_id>`
+
+* Success, status code: 200
+![image](https://user-images.githubusercontent.com/60221908/169414534-1ea5998b-29e4-45f8-803f-95d6c5509232.png)
+![image](https://user-images.githubusercontent.com/60221908/169414549-1882122a-1a32-4336-a708-b9db636edbd0.png)
+
+* Error, status code: 404
+![image](https://user-images.githubusercontent.com/60221908/169414570-853787cc-b732-45d6-9f93-9abb539460dd.png)
+
+</details>
