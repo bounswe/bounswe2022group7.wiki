@@ -5,6 +5,7 @@
 ### 1.1.1. Account Functions
 * 1.1.1.1 A visitor shall be able to sign up by providing email, password, first name, last name and whether an artist account is desired or not.
 * 1.1.1.2 A user shall be able to log in by providing email and password.
+* 1.1.1.3 A user shall be able to see their account which includes first name, last name, email and verified status.
 
 ### 1.1.2. User Types
 ARTIST, REGISTERED USER, GUEST
@@ -47,6 +48,9 @@ ARTIST, REGISTERED USER, GUEST
 
 ### 1.1.9 Art Galleries
 * 1.1.9.1 Users shall be able to view a list of 5 available art galleries worldwide.
+
+### 1.1.10 Wikipedia Search
+* 1.1.10.1 Users shall be able to search definition of a word from wikipedia.
 
 ## 1.2. System Requirements
 
