@@ -7,8 +7,10 @@
 * 1.1.1.2 A user shall be able to log in by providing email and password.
 * 1.1.1.3 A user shall be able to see their account information which includes first name, last name, email and verified status.
 
-### 1.1.2. User Types
-ARTIST, REGISTERED USER, GUEST
+
+### 1.1.2 Wikipedia Search
+* 1.1.2.1 Users shall be able to search the definition of a word from Wikipedia.
+
 
 ### 1.1.3. Events
 * 1.1.3.1. Users shall be able to view the events on the website
@@ -18,7 +20,6 @@ ARTIST, REGISTERED USER, GUEST
 * 1.1.3.5. Users shall be able to participate in events
 * 1.1.3.6. Users shall be able to cancel their participation to an event
 * 1.1.3.7. Users shall be able to create a personalized share link to event
-
 
 ### 1.1.4. Art Items
 * 1.1.4.1. Users shall be able to view an art item in the platform.
@@ -52,22 +53,19 @@ ARTIST, REGISTERED USER, GUEST
 ### 1.1.9 Art Galleries
 * 1.1.9.1 Users shall be able to view a list of 5 available art galleries worldwide.
 
-### 1.1.10 Wikipedia Search
-* 1.1.10.1 Users shall be able to search definition of a word from wikipedia.
-
 ## 1.2. System Requirements
 
 ### 1.2.1. Account Functions
 * 1.2.1.1 System shall return an access token following a successful sign up or login event.
 
-### 1.2.2. User Types
-ARTIST, REGISTERED USER, GUEST
+### 1.2.2. Art Galleries
+* 1.2.2.1 System shall return a list of 5 available art galleries worldwide to a user when demanded.
 
 ### 1.2.3. Events
 * 1.2.3.1. System shall be able to create personalized share links for an event.
 * 1.2.3.2. Systems shall limit the participation cancellation to participating user or event's creator.
 * 1.2.3.3. System shall limit the viewing participation to logged in users.
-* 1.2.3.4. System shall block participation of not logged in and already participating users.
+* 1.2.3.4. System shall block the participation of not logged in and already participating users.
 
 ### 1.2.4. Art Items
 * 1.2.4.1. System shall be able to showcase an art item in its Art Item page.
@@ -87,9 +85,7 @@ ARTIST, REGISTERED USER, GUEST
 ### 1.2.6. Admin Panel
 COPYRIGHT INFRINGEMENT REPORTS, VERIFICATION REQUESTS
 
-### 1.2.9 Art Galleries
-* 1.2.9.1 System shall return a list of 5 available art galleries worldwide to a user when demanded.
-# 2\. Non-Functional Requirements
+# 2. Non-Functional Requirements
 ## 2.1. Security
 * 2.1.1. The passwords of users shall be encrypted in the database
 
