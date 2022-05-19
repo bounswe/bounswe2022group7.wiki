@@ -95,13 +95,13 @@ Image 2
 ## `POST` requests to `/api/copyright`
 
 ### Success, status code: 201
-![image](https://user-images.githubusercontent.com/47609112/169287428-3ede36b0-7b8d-4767-bbfe-3b4bae403c94.png)
+<img width="1250" src="https://user-images.githubusercontent.com/47609112/169287428-3ede36b0-7b8d-4767-bbfe-3b4bae403c94.png">
 
 ### Error, status code: 400
-![image](https://user-images.githubusercontent.com/47609112/169287644-87a359a1-030c-4997-b8eb-c4d4a80aab04.png)
+<img width="1250" src="https://user-images.githubusercontent.com/47609112/169287644-87a359a1-030c-4997-b8eb-c4d4a80aab04.png">
 
 ### Error, status code: 404
-![image](https://user-images.githubusercontent.com/47609112/169287733-c3dc9d40-08e9-4433-9c33-71cdeb798018.png)
+<img width="1250" src="https://user-images.githubusercontent.com/47609112/169287733-c3dc9d40-08e9-4433-9c33-71cdeb798018.png">
 
 </details>
 
@@ -111,10 +111,10 @@ Image 2
 ## `GET` requests to `/api/copyright/<report_id>`
 
 ### Success, status code: 200
-![image](https://user-images.githubusercontent.com/47609112/169288220-5d1b0094-e82f-4231-80c4-840187720351.png)
+<img width="1250" src="https://user-images.githubusercontent.com/47609112/169288220-5d1b0094-e82f-4231-80c4-840187720351.png">
 
 ### Error, status code: 404
-![image](https://user-images.githubusercontent.com/47609112/169288350-9d965bee-d82d-4e18-9ad4-65e98619048d.png)
+<img width="1250" src="https://user-images.githubusercontent.com/47609112/169288350-9d965bee-d82d-4e18-9ad4-65e98619048d.png">
 
 </details>
 
@@ -124,13 +124,13 @@ Image 2
 ## `DELETE` requests to `/api/copyright`
 
 ### Success, status code: 200
-![image](https://user-images.githubusercontent.com/47609112/169289174-a74937d0-8256-4026-a39d-78205fc34778.png)
+<img width="1250" src="https://user-images.githubusercontent.com/47609112/169289174-a74937d0-8256-4026-a39d-78205fc34778.png">
 
 ### Error, status code: 400
-![image](https://user-images.githubusercontent.com/47609112/169289276-dd13ee40-070c-45b3-b9da-32f9b04b59b0.png)
+<img width="1250" src="https://user-images.githubusercontent.com/47609112/169289276-dd13ee40-070c-45b3-b9da-32f9b04b59b0.png">
 
 ### Error, status code: 404
-![image](https://user-images.githubusercontent.com/47609112/169289351-59b68a42-76bd-494e-a47d-9a681a930c77.png)
+<img width="1250" src="https://user-images.githubusercontent.com/47609112/169289351-59b68a42-76bd-494e-a47d-9a681a930c77.png">
 
 </details>
 
