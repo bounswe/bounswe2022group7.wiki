@@ -82,9 +82,6 @@
 * 1.2.5.7 System shall enable logged-in users to add a new comment under the discussion posts.
 * 1.2.5.7 System shall enable provide the translation of each comment into Turkish.
 
-### 1.2.6. Admin Panel
-COPYRIGHT INFRINGEMENT REPORTS, VERIFICATION REQUESTS
-
 # 2. Non-Functional Requirements
 ## 2.1. Security
 * 2.1.1. The passwords of users shall be encrypted in the database
