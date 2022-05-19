@@ -56,6 +56,44 @@ Image 2
 </details>
 
 <details>
+<summary><strong>View Event Participants (Erim Erkin Doğan)</strong></summary>
+
+<img width="1250" alt="resim" src="https://user-images.githubusercontent.com/26660856/169353837-1ca0651d-b81e-4571-b13a-4190d4a0eee5.png">
+
+
+
+</details>
+
+<details>
+<summary><strong>Get Share Link For Event (Erim Erkin Doğan)</strong></summary>
+
+<img width="1250" alt="resim" src="https://user-images.githubusercontent.com/26660856/169353734-85c99d11-9cce-4a45-a197-4306ec30d371.png">
+
+
+
+
+</details>
+
+<details>
+<summary><strong>Add Participant to Event (Erim Erkin Doğan)</strong></summary>
+
+<img width="1250" alt="resim" src="https://user-images.githubusercontent.com/26660856/169354016-65049f3e-77ae-4b00-998d-b9c6a925cc50.png">
+
+
+
+</details>
+
+<details>
+<summary><strong>Remove Participant from Event (Erim Erkin Doğan)</strong></summary>
+
+<img width="1250" alt="resim" src="https://user-images.githubusercontent.com/26660856/169353280-72b5cadc-88ab-4175-9933-48a6e08e9ceb.png">
+
+
+
+</details>
+
+
+<details>
 <summary><strong>Home (Cahid Arda Öz)</strong></summary>
 
 ![image](https://user-images.githubusercontent.com/57228345/169150947-828e6203-008a-4e55-afaf-4328d0d72ea0.png)
