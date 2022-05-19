@@ -66,7 +66,7 @@ Note Taker: Aziza Mankenova
 | View, add events| Cahid Arda Öz | Atilla Türkmen |  10/05/2022, 20:00 | [#158](https://github.com/bounswe/bounswe2022group7/issues/158) |
 | View, create discussion forum| Demet Yayla| Aziza Mankenova | 10/05/2022, 20:00 | |
 | Signup, login, logout | Güney İzol| Cahid Arda Öz | 10/05/2022, 20:00 ||
-| View and add comments on the discussion forum | Aziza Mankenova | Can Atakan Uğur | 10/05/2022, 20:00 | |
+| View and add comments on the discussion forum | Aziza Mankenova | Can Atakan Uğur | 10/05/2022, 20:00 |[#163](https://github.com/bounswe/bounswe2022group7/issues/163) |
 | Search a word from Wikipedia | Atilla Türkmen | Demet Yayla | 10/05/2022, 20:00 |[#175](https://github.com/bounswe/bounswe2022group7/issues/175) |
 | View user profile, edit profile information | Atilla Türkmen | Erim Erkin Doğan | 10/05/2022, 20:00 |[#172](https://github.com/bounswe/bounswe2022group7/issues/172) |
 | View and add participants of event| Erim Erkin Doğan | Güney İzol | 10/05/2022, 20:00 | [#165](https://github.com/bounswe/bounswe2022group7/issues/165) |
