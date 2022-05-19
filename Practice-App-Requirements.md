@@ -45,6 +45,9 @@ ARTIST, REGISTERED USER, GUEST
 * 1.1.7.3. Users shall be able to remove an reported art item
 
 ### 1.1.8. Verification
+* 1.1.8.1. Users shall be able to request verification
+* 1.1.8.2. Users shall be able to see pending verification requests in the home page.
+* 1.1.8.3. Users shall be able to accept/reject any unreviewed verification request.
 
 ### 1.1.9 Art Galleries
 * 1.1.9.1 Users shall be able to view a list of 5 available art galleries worldwide.
