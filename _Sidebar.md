@@ -1,6 +1,7 @@
 ### 🏡 [Home](https://github.com/bounswe/bounswe2022group7/wiki)
 
-### 📝 Meeting Notes
+<details>
+<summary><h3><strong>📝 Meeting Notes</strong></h3></summary>
 
 - [Meeting Notes #1 - 06/03/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%231)
 - [Meeting Notes #2 - 09/03/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%232)
@@ -18,8 +19,10 @@
 - [Meeting Notes #14 - 15/05/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2314)
 - [Meeting Notes #15 - 18/05/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2315)
 
+</details>
 
-### 🧑‍💻 Team Members
+<details>
+<summary><h3><strong>🧑‍💻 Team Members</strong></h3></summary>
 
 - [Ali Can Milani](https://github.com/bounswe/bounswe2022group7/wiki/Ali-Can-Milani)
 - [Atilla Türkmen](https://github.com/bounswe/bounswe2022group7/wiki/Atilla-T%C3%BCrkmen)
@@ -34,7 +37,10 @@
 - [Musa Şimşek](https://github.com/bounswe/bounswe2022group7/wiki/Musa-%C5%9Eim%C5%9Fek)
 - [Rafet Oğuz Pançuk](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk)
 
-### ⏱ Effort Trackers
+</details>
+
+<details>
+<summary><h3><strong>⏱ Effort Trackers</strong></h3></summary> 
 
 - [Ali Can Milani](https://github.com/bounswe/bounswe2022group7/wiki/Ali-Can-Milani-(Effort-Tracking))
 - [Atilla Türkmen](https://github.com/bounswe/bounswe2022group7/wiki/Atilla-T%C3%BCrkmen-(Effort-Tracking))
@@ -48,6 +54,8 @@
 - [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2022group7/wiki/Mehmet-Emin-%C4%B0pekdal-(Effort-Tracking))
 - [Musa Şimşek](https://github.com/bounswe/bounswe2022group7/wiki/Musa-%C5%9Eim%C5%9Fek-(Effort-Tracking))
 - [Rafet Oğuz Pançuk](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk-(Effort-Tracking))
+
+</details>
 
 ### 🛠 Practice App
 - [Practice App - Requirements](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Requirements)
