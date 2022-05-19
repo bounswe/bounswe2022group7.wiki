@@ -108,6 +108,66 @@ This week we have collaboratively worked on scenarios and mock-ups.
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Attend problem session regarding the git | 100 mins|Communication| -|
-| As was told in a problem session I should make a first commit to our practice app in a new branch. Add .env to .gitignore file | 10 mins| Documentation | [#137]((https://github.com/bounswe/bounswe2022group7/issues/137))|
+| As was told in a problem session we should make the first commit to our practice app in a new branch. Practiced git commands. Add .env to .gitignore file in the practice_app branch| 30 mins| Documentation | [#137](https://github.com/bounswe/bounswe2022group7/issues/137)|
+| Attend [Team Meeting #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310) | 60 mins|Communication| -|
+| Research on Postman. In [Team Meeting #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310), we split the topics that need to be researched. I have made a research on testing API using Postman. I created the [Research on testing API using Postman](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-testing-API-using-Postman) wiki about the results f the research. | 90 mins|Communication| -|
+</details>
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attend problem session with TA | 120 mins|Communication| -|
+| Attend [Team Meeting #11](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311) | 60 mins|Communication| -|
+| To create the basis for the database structure, participated in the meeting with other team members, namely Can Atakan Uğur and Mehmet Emin İpekdal. The action items after the meeting can be found [here](https://github.com/bounswe/bounswe2022group7/issues/148#issuecomment-1117648768).|90 mins| Communication | [#148](https://github.com/bounswe/bounswe2022group7/issues/148)|
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Work on the foundation of the basis for the database structure of Practice App. Implemented "Events", "Participants", "Users", "Artist" models. Commit can be found [here](https://github.com/bounswe/bounswe2022group7/commit/2a596f7db4be9481832adf42fdccbde0aa83a225)|90 mins| Practice-App Database Basis | [#151](https://github.com/bounswe/bounswe2022group7/issues/151)|
+|Review the ArtItem, ForumPost, PostComment, and EventDiscussionComment model implementations for database | 20 mins | Practice-App Database Basis | [#150](https://github.com/bounswe/bounswe2022group7/issues/150)|
+| Attend [Team Meeting #12](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2312). Followed the merging of database, frontend and backend during the meeting. Approved the [PR #155](https://github.com/bounswe/bounswe2022group7/pull/155) | 150 mins|Communication| -|
+| Document the [notes of Meeting #12](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2312) as a note-taker for this week. Have done random assignments of reviewers on the action items.| 60 mins | Documentation| [#156](https://github.com/bounswe/bounswe2022group7/issues/156) |
+
+</details>
+
+<details>
+<summary><strong>Week 11</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attend [Team Meeting #13](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2313).| 60 mins|Communication| -|
+| Worked on discussion forum comments feature in the practice-app. It includes working on frontend, backend. I have worked on creating REStful API and using an external one. Researched about Flask and front end for the implementation.| 900 mins|Coding|[#163](https://github.com/bounswe/bounswe2022group7/issues/163)|
+
+</details>
+
+<details>
+<summary><strong>Week 11</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attend [Team Meeting #13](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2313).| 60 mins|Communication| -|
+| Worked on discussion forum comments feature in the practice-app. It includes working on frontend, backend. I have worked on creating REStful API and using an external one. Researched about Flask and front end for the implementation. Created a new branch for committing all the work related to discussion forum comments section| 900 mins|Coding|[#163](https://github.com/bounswe/bounswe2022group7/issues/163)|
+| Attend [Team Meeting #14](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2314).| 60 mins|Communication| -|
+|Review the Admin, CopyrightReport models implementations for database | 20 mins | Practice-App Database Basis | [#169](https://github.com/bounswe/bounswe2022group7/issues/169)|
+
+</details>
+
+<details>
+<summary><strong>Week 12</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attend [Team Meeting #15](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2315).| 60 mins|Communication| -|
+| Continued working on the discussion forum comments feature in the practice-app. AFter creating RESTful API, created frontend. Ten adjusted the API after the authorization was complete, to include the id of the logged in user into the comments table. Performed API testing using Postman, wrote unittests for the API, wrote the documentation of API using Swagger| 720 mins|Coding|[#163](https://github.com/bounswe/bounswe2022group7/issues/163)|
+|Wrote requirements and created use-case, class, and sequence diagrams related to discussion forum comments feature | 300 mins| Documentation, Design| [#203](https://github.com/bounswe/bounswe2022group7/issues/203)|
+|Wrote the Postman evaluation into the Milestone 2 report for the Tools' Evaluation.| 20 mins | Documentation| [#218](https://github.com/bounswe/bounswe2022group7/issues/218)|
+|Personal deliverable | mins | Documentation | |
+
+
 
 </details>
