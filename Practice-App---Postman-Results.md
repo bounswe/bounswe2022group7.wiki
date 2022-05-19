@@ -173,7 +173,7 @@ Image 2
 </details>
 
 <details>
-<summary><strong>View Forum Post with (Aziza Mankenova)</strong></summary>
+<summary><strong>View Forum Post with comments(Aziza Mankenova)</strong></summary>
 
 ### `GET` requests to `/api/get_discussion_post/<post_id>`
 
