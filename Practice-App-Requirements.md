@@ -13,6 +13,11 @@ ARTIST, REGISTERED USER, GUEST
 * 1.1.3.1. Users shall be able to view the events on the website
 * 1.1.3.2. Users shall be able to view the weather forecast for the location of the event
 * 1.1.3.3. Users shall be able to create events
+* 1.1.3.4. Users shall be able to view participants for an event
+* 1.1.3.5. Users shall be able to participate in events
+* 1.1.3.6. Users shall be able to cancel their participation to an event
+* 1.1.3.7. Users shall be able to create a personalized share link to event
+
 
 ### 1.1.4. Art Items
 * 1.1.4.1. Users shall be able to view an art item in the platform.
@@ -52,7 +57,10 @@ ARTIST, REGISTERED USER, GUEST
 ARTIST, REGISTERED USER, GUEST
 
 ### 1.2.3. Events
-VIEW, CREATE, PARTICIPATE
+* 1.2.3.1. System shall be able to create personalized share links for an event.
+* 1.2.3.2. Systems shall limit the participation cancellation to participating user or event's creator.
+* 1.2.3.3. System shall limit the viewing participation to logged in users.
+* 1.2.3.4. System shall block participation of not logged in and already participating users.
 
 ### 1.2.4. Art Items
 * 1.2.4.1. System shall be able to showcase an art item in its Art Item page.
