@@ -110,7 +110,7 @@ This week we have collaboratively worked on scenarios and mock-ups.
 | Attend problem session regarding the git | 100 mins|Communication| -|
 | As was told in a problem session we should make the first commit to our practice app in a new branch. Practiced git commands. Add .env to .gitignore file in the practice_app branch| 30 mins| Documentation | [#137](https://github.com/bounswe/bounswe2022group7/issues/137)|
 | Attend [Team Meeting #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310) | 60 mins|Communication| -|
-| Research on Postman. In [Team Meeting #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310), we split the topics that need to be researched. I have made a research on testing API using Postman. I created the [Research on testing API using Postman](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-testing-API-using-Postman) wiki about the results f the research. | 90 mins|Communication| -|
+| Research on Postman. In [Team Meeting #10](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310), we split the topics that need to be researched. I have made a research on testing API using Postman. I created the [Research on testing API using Postman](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-testing-API-using-Postman) wiki about the results f the research. | 90 mins|Communication| [#141](https://github.com/bounswe/bounswe2022group7/issues/141)|
 </details>
 
 <details>
