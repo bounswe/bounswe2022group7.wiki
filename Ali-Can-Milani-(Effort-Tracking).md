@@ -112,8 +112,13 @@ Here you can find weekly effort reports of Ali Can Milani
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting of the Group | 1 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2314) |
 | Reseaching an external API to use in copyright infringement reports| 1 hour | Research | [#180](https://github.com/bounswe/bounswe2022group7/issues/180#issuecomment-1127536078), [Image Similarity API](https://deepai.org/machine-learning-model/image-similarity#:~:text=Image%20Similarity%20compares%20two%20images,of%20'0'%20being%20identical.)|
-| Working on Copyright Infringement Implementations | 4 hour | Implementation | [#180](https://github.com/bounswe/bounswe2022group7/issues/180#issuecomment-1127536078) |
-| Catching up the work done in other branches | 1.5 hour | Review | |
-
-
+| Working on Copyright Infringement Implementations | 4 hour | Implementation | [#180](https://github.com/bounswe/bounswe2022group7/issues/180) |
+| Catching up the work done in other branches | 2 hour | Review | |
+| Finishing the Copyright Infringement Implementations | 2.5 hour | Implementation | [#180](https://github.com/bounswe/bounswe2022group7/issues/180) |
+| Creating diagrams for Copyright Infringement related features | 3 hours | Design | [#198](https://github.com/bounswe/bounswe2022group7/issues/198), [#180](https://github.com/bounswe/bounswe2022group7/issues/180#issuecomment-1130216172) |
+| Meeting of the Group | 1 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2315) |
+| Working on the Copyright Infringement Requirements | 25 minutes | Design | [Requirements Page](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Requirements) |
+| Preparing Swagger documentation for Copyright Reports | 1 hour | Documentation | [#210](https://github.com/bounswe/bounswe2022group7/issues/210) |
+| Testing endpoints using Postman | 1 hour | Testing | [#211]( https://github.com/bounswe/bounswe2022group7/issues/211) |
+| Unit testing for Copyright Report endpoints | 2.5 hour | Testing | [#212](https://github.com/bounswe/bounswe2022group7/issues/212) |
 </details>
