@@ -62,6 +62,7 @@
 - [API Documentation](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-API-Documentation)
 - [Practice App - Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Project-Plan)
 - [Practice App - Postman Results](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Postman-Results)
+- [Practice App - Sequence Diagrams](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Sequence-Diagrams)
 - **Research:**
    - [AWS Research](https://github.com/bounswe/bounswe2022group7/wiki/AWS-Research)
    - [Research on testing API using Postman](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-testing-API-using-Postman)
