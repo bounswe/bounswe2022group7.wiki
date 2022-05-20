@@ -503,7 +503,7 @@ Documentation for creating a post comment:
 
 <details><summary><h2>Search Wikipedia</h2></summary>
 
-Description
+Returns definiton of a given word from wikipedia.
 
 - **Endpoint address**: `/api/wikipedia_definition`
 - **Authorization:** Not-required
@@ -549,7 +549,7 @@ Description
 
 <details><summary><h2>Profile</h2></summary>
 
-Description
+Returns profile information of the user if user is logged in.
 
 - **Endpoint address**: `/api/profile`
 - **Authorization:** Required
