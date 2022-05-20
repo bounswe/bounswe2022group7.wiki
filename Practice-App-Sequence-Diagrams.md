@@ -17,3 +17,5 @@
 ![View Home](https://user-images.githubusercontent.com/57228345/169418304-eed4b508-e9a4-431c-bc15-72858aac97e3.png)
 ![Create Event](https://user-images.githubusercontent.com/57228345/169418307-df73680c-df70-4e9a-b3c0-a428219000a4.png)
 ![View Event](https://user-images.githubusercontent.com/57228345/169418309-5f169ff7-155e-4102-b401-298821526f38.png)
+![Search Wikipedia](https://user-images.githubusercontent.com/59166549/169478072-6d5e7acf-4cc2-44ec-9a03-cdeabaf9e599.png)
+![View Profile](https://user-images.githubusercontent.com/59166549/169478149-82f29556-19b5-45e5-ba01-1c5933fd5f85.png)
