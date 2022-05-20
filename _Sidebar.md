@@ -62,10 +62,10 @@
 - [Practice App - Requirements](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Requirements)
 - [Practice App - Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Use-Case-Diagram)
 - [Practice App - UML Class Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-UML-Class-Diagram)
-- [API Documentation](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-API-Documentation)
-- [Practice App - Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Project-Plan)
-- [Practice App - Postman Results](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Postman-Results)
 - [Practice App - Sequence Diagrams](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Sequence-Diagrams)
+- [Practice App - Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Project-Plan)
+- [Postman Results](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Postman-Results)
+- [API Documentation](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-API-Documentation)
 - **Research:**
    - [AWS Research](https://github.com/bounswe/bounswe2022group7/wiki/AWS-Research)
    - [Research on testing API using Postman](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-testing-API-using-Postman)
