@@ -543,3 +543,49 @@ Description
 
 </details>
 </details>
+
+<details>
+<summary><h1>View Profile</h1></summary>
+
+<details><summary><h2>Profile</h2></summary>
+
+Description
+
+- **Endpoint address**: `/api/profile`
+- **Authorization:** Required
+
+***
+
+<h3> Request </h3>
+
+- **Request Type:** GET
+
+- <h4>Request Header</h4>
+
+   - **TOKEN_STRING**: Auth token returned after login
+     ```HTTP Header
+     Authorization: Bearer TOKEN_STRING
+     ```
+
+***
+<h3> Response </h3>
+
+<h4> Response Status </h4>
+
+- '200' (SUCCESS):
+
+   - **Response Body**:
+     - **Type**: JSON
+
+     ```JSON
+     {
+        "email": "ali@yılmaz.boun.edu.tr"
+        "first_name": "Ali"
+        "last_name": "Yılmaz"
+        "is_verified": true
+        "id": 2
+     }
+     ```
+
+</details>
+</details>
