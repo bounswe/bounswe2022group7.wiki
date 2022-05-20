@@ -497,3 +497,49 @@ Documentation for creating a post comment:
 </details>
 
 </details>
+
+<details>
+<summary><h1>Wikipedia Search</h1></summary>
+
+<details><summary><h2>Search Wikipedia</h2></summary>
+
+Description
+
+- **Endpoint address**: `/api/wikipedia_definition`
+- **Authorization:** Not-required
+
+***
+
+<h3> Request </h3>
+
+- **Request Type:** POST
+
+- <h4>Request Body:</h4>
+
+   - **Description:** A JSON file with "word" for word to be searched for.
+   - **Type:** JSON
+
+     ```JSON
+     {
+         "word": "a"
+     }
+     ```
+
+***
+<h3> Response </h3>
+
+<h4> Response Status </h4>
+
+- '200' (SUCCESS):
+
+   - **Response Body**:
+     - **Type**: JSON
+
+     ```JSON
+     {
+        "definition": "A, or a, is the first letter and the first vowel of the modern English alphabet and the ISO basic Latin alphabet."
+     }
+     ```
+
+</details>
+</details>
