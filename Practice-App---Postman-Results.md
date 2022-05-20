@@ -185,3 +185,48 @@ Image 2
 ![image](https://user-images.githubusercontent.com/60221908/169414570-853787cc-b732-45d6-9f93-9abb539460dd.png)
 
 </details>
+
+
+<details>
+<summary><strong>Request Verification (Musa Şimşek)</strong></summary>
+
+### `POST` requests to `/api/verification/request`
+
+# Success, status code: 201
+![Screenshot (8)](https://user-images.githubusercontent.com/74203551/169505557-e5715e1d-b543-478a-ac99-1af39657c7a2.png)
+
+# Error, status code: 409 (There is a pending request)
+![Screenshot (9)](https://user-images.githubusercontent.com/74203551/169506388-0b6ce63c-d620-4c89-a344-ea14c14cefdd.png)
+
+# Error, status code: 409 (The user is already verified)
+![Screenshot (15)](https://user-images.githubusercontent.com/74203551/169506566-13eb4463-e165-480e-b083-ce73badb7182.png)
+
+</details>
+
+
+<details>
+<summary><strong>View Verification Request (Musa Şimşek)</strong></summary>
+
+### `GET` requests to `/api/verification/<request_id>`
+
+# Success, status code: 201
+![Screenshot (10)](https://user-images.githubusercontent.com/74203551/169507326-e5a375f7-d055-4203-97a5-bebeb4379cd0.png)
+
+# Error, status code: 404 (No request with this id is available)
+![Screenshot (17)](https://user-images.githubusercontent.com/74203551/169507394-99173a81-bbfe-4c34-8e9d-d5304c96676a.png)
+
+</details>
+
+
+<details>
+<summary><strong>Review Verification Request (Musa Şimşek)</strong></summary>
+
+### `POST` requests to `/api/verification/review/<request_id>`
+
+# Success, status code: 201
+![Screenshot (14)](https://user-images.githubusercontent.com/74203551/169507655-07092576-f5db-4562-aec7-c50d21e0fde3.png)
+
+# Error, status code: 404(No request with this id is available)
+![Screenshot (18)](https://user-images.githubusercontent.com/74203551/169508211-f056d190-a59f-41c9-8789-025eb3bdf4c0.png)
+
+</details>
