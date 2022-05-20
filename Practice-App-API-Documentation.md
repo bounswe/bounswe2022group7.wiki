@@ -357,7 +357,7 @@ POST /api/forum_comment_post
 |Type|Name|Description|Schema|
 |---|---|---|---|
 |**Body**|**content_uri**  <br>*required*|The link to the image to be attached to the comment (image, gif, etc.)|string|
-|**Body**|**parent_post**  <br>*required*|ID of the parent forum post|string|
+|**Body**|**parent_post**  <br>*required*|ID of the parent forum post|integer|
 |**Body**|**text**  <br>*required*|The body of the comment to be posted under the discussion post|string|
 
 
