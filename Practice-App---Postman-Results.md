@@ -1,15 +1,6 @@
 This page contains the usage of our practice app API endpoints with Postman.
 
 <details>
-<summary><strong>Feature Template (Author)</strong></summary>
-
-Image 1
-
-Image 2
-
-</details>
-
-<details>
 <summary><strong>Create Art Item (Can Atakan Uğur)</strong></summary>
 
 ### `POST` requests to `/api/art_item`
