@@ -162,12 +162,15 @@ Image 2
 ### `POST` requests to `/api/forum_comment_post`
 
 * Success, status code: 201
+
 ![image](https://user-images.githubusercontent.com/60221908/169414013-3b8d0973-a52b-4ac7-ab98-e8af8175a392.png)
 
 * Error, status code: 400
+
 ![image](https://user-images.githubusercontent.com/60221908/169414029-6a846be0-677b-4e16-9d49-99b79f03efc5.png)
 
 * Error, status code: 401 (unauthorized)
+
 ![image](https://user-images.githubusercontent.com/60221908/169414054-1ed51733-52b6-4d85-ac81-706cc80c2320.png)
 
 </details>
@@ -178,11 +181,14 @@ Image 2
 ### `GET` requests to `/api/get_discussion_post/<post_id>`
 
 * Success, status code: 200
-![image](https://user-images.githubusercontent.com/60221908/169414534-1ea5998b-29e4-45f8-803f-95d6c5509232.png)
-![image](https://user-images.githubusercontent.com/60221908/169414549-1882122a-1a32-4336-a708-b9db636edbd0.png)
+
+![image](https://user-images.githubusercontent.com/60221908/169548303-13880fd7-50ef-48e1-8fb7-4447f75921f8.png)
+![image](https://user-images.githubusercontent.com/60221908/169548321-e89b80f7-7165-48d4-967b-a27ae3e91099.png)
+
 
 * Error, status code: 404
-![image](https://user-images.githubusercontent.com/60221908/169414570-853787cc-b732-45d6-9f93-9abb539460dd.png)
+
+![image](https://user-images.githubusercontent.com/60221908/169548367-d9347956-0107-4d93-8ebe-6ddeaf900cb4.png)
 
 </details>
 
