@@ -71,3 +71,54 @@ Here you can find weekly effort reports of Atilla Türkmen
 |Take notes in meeting and write [Meeting Notes #9](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239) to wiki|30 mins|Documentation|-|
 |[Documented who made which sequence diagram and who reviewed it in wiki page](https://github.com/bounswe/bounswe2022group7/wiki/Sequence-Diagrams)|15 mins|Documentation|-|
 </details>
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- |
+|Attended [10. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310)|60 mins|Meeting|-|
+</details>
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- |
+|Researched about flask framework|60 mins|Research|[Issue](https://github.com/bounswe/bounswe2022group7/issues/143)|
+|Attended [11. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311)|60 mins|Meeting|-|
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- |
+|Created templates and api calls for viewing art item and wikipedia search|180 mins|Implementation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/147)|
+|Attended [12. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2312)|150 mins|Meeting|-|
+</details>
+
+<details>
+<summary><strong>Week 11</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- |
+|Attended [14. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2314)|80 mins|Meeting|-|
+</details>
+
+<details>
+<summary><strong>Week 12</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- |
+|Moved Wikipedia API call to back-end by implementing a POST request endpoint in our application|180 mins|Implementation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/175)|
+|Add requirement and create diagrams for wikipedia search|90 mins|Design - Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/196)|
+|Add tests for wikipedia search|30 mins|Implementation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/196)|
+|Implement GET API call for viewing profile with tests|240 mins|Implementation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/172)|
+|Add requirement and create diagrams for viewing profile|90 mins|Design - Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/197)|
+|Create documentation for viewing profile|30 mins|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/220)|
+|Create documentation for search wikipedia endpoint|30 mins|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/219)|
+|Attended [15. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2315)|80 mins|Meeting|-|
+|Fill personal contribution table in group deliverable|30 mins|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/230)|
+|Make individual deliverable|180 mins|Documentation||
+</details>
