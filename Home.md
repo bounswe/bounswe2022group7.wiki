@@ -60,3 +60,8 @@ Also, the page that contains links to each member's effort tracker can be found 
 - [Using Git and Github](https://github.com/bounswe/bounswe2022group7/wiki/Using-Git-and-Github)
 - [Similar Website Research](https://github.com/bounswe/bounswe2022group7/wiki/Similar-Website-Research)
 - [Annotations Research](https://github.com/bounswe/bounswe2022group7/wiki/Annotations-Research)
+
+## 🛠 Practice App - ArtShare
+We implemented a community focused art sharing platform, named ArtShare for making practice on APIs and web development. 
+
+Our application is now live, and you can access ArtShare [here](http://3.121.123.234/)!
