@@ -96,6 +96,7 @@ Here you can find weekly effort reports of Atilla Türkmen
 | -------- | ------------ | ---------------- |  ---------------- |
 |Created templates and api calls for viewing art item and wikipedia search|180 mins|Implementation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/147)|
 |Attended [12. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2312)|150 mins|Meeting|-|
+|Reviewed Arda's work related to creating and viewing events|30 mins|Review|[PR](https://github.com/bounswe/bounswe2022group7/pull/159)|
 </details>
 
 <details>
@@ -104,6 +105,7 @@ Here you can find weekly effort reports of Atilla Türkmen
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- |
 |Attended [14. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2314)|80 mins|Meeting|-|
+|Reviewed Arda's work related to testing functionality of creating and viewing events|20 mins|Review|[PR](https://github.com/bounswe/bounswe2022group7/pull/167)|
 </details>
 
 <details>
@@ -118,6 +120,8 @@ Here you can find weekly effort reports of Atilla Türkmen
 |Add requirement and create diagrams for viewing profile|90 mins|Design - Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/197)|
 |Create documentation for viewing profile|30 mins|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/220)|
 |Create documentation for search wikipedia endpoint|30 mins|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/219)|
+|Reviewed Atakan's work related to creating and viewing art items|40 mins|Review|[PR](https://github.com/bounswe/bounswe2022group7/pull/193)|
+|Reviewed Arda's work related documentation of creating and viewing events|20 mins|Review|[PR](https://github.com/bounswe/bounswe2022group7/pull/205)|
 |Attended [15. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2315)|80 mins|Meeting|-|
 |Fill personal contribution table in group deliverable|30 mins|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/230)|
 |Make individual deliverable|180 mins|Documentation||
