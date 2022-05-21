@@ -229,11 +229,40 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 |Creating the Docker configuration with Erim Erkin Doğan | 1 hour | Practice App - Implementation |[Details](https://github.com/bounswe/bounswe2022group7/issues/170)|
 |Research and individual study on back-end implementation in Flask | 45 minutes | Research | |
 |Research and individual study on JavaScript and HTML | 45 minutes | Research | |
-|Working on the back-end of Art Item related endpoints | 2 hours | Practice App - Implementation |[Details](https://github.com/bounswe/bounswe2022group7/issues/173)|
+|Working on the Art Item related endpoints | 3 hours | Practice App - Implementation |[Details](https://github.com/bounswe/bounswe2022group7/issues/173)|
 
 
-**Total Time:** 7h 30m
+**Total Time:** 8h 30m
 
 **Summary:** This week, I advanced in the implementation. I worked on database, front-end and back-end simultaneously. Since the time is ticking, it can be said that I need to work more intensely in order to get the deliverables ready before the deadline.
 
 </details>
+
+<details>
+<summary><strong>Week 12</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+|Team Meeting #14 | 1 hour 20 minutes | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2314)|
+|Completing the back-end and front-end for Art Item related endpoints | 4 hours |Practice App - Implementation | [Main tracking issue](https://github.com/bounswe/bounswe2022group7/issues/173) <br/> **Pull requests:** [#193](https://github.com/bounswe/bounswe2022group7/pull/193), [#206](https://github.com/bounswe/bounswe2022group7/pull/206)<br/>**Other:** [Commit](https://github.com/bounswe/bounswe2022group7/commit/dab40ffe61299208cfe8670712f61847c4e44bc8), [Issue Comment](https://github.com/bounswe/bounswe2022group7/issues/173#issuecomment-1128194511), [Commit](https://github.com/bounswe/bounswe2022group7/commit/b79616461718e7dd053feb6c85b541d03dc35883)|
+|Finalizing requirements related to Art Items and creating a template page on Wiki|1.5 hours|Design|[Issue](https://github.com/bounswe/bounswe2022group7/issues/199) and [Page](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Requirements)|
+|Preparing the template for software design documents on Lucidchart |1 hour|Design |[Details](https://github.com/bounswe/bounswe2022group7/issues/190)|
+|Completing software design documents related to Art Items|3 hours|Design |[Details](https://github.com/bounswe/bounswe2022group7/issues/189)|
+|Testing Art Item related endpoints with Postman and documenting the results| 2 hours | Practice App - Testing | [Issue](https://github.com/bounswe/bounswe2022group7/issues/200) and [Revision](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Postman-Results/723760fe8db4c95a93fcee42ff0610735300a6d6)|
+|Team Meeting #15 | 1 hour 20 minutes | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2315)|
+|Unit testing for art item related endpoints| 3 hours | Practice App - Testing | [Issue](https://github.com/bounswe/bounswe2022group7/issues/183) and [Commit](https://github.com/bounswe/bounswe2022group7/commit/2a989af037f9daed920adc194808e14d19ca3064)|
+|Preparing Swagger documentation configuration and template, and completing my API documentation| 2 hours | Practice App - Documentation | [Issue](https://github.com/bounswe/bounswe2022group7/issues/192), [Commit](https://github.com/bounswe/bounswe2022group7/commit/552de245906a0d3c785b9dc877a0068879ede68e), [Commit](https://github.com/bounswe/bounswe2022group7/commit/9ceb9743db708a5a69baf64eb81912a99f9e6bc9)|
+|Code reviews|3 hours|Practice App - Implementation|**Pull requests:** [#201](https://github.com/bounswe/bounswe2022group7/pull/201), [#202](https://github.com/bounswe/bounswe2022group7/pull/202), [#205](https://github.com/bounswe/bounswe2022group7/pull/205), [#209](https://github.com/bounswe/bounswe2022group7/pull/209), [#215](https://github.com/bounswe/bounswe2022group7/pull/215) <br/>**Other reviews:** [Bootstrap Integration](https://github.com/bounswe/bounswe2022group7/issues/207#issuecomment-1131459262), [Endpoint Naming](https://github.com/bounswe/bounswe2022group7/issues/158#issuecomment-1126224194), [Unit Testing](https://github.com/bounswe/bounswe2022group7/commit/4c8bf2b688d9ebea264088c28cd2e070e19328fe#r73849620)|
+|Completing the Project Plan deliverable|3.5 hours|Planning|[Issue](https://github.com/bounswe/bounswe2022group7/issues/182), [Practice App - Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Project-Plan) and [Main Project Plan](https://github.com/bounswe/bounswe2022group7/wiki/Project-Plan)|
+|Evaluation of tools for Swagger, Docker, and ProjectLibre on Milestone 2 Group Report|45 minutes|Documentation|[Details](https://github.com/bounswe/bounswe2022group7/issues/224)|
+|Filling individual contributions table on Milestone 2 Group Report|2 hours|Documentation|[Details](https://github.com/bounswe/bounswe2022group7/issues/225)|
+|Finalizing the software diagrams, exporting files and preparing the final report for submission|2 hours|Documentation|[Details](https://github.com/bounswe/bounswe2022group7/issues/228)|
+|Completing the Individual Milestone Report|6 hours|Documentation| |
+
+**Total Time:** 36h 25m
+
+**Summary:** For Milestone 2 deliverable, I pushed my limits both in implementation and documentation. I completed my part in full including testing and documentation. Reviewed the repository, the code, and the application. Documented my work clearly, with details in every step. Played a crucial role while preparing the group deliverables. Apart from those, prepared a detailed and explanatory individual report with utmost meticulosity.
+
+</details>
+
