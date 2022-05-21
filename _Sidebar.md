@@ -68,12 +68,13 @@
 - [Postman Results](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Postman-Results)
 - [API Documentation](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-API-Documentation)
 - **Research:**
-   - [AWS Research](https://github.com/bounswe/bounswe2022group7/wiki/AWS-Research)
-   - [Research on testing API using Postman](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-testing-API-using-Postman)
    - [Pull Request and Review Tools Research](https://github.com/bounswe/bounswe2022group7/wiki/Pull-Request-and-Review-Tools-Research)
    - [Research on Flask Framework](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-Flask-Framework)
-   - [Docker Research](https://github.com/bounswe/bounswe2022group7/wiki/Docker-Research)
+   - [Research on testing API using Postman](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-testing-API-using-Postman)
    - [Unittest Research](https://github.com/bounswe/bounswe2022group7/wiki/Unittest-Research)
+   - [Docker Research](https://github.com/bounswe/bounswe2022group7/wiki/Docker-Research)
+   - [AWS Research](https://github.com/bounswe/bounswe2022group7/wiki/AWS-Research)
+
 
 ### 👥 User Scenarios & Mockups
 - [Scenario 1: Creating Events](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-1:-Creating-Events)
