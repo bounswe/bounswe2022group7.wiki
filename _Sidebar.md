@@ -98,6 +98,7 @@
 
 ### 🚵‍♂️ Milestones
 - [Milestone Report 1](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/M1-Group-7-Deliverables.pdf)
+- [Milestone Report 2](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/M2-Group_Group7.pdf)
 
 ### 📚 Research
 
