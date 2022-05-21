@@ -223,11 +223,17 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
-| | | | |
+|Team Meeting #13 | 1 hour | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2313)|
+|Implementing the `Admin`, and `Copyright` models for the database basis | 1 hour |Practice App - Implementation | [Issue](https://github.com/bounswe/bounswe2022group7/issues/169) and [Commit](https://github.com/bounswe/bounswe2022group7/commit/37e27a5027897f1287201321f1b662171a2230da)|
+|Attending PS partially | 1 hour | Meeting | |
+|Creating the Docker configuration with Erim Erkin Doğan | 1 hour | Practice App - Implementation |[Details](https://github.com/bounswe/bounswe2022group7/issues/170)|
+|Research and individual study on back-end implementation in Flask | 45 minutes | Research | |
+|Research and individual study on JavaScript and HTML | 45 minutes | Research | |
+|Working on the back-end of Art Item related endpoints | 2 hours | Practice App - Implementation |[Details](https://github.com/bounswe/bounswe2022group7/issues/173)|
 
 
-**Total Time:** 
+**Total Time:** 7h 30m
 
-**Summary:** 
+**Summary:** This week, I advanced in the implementation. I worked on database, front-end and back-end simultaneously. Since the time is ticking, it can be said that I need to work more intensely in order to get the deliverables ready before the deadline.
 
 </details>
