@@ -2,6 +2,7 @@
 
 <details>
 <summary><strong>📝 Meeting Notes</strong></summary>
+<br/>
 
 - [Meeting Notes #1 - 06/03/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%231)
 - [Meeting Notes #2 - 09/03/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%232)
@@ -23,6 +24,7 @@
 
 <details>
 <summary><strong>🧑‍💻 Team Members</strong></summary>
+<br/>
 
 - [Ali Can Milani](https://github.com/bounswe/bounswe2022group7/wiki/Ali-Can-Milani)
 - [Atilla Türkmen](https://github.com/bounswe/bounswe2022group7/wiki/Atilla-T%C3%BCrkmen)
@@ -41,6 +43,7 @@
 
 <details>
 <summary><strong>⏱ Effort Trackers</strong></summary> 
+<br/>
 
 - [Ali Can Milani](https://github.com/bounswe/bounswe2022group7/wiki/Ali-Can-Milani-(Effort-Tracking))
 - [Atilla Türkmen](https://github.com/bounswe/bounswe2022group7/wiki/Atilla-T%C3%BCrkmen-(Effort-Tracking))
