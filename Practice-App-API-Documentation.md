@@ -1,5 +1,6 @@
 # Practice App API
 
+You can also view the online version of the API documentation [here](http://3.121.123.234/apidocs/).
 
 <a name="overview"></a>
 ## Overview
@@ -8,12 +9,6 @@ API for Practice Application of Group 7. A collaborative art platform, ArtShare.
 
 ### Version information
 *Version* : 1.0
-
-
-### License information
-*Terms of service* : /tos
-
-
 
 
 <a name="paths"></a>
