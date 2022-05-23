@@ -95,3 +95,78 @@ Here you can find weekly effort reports of Erim Erkin Doğan
 **Total time spent this week:** 6 hours 30 minutes
 
 </details>
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+Task | Duration | Type of Work | Remarks
+-- | -- | -- | --
+Team Meeting #10 | 1 hour | Meeting | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2310)
+Researched about REST APIs and frameworks (Django, Flask) | 2 hours | Research | - |
+Reviewed PR and contributted to initial files for `practice-app` folder | 30 minutes | Review and Contribution | [PR #138](https://github.com/bounswe/bounswe2022group7/pull/138), [Commit](https://github.com/bounswe/bounswe2022group7/pull/138/commits/ae1678cfdf18a488a190b508e966bacc2c414596) |
+Researched about Flask and documented the results | 1.5 hours | Research | [#143](https://github.com/bounswe/bounswe2022group7/issues/143), [Wiki Page](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-Flask-Framework) |
+
+**Total Hours:** 3.5 hours
+</details>
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+Task | Duration | Type of Work | Remarks
+-- | -- | -- | --
+Researched about Flask and documented the results | 1.5 hours | Research | [#143](https://github.com/bounswe/bounswe2022group7/issues/143), [Wiki Page](https://github.com/bounswe/bounswe2022group7/wiki/Research-on-Flask-Framework) |
+Team Meeting #11 | 1 hour | Meeting | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2311)
+Backend foundations team meeting | 1.5 hours | Meeting | [Opened Issue](https://github.com/bounswe/bounswe2022group7/issues/152)
+Researching about authorization methods for the API | 1 hours | Research | We talked about the results in Meeting #12, as a result we changed our login and registration implementation |
+
+**Total Hours:** 4 hours
+</details>
+
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+Task | Duration | Type of Work | Remarks
+-- | -- | -- | --
+Team Meeting #12 | 2.5 hours | Meeting | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2312)
+
+**Total Hours:** 2.5 hours
+</details>
+
+
+<details>
+<summary><strong>Week 11</strong></summary>
+
+Task | Duration | Type of Work | Remarks
+-- | -- | -- | --
+Created the initial endpoints for feature `Participants` | 2 hours | Implementation | [#165 with relevant comment](https://github.com/bounswe/bounswe2022group7/issues/165#issuecomment-1124334417) |
+Team Meeting #13 | 1 hour | Meeting | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2313
+Creating the Docker configuration with Can Atakan Uğur | 1 hour |  Implementation |	[Details](https://github.com/bounswe/bounswe2022group7/issues/170)
+Reviewed the issue #171 | 15 Minutes | Review | [Issue](https://github.com/bounswe/bounswe2022group7/issues/171)
+Creating a wiki page with a template to store API endpoint documentations | 1 hour | Documentation | [#174](https://github.com/bounswe/bounswe2022group7/issues/174)
+
+**Total Hours:** 5 hours 15 minutes
+</details>
+
+<details>
+<summary><strong>Week 12</strong></summary>
+
+Task | Duration | Type of Work | Remarks
+-- | -- | -- | --
+Team Meeting #14 | 1 hour 20 minutes | Meeting | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2314)
+Researching and Implementing CI for our app for testing | 1.5 hours | Testing | [#187](https://github.com/bounswe/bounswe2022group7/issues/187)
+Implemented an external API and necessary API endpoint to create personalized share links for events | 1.5 hours | Implementation | [Relevant Comment](https://github.com/bounswe/bounswe2022group7/issues/165#issuecomment-1130160413)
+Created frontend for my implementation of feature Participants | 1 hour | Implementation | [#165](https://github.com/bounswe/bounswe2022group7/issues/165)
+Added unit tests for my implementation of feature Participants | 2 hours | Testing |   [#165](https://github.com/bounswe/bounswe2022group7/issues/165), [Commit](https://github.com/bounswe/bounswe2022group7/commit/ba994021860d716c07da46347a464d466445a0eb) |
+Team Meeting #15 | 1 hour 20 minutes | Meeting | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2315)
+Creating Swagger documentation for feature Participants | 1  hour | Documentation | [Relevant comment](https://github.com/bounswe/bounswe2022group7/issues/165#issuecomment-1131895409)
+Preparing requirements for the feature Participants | 30 minutes | Documentation | [Relevant Comment](https://github.com/bounswe/bounswe2022group7/issues/165#issuecomment-1131908011), [Wiki commit](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Requirements/51644cfb834de61ad95c6eedd7d8931d995c2cf7)
+Creating software design documents | 2.5 hourse | Desing | [#217](https://github.com/bounswe/bounswe2022group7/issues/217)
+Evaluated Github Actions and AWS in Milestone Report | 30 minutes | Documentation | [#223](https://github.com/bounswe/bounswe2022group7/issues/223)
+Filled Personal Contribution table in Milestone Report | 1 hour | Documentation | [#223](https://github.com/bounswe/bounswe2022group7/issues/223)
+Created CD pipeline to automatically deploy to AWS with a release created | 3 hours | Deployment | [#226](https://github.com/bounswe/bounswe2022group7/issues/226)|
+Creating a pull request for merging my branch | 10 minutes | Implementation | [Pull Request #234](https://github.com/bounswe/bounswe2022group7/pull/234)
+PR and code reviews | 4 hours | Review | PRs: [#179](https://github.com/bounswe/bounswe2022group7/pull/179), [#188](https://github.com/bounswe/bounswe2022group7/pull/188), [#191](https://github.com/bounswe/bounswe2022group7/pull/191), [#195](https://github.com/bounswe/bounswe2022group7/pull/195), [#208](https://github.com/bounswe/bounswe2022group7/pull/208), [#222](https://github.com/bounswe/bounswe2022group7/pull/222), [#234](https://github.com/bounswe/bounswe2022group7/pull/234)
+
+**Total Hours:** 21 hours 20 minutes
+</details>
