@@ -4,6 +4,7 @@
 <summary><strong>📝 Meeting Notes</strong></summary>
 <br/>
 
+**CMPE 352**
 - [Meeting Notes #1 - 06/03/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%231)
 - [Meeting Notes #2 - 09/03/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%232)
 - [Meeting Notes #3 - 16/03/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%233)
@@ -19,6 +20,9 @@
 - [Meeting Notes #13 - 11/05/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2313)
 - [Meeting Notes #14 - 15/05/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2314)
 - [Meeting Notes #15 - 18/05/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2315)
+
+**CMPE 451**
+- [CMPE451 Meeting Notes #1 - 04/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%231---04-10-2022)
 
 </details>
 
