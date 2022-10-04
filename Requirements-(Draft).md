@@ -48,7 +48,7 @@
 * **Registered User/Artist**: Users or artists who have signed in with an email address and password to the platform.
 * **User Level**: A number every user has that is calculated by using the user's interaction and popularity levels.
 * **Verified Account**: A user account verified on the user's demand according to the calculated artistic values.
-* **Thread**: A thead of strings. It either represents a comment section which belongs to a art item, an exhibition or a post on the discussion forum
+* **Thread**: A thread of strings. It either represents a comment section which belongs to an art item, an exhibition or a post on the discussion forum
 * **Reply**: A reply written by a registered user under a thread.
 
 
