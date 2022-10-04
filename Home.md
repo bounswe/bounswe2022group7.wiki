@@ -14,18 +14,22 @@ We are all motivated for our project and ready to do our best! Ready for an exci
 
 ## Team Members
 
+People whose name is written with strikethrough have left the team.
+
 - [Ali Can Milani](https://github.com/bounswe/bounswe2022group7/wiki/Ali-Can-Milani)
 - [Atilla Türkmen](https://github.com/bounswe/bounswe2022group7/wiki/Atilla-T%C3%BCrkmen)
-- [Aziza Mankenova](https://github.com/bounswe/bounswe2022group7/wiki/Aziza-Mankenova)
-- [Cahid Arda Öz](https://github.com/bounswe/bounswe2022group7/wiki/Cahid-Arda-%C3%96z)
+- [~Aziza Mankenova~](https://github.com/bounswe/bounswe2022group7/wiki/Aziza-Mankenova)
+- [Cahid Arda Öz](https://github.com/bounswe/bounswe2022group7/wiki/Cahid-Arda-%C3%96z) *(Communicator)*
 - [Can Atakan Uğur](https://github.com/bounswe/bounswe2022group7/wiki/Can-Atakan-U%C4%9Fur)
 - [Demet Yayla](https://github.com/bounswe/bounswe2022group7/wiki/Demet-Yayla--%F0%9F%90%AC-%F0%9F%90%9A-%E2%AD%90)
 - [Erim Erkin Doğan](https://github.com/bounswe/bounswe2022group7/wiki/Erim-Erkin-Do%C4%9Fan)
 - [Güney İzol](https://github.com/bounswe/bounswe2022group7/wiki/G%C3%BCney-%C4%B0zol)
-- [Hasan Bingölbali](https://github.com/bounswe/bounswe2022group7/wiki/Hasan-Bingolbali)
+- [~Hasan Bingölbali~](https://github.com/bounswe/bounswe2022group7/wiki/Hasan-Bingolbali)
 - [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2022group7/wiki/Mehmet-Emin-%C4%B0pekdal)
 - [Musa Şimşek](https://github.com/bounswe/bounswe2022group7/wiki/Musa-%C5%9Eim%C5%9Fek)
-- [Rafet Oğuz Pançuk](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk)
+- [~Rafet Oğuz Pançuk~](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk)
+- Başak Önder
+- Sabri Mete Akyüz
 
 ## Effort Trackers
 
