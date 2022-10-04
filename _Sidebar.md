@@ -22,7 +22,7 @@
 - [Meeting Notes #15 - 18/05/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2315)
 
 **CMPE 451**
-- [CMPE451 Meeting Notes #1 - 04/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%231---04-10-2022)
+- [CMPE451 Meeting Notes #1 - 04/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%231)
 
 </details>
 
