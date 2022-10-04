@@ -28,7 +28,7 @@ People whose name is written with strikethrough have left the team.
 - [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2022group7/wiki/Mehmet-Emin-%C4%B0pekdal)
 - [Musa Şimşek](https://github.com/bounswe/bounswe2022group7/wiki/Musa-%C5%9Eim%C5%9Fek)
 - [~Rafet Oğuz Pançuk~](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk)
-- Başak Önder
+- [Başak Önder](https://github.com/bounswe/bounswe2022group7/wiki/Ba%C5%9Fak-%C3%96nder)
 - Sabri Mete Akyüz
 
 ## Effort Trackers
