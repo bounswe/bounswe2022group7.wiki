@@ -1,4 +1,6 @@
 Here you can find weekly effort reports of Musa Şimşek
+
+# CMPE352
 <details>
 <summary><strong>Week 1</strong></summary>
 
@@ -68,5 +70,18 @@ Here you can find weekly effort reports of Musa Şimşek
 | team meeting on Zoom | 120 mins | meeting | [Meeting #9](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239) |
 | Simplifying and merging classes "Comment" and "ForumThread" in class diagram |  60 mins | design | [#115](https://github.com/bounswe/bounswe2022group7/issues/115)|
 | reviewing and modifying Scenario 2 | 30 minutes | documentation | [#119](https://github.com/bounswe/bounswe2022group7/issues/119) |
+
+</details>
+
+
+
+
+# CMPE451
+
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Task Type** | **Issues** |
+| -------- | ------------ | ------------- | ------- |
 
 </details>
