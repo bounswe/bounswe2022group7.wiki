@@ -12,4 +12,4 @@ This page contains links to the weekly effort tracking pages of team members:
 - [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2022group7/wiki/Mehmet-Emin-%C4%B0pekdal-(Effort-Tracking))
 - [Musa Şimşek](https://github.com/bounswe/bounswe2022group7/wiki/Musa-%C5%9Eim%C5%9Fek-(Effort-Tracking))
 - [Rafet Oğuz Pançuk](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk-(Effort-Tracking))
-- [Sabri Mete Akyüz](https://github.com/bounswe/bounswe2022group7/wiki/Sabri-Mete-Akyüz---(Effort-Tracking))
+- [Sabri Mete Akyüz](https://github.com/bounswe/bounswe2022group7/wiki/Sabri-Mete-Akyüz-(Effort-Tracking))
