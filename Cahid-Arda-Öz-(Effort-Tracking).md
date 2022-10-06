@@ -1,4 +1,7 @@
 Here you can find weekly effort reports of Cahid Arda Öz
+
+# CMPE 352
+
 <details>
 <summary><strong>Week 1</strong></summary>
 
@@ -135,6 +138,19 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Attending and preparing notes for [Team Meeting #14](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2314) | 60 minutes | Meeting |  |
 | Designed and implemented the Token System for Frontend | 180 minutes | Implementation | [#179](https://github.com/bounswe/bounswe2022group7/pull/179) |
 </details>
+
+# CMPE 451
+
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Revision of Requirements. New members in the team took notes and wrote questions. I answered these questions and made an action plan | 90 minutes | Design | [#243](https://github.com/bounswe/bounswe2022group7/issues/243) |
+| Preparing Customer Questions. I used the notes I took in [#243](https://github.com/bounswe/bounswe2022group7/issues/243) to prepare questions for the TA. | 60 minutes | Documentation | [#242](https://github.com/bounswe/bounswe2022group7/issues/242) |
+</details>
+
+# Template
 
 <details>
 <summary><strong>Template</strong></summary>
