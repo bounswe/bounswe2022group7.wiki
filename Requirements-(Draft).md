@@ -103,9 +103,7 @@
    * 1.1.5.4.2: Artists shall be able to remove art items from Online Galleries.
    * 1.1.5.4.3: Artists shall be able to indicate and link an outside platform for their Online Galleries if they choose to host it in another platform.
 * 1.1.5.5: Artists shall be able to arrange **Physical Exhibitions** using the platform.
-   * 1.1.5.5.1: Artists shall be able to mark event location in Physical Exhibitions. 
-   * 1.1.5.5.2: Users shall be able to view physical exhibitions on a map showing their location.
-   * 1.1.5.5.3: Users shall be able to mark their geographic locations via the platform using geotagging when they are attending a Physical Exhibition.
+   * 1.1.5.5.1: Artists shall be able to mark event location in Physical Exhibitions via using geotagging. 
 * 1.1.5.6: Users shall be able to indicate that their participation in the event.
 * 1.1.5.7: Users shall be able to cancel their participation to a event.
 * 1.1.5.8: Users shall be notified when an event is created by a followed artist.
@@ -188,7 +186,6 @@
 * 1.2.1.4: System shall calculate a user **level** for each user using the interaction and popularity levels. The level shall be invisible to everybody but the user itself.
 * 1.2.1.5: System shall keep track of users' activities.
 * 1.2.1.6: System shall enable or disable a user's certain activities according to the user's level.
-* 1.2.1.7: System shall keep track of the geotagging information of the user whenever a user attends a physical event and activates their geotagging.
 
 ### 1.2.2 Threads
 
@@ -196,22 +193,16 @@
 
 ### 1.2.3 Events
 
-
-* 1.2.3.1: System shall include a map that visually shows locations of physical events.
-* 1.2.3.2: System shall keep track of the geotagging information of the physically held events. This information will be used to infer which physical events the user has attended.
-* 1.2.3.3: System shall only allow the users who created the event to edit it.
-* 1.2.3.4: System shall only allow the users who created the event to remove it. 
-* 1.2.3.5: System shall keep track of participating users.
+* 1.2.3.1: System shall keep track of the geotagging information of the physically held events. This information will be used to infer the location of the events by search engine.
+* 1.2.3.2: System shall only allow the users who created the event to edit it.
+* 1.2.3.3: System shall only allow the users who created the event to remove it. 
+* 1.2.3.4: System shall keep track of participating users.
 
 ### 1.2.4 Copyright
 
 * 1.2.4.1: System shall be able to issue copyright protection for the art items
 * 1.2.4.2: System shall be able to provide the users with a way to send their reports about copyright infringements.
-* 1.2.4.3: After considerations, system shall take an action on the valid reports by penalizing the violator.
-    * 1.2.4.3.1: System shall immediately remove the post that is deemed to be violating the copyrights of the original artist.
-    * 1.2.4.3.2: System might take the actions on its sole decision including but not limited to restricting the violator's account from posting for a duration, dropping his/her verification status or his/her account's level, or even completely deleting his/her account.
-
-
+* 1.2.4.3: After considerations, system shall immediately remove the post that is deemed to be violating the copyrights of the original artist.
 
 ### 1.2.5 Account Verification
 
