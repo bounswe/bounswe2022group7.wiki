@@ -65,7 +65,6 @@ Here you can find weekly effort reports of Musa Şimşek
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-
 | team meeting on Zoom | 120 mins | meeting | [Meeting #9](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%239) |
 | Simplifying and merging classes "Comment" and "ForumThread" in class diagram |  60 mins | design | [#115](https://github.com/bounswe/bounswe2022group7/issues/115)|
 | reviewing and modifying Scenario 2 | 30 minutes | documentation | [#119](https://github.com/bounswe/bounswe2022group7/issues/119) |
