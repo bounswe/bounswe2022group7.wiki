@@ -47,7 +47,7 @@ Note Taker: Can Atakan Uğur
 | - | - | - | - |
 | Create the new internal Discord channel | Güney İzol | 05/10/2022, 23:59 | - |
 | Talk with the TA about Github Projects and issue templates | Cahid Arda Öz | 05/10/2022, 23:59 | - |
-| Update the communication plan | Demet Yayla | 05/10/2022, 23:59 | - |
+| Update the communication plan | Demet Yayla | 05/10/2022, 23:59 | [#244] |
 | Review and update the Requirements | Sabri Mete Akyüz, Başak Önder, Cahid Arda Öz | 05/10/2022, 23:59 | - |
 | Review and update the mock-ups | Erim Erkin Doğan, Musa Şimşek, Cahid Arda Öz | 08/10/2022, 23:59 | - |
 | Review and update the Use Case Diagram | Ali Can Milani, Güney İzol | 08/10/2022, 23:59 | - |
