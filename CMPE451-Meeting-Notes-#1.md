@@ -45,7 +45,7 @@ Note Taker: Can Atakan Uğur
 
 | Item | Responsible Person | Due Date | Relevant Issue |
 | - | - | - | - |
-| Create the new internal Discord channel | Güney İzol | 05/10/2022, 23:59 | [[#246](https://github.com/bounswe/bounswe2022group7/issues/246)] |
+| Create the new internal Discord channel | Güney İzol | 05/10/2022, 23:59 | [#246](https://github.com/bounswe/bounswe2022group7/issues/246) |
 | Talk with the TA about Github Projects and issue templates | Cahid Arda Öz | 05/10/2022, 23:59 | - |
 | Update the communication plan | Demet Yayla | 05/10/2022, 23:59 | [#244](https://github.com/bounswe/bounswe2022group7/issues/244) |
 | Review and update the Requirements | Sabri Mete Akyüz, Başak Önder, Cahid Arda Öz | 05/10/2022, 23:59 | - |
