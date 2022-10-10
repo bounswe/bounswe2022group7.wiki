@@ -1,4 +1,7 @@
 Here you can find weekly effort reports of Erim Erkin Doğan
+
+# CMPE 352
+
 <details>
 <summary><strong>Week 1</strong></summary>
 
@@ -169,4 +172,19 @@ Creating a pull request for merging my branch | 10 minutes | Implementation | [P
 PR and code reviews | 4 hours | Review | PRs: [#179](https://github.com/bounswe/bounswe2022group7/pull/179), [#188](https://github.com/bounswe/bounswe2022group7/pull/188), [#191](https://github.com/bounswe/bounswe2022group7/pull/191), [#195](https://github.com/bounswe/bounswe2022group7/pull/195), [#208](https://github.com/bounswe/bounswe2022group7/pull/208), [#222](https://github.com/bounswe/bounswe2022group7/pull/222), [#234](https://github.com/bounswe/bounswe2022group7/pull/234)
 
 **Total Hours:** 21 hours 20 minutes
+</details>
+
+
+# CMPE 451
+
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended the first meeting | 90 minutes | Meeting | |
+| Revision of Scenarios and Mockups | 70 minutes | Design | [#247](https://github.com/bounswe/bounswe2022group7/issues/247) |
+| Contribution to customer questions | 10 minutes | Discussion | [#242](https://github.com/bounswe/bounswe2022group7/issues/242#issuecomment-1273309364) |
+
+
 </details>
