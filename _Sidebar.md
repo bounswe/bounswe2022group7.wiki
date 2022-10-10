@@ -68,7 +68,8 @@
 
 </details>
 
-### 🛠 Practice App - ArtShare
+<details>
+<summary><h3> 🛠 Practice App - ArtShare</h3></summary>
 
 - [ArtShare Application Link](http://3.121.123.234/)
 - [Practice App - Requirements](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Requirements)
@@ -86,6 +87,7 @@
    - [Docker Research](https://github.com/bounswe/bounswe2022group7/wiki/Docker-Research)
    - [AWS Research](https://github.com/bounswe/bounswe2022group7/wiki/AWS-Research)
 
+</details>
 
 ### 👥 User Scenarios & Mockups
 - [Scenario 1: Creating Events](https://github.com/bounswe/bounswe2022group7/wiki/Scenario-1:-Creating-Events)
