@@ -22,7 +22,7 @@ People whose name is written with strikethrough have left the team  after CMPE35
 - [Cahid Arda Öz](https://github.com/bounswe/bounswe2022group7/wiki/Cahid-Arda-%C3%96z) *(Communicator)*
 - [Can Atakan Uğur](https://github.com/bounswe/bounswe2022group7/wiki/Can-Atakan-U%C4%9Fur)
 - [Demet Yayla](https://github.com/bounswe/bounswe2022group7/wiki/Demet-Yayla--%F0%9F%90%AC-%F0%9F%90%9A-%E2%AD%90)
-- Enes Aydoğduoğlu
+- [Enes Aydoğduoğlu](https://github.com/bounswe/bounswe2022group7/wiki/Enes-Aydo%C4%9Fduo%C4%9Flu)
 - [Erim Erkin Doğan](https://github.com/bounswe/bounswe2022group7/wiki/Erim-Erkin-Do%C4%9Fan)
 - [Güney İzol](https://github.com/bounswe/bounswe2022group7/wiki/G%C3%BCney-%C4%B0zol)
 - [Musa Şimşek](https://github.com/bounswe/bounswe2022group7/wiki/Musa-%C5%9Eim%C5%9Fek)
