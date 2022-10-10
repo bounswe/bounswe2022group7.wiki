@@ -81,7 +81,9 @@ Here you can find weekly effort reports of Musa Şimşek
 <details>
 <summary><strong>Week 1</strong></summary>
 
-| **Task** | **Duration** | **Task Type** | **Issues** |
-| -------- | ------------ | ------------- | ------- |
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended the first meeting | 90 minutes | Meeting | |
+| Revision of Scenarios and Mockups | 70 minutes | Design | [#247](https://github.com/bounswe/bounswe2022group7/issues/247) |
 
 </details>
