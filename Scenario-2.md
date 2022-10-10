@@ -35,4 +35,4 @@ After opening the website the personalized home page appears. However, since he 
 
 4. Then he returns to the search results to finally choose the exhibition. He gets interested in one of the exhibitions happening this weekend, and clicks on it to find out more about it. After reading the reviews in the comments section, he clicks on the “Interested” button to bookmark it.
 
-![image](https://user-images.githubusercontent.com/57228345/163280481-829489d7-a6e7-40a4-a42b-2681a4bd301d.png)
+![image](https://user-images.githubusercontent.com/57228345/194872523-0b0eeba1-95ac-4cab-bb9f-cb9f29b4ee0c.png)
