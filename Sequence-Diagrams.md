@@ -49,7 +49,7 @@ This page contains the sequence diagrams created for our platform.
 
 # 7 - Discussion Forum 
 
-![7  Discussion Forum](https://user-images.githubusercontent.com/57228345/163859938-8d09ae21-63f4-45cf-a33e-6a8fb820aeb3.png)
+![Sequence diagram - 7  Discussion Forum](https://user-images.githubusercontent.com/64031659/194948790-014cb318-221a-4675-ba2d-de17d4fe1004.png)
 
 *Ali Can Milani*
 
