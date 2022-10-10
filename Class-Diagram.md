@@ -1,1 +1,2 @@
-![UML_CLASS_UPDATED](https://user-images.githubusercontent.com/56476673/194723772-cf262d47-a3f6-492c-9597-d0ac6c7d02d4.png)
+
+![Sequence diagram - 7  Discussion Forum](https://user-images.githubusercontent.com/64031659/194950279-9691c2c4-4958-4435-afec-87199b6aef32.png)
