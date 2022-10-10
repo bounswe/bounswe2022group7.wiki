@@ -31,7 +31,7 @@
 
 1. He sees the art piece named "Bloody Night" in the home page, looking exactly the same as his own piece "Starry Night", just with a red filter. He gets frustrated and decides to report the painting, so he taps on it on the home page.
 
-<img src="https://user-images.githubusercontent.com/56476673/163481906-898e0f44-af91-4bf8-9b5f-d613447802a8.png" height="600">
+<img src="https://user-images.githubusercontent.com/57228345/194869761-1cc54571-b854-4191-95ff-a9a8b0725ed1.png" height="600">
 
 2. Then, he expands the additional functions and chooses the function named "Report Copyright Infringement".
 
@@ -52,8 +52,9 @@
 
 5. Later on, he gets a notification about the result of his report.
 
-<img src="https://user-images.githubusercontent.com/56476673/163482335-9d0f3013-0047-4fd6-bc46-fc1fd08d29f4.png" height="600">
+<img src="https://user-images.githubusercontent.com/57228345/194870567-521e4120-a493-4767-85b9-0682d6652cfb.png" alt="drawing"  height="600"/>
 
 6. He taps on the notification and sees that the art piece that he reported is now removed from the platform.
 
-<img src="https://user-images.githubusercontent.com/56476673/163482261-2c63c555-bd10-493e-a83d-ff8323796786.png" height="600">
+<img src="https://user-images.githubusercontent.com/57228345/194870989-2068b87d-d6ae-457c-b16b-0d2a1189eac6.png" alt="drawing" height="600"/>
+
