@@ -20,14 +20,11 @@
 - Already logged in to the platform and is on the home page
 
 **Acceptance Criteria**
-- 1.1.5.5: Artists shall be able to arrange Physical Exhibitions using the platform.
-- 1.1.5.5.1: Artists shall be able to mark event location in Physical Exhibitions. [1.2.3.2]
-- 1.1.5.5.2: Users shall be able to view physical exhibitions on a map showing their location. [1.2.3.2]
+- 1.1.5.5: Artists shall be able to arrange Physical Exhibitions using the platform. 
+- 1.1.5.5.1: Artists shall be able to mark event location in Physical Exhibitions via using geotagging.
 - 1.1.5.8: Users shall be notified when an event is created by a followed artist.
 - 1.1.9.1: The home page shall highlight the most popular artworks and events of the previous week as well as the events in the coming days that are highly anticipated by the users for the guests.
 - 1.1.9.2: The home page shall be customized for registered users with upcoming events and artworks of the followed artists.
-- 1.2.3.1: System shall include a map that visually shows locations of physical events. [1.1.5.5.1]
-
 
 **User Story**
 <p>
@@ -46,28 +43,27 @@ Mr. Tan Tenekecioğlu logs in to our platform two weeks before his exhibition. S
 - End Date: 23/04/2022
 - Open: 09:00 - 21:00
 - Location: Tenekecioğlu Art Studio
-- Entrance Fee: 99.99₺ / day
-- Dress code: All white outfit
+
 
 He then clicks "Create Event" button on the bottom right of the pop-up. A "Success" pop-up notifies the user that his event is successfully created. The created event shows up on his and his followers' home pages. His followers also get notification about the new event.
 
 **Action List**
 1. Tan Tenekecioğlu visits the home page. He wants to create an event for his art exhibition. He clicks the "New Event" button.
 
-![Group 93](https://user-images.githubusercontent.com/60221908/163281905-86f3ad75-1b6f-4ff3-a57b-679aecf92c29.png)
+![resim](https://user-images.githubusercontent.com/26660856/194867869-14f22c71-a5f0-4556-b356-cfc6b6985a71.png)
 
 
 2. He fills in the form in the pop-up window.
 
-![image](https://user-images.githubusercontent.com/26660856/159452020-7c17754a-e8b0-4f30-938f-25d2d2a9b953.png)
+![resim](https://user-images.githubusercontent.com/26660856/194867960-3f6c9956-0e1a-4e0b-93bc-8680adbe72e5.png)
 
 
 3. He submits the form by clicking on "Create Event".
 
-![Group 94](https://user-images.githubusercontent.com/60221908/163281981-7074fb57-c038-4149-8859-26f1504fa9c8.png)
+![resim](https://user-images.githubusercontent.com/26660856/194867676-f75e7832-96f9-4472-8386-d1b17618814d.png)
 
 
 4. The event page for the event he just created comes before him. After inspecting the details of his event, he goes to the home page. He sees the event on the home page.
 
-![Group 95](https://user-images.githubusercontent.com/60221908/163282173-72e1e6af-fe79-4912-8d89-c6a87510be7c.png)
+![resim](https://user-images.githubusercontent.com/26660856/194868393-94496303-7764-4b47-afde-5e7f54a566b7.png)
 
