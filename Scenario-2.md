@@ -27,12 +27,12 @@ After opening the website the personalized home page appears. However, since he 
 
 2. The search results are based on his current location since the word “physical” was entered, which was interpreted as an offline gallery. So, the first recommendations include the ones in his city and the galleries of the artists he follows. At the same time, at the end of the list there are previews of the discussions on pop art.
 
-![image](https://user-images.githubusercontent.com/57228345/163280658-0ed9f061-ce8c-4d34-8c0e-380ba61bbc53.png)
+![resim](https://user-images.githubusercontent.com/26660856/194875584-10707bfb-86c6-45b2-b6cf-68609f1e2629.png)
 
 3. At first he wants to read more about what exactly is pop art, and clicks onto the discussion “What makes pop art unique?”. He carefully reads the most upvoted comments as they appear first. At the same time he upvotes the ones he liked the most.
 
-![image](https://user-images.githubusercontent.com/57228345/163280570-8fcb18e7-e691-4b06-8505-8d4cc4c5e990.png)
+![resim](https://user-images.githubusercontent.com/26660856/194874866-5b00bd6f-1c26-4a53-ad93-700ca2660928.png)
 
 4. Then he returns to the search results to finally choose the exhibition. He gets interested in one of the exhibitions happening this weekend, and clicks on it to find out more about it. After reading the reviews in the comments section, he clicks on the “Interested” button to bookmark it.
 
-![image](https://user-images.githubusercontent.com/57228345/194872523-0b0eeba1-95ac-4cab-bb9f-cb9f29b4ee0c.png)
+![resim](https://user-images.githubusercontent.com/26660856/194874584-6a073f7f-36b8-447d-bc8b-03a4007c0dab.png)
