@@ -52,7 +52,7 @@
 
 5. Later on, he gets a notification about the result of his report.
 
-<img src="https://user-images.githubusercontent.com/57228345/194870567-521e4120-a493-4767-85b9-0682d6652cfb.png" alt="drawing"  height="600"/>
+<img src="https://user-images.githubusercontent.com/57228345/194871749-9800ddbd-8810-4639-ad0d-21d5ea13d1aa.png" alt="drawing"  height="600"/>
 
 6. He taps on the notification and sees that the art piece that he reported is now removed from the platform.
 
