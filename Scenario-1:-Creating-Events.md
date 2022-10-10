@@ -65,5 +65,5 @@ He then clicks "Create Event" button on the bottom right of the pop-up. A "Succe
 
 4. The event page for the event he just created comes before him. After inspecting the details of his event, he goes to the home page. He sees the event on the home page.
 
-![resim](https://user-images.githubusercontent.com/26660856/194868393-94496303-7764-4b47-afde-5e7f54a566b7.png)
+![resim](https://user-images.githubusercontent.com/26660856/194874363-fa865b9d-2640-4195-bd0d-eee221e8bcce.png)
 
