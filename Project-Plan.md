@@ -26,19 +26,22 @@
 
 # Second Semester: CMPE451
 ## Detailed Task Sheet
+<img width="1400" alt="Screen Shot 2022-10-10 at 22 49 31" src="https://user-images.githubusercontent.com/56476673/194943133-b8615101-437b-404b-a06e-f5ccad7fa1c8.png">
+<img width="1398" alt="Screen Shot 2022-10-10 at 22 49 47" src="https://user-images.githubusercontent.com/56476673/194943138-5d9f5b01-fd96-46cd-a2cd-9d12ef1c50ee.png">
+<img width="1398" alt="Screen Shot 2022-10-10 at 22 49 55" src="https://user-images.githubusercontent.com/56476673/194943140-b6a070da-a9bc-4075-a588-2b9777ca4736.png">
+<img width="1398" alt="Screen Shot 2022-10-10 at 22 50 03" src="https://user-images.githubusercontent.com/56476673/194943142-4cf517a4-a5c0-42dc-86b8-6ebad7d88550.png">
+<img width="1398" alt="Screen Shot 2022-10-10 at 22 50 13" src="https://user-images.githubusercontent.com/56476673/194943146-eea13f2a-d1bf-4081-bce6-18d20f9ea418.png">
+<img width="1398" alt="Screen Shot 2022-10-10 at 22 50 24" src="https://user-images.githubusercontent.com/56476673/194943149-03fe58fd-ec5e-4367-9bf7-95595b1936fa.png">
+<img width="1398" alt="Screen Shot 2022-10-10 at 22 50 33" src="https://user-images.githubusercontent.com/56476673/194943150-937f905a-7986-44a7-b7c9-0381acc1c5ae.png">
 
-<img width="1169" alt="Screen Shot 2022-04-15 at 11 21 34" src="https://user-images.githubusercontent.com/56476673/163548216-2464ad97-5cff-410f-a66f-10c10ea564a2.png">
-<img width="1169" alt="Screen Shot 2022-04-15 at 11 22 54" src="https://user-images.githubusercontent.com/56476673/163548219-5fbc2797-d679-4cd1-96a8-2572a8c38388.png">
-<img width="1169" alt="Screen Shot 2022-04-15 at 11 23 49" src="https://user-images.githubusercontent.com/56476673/163548222-131d0902-4816-42b0-afab-d63f0ccc7631.png">
-<img width="1169" alt="Screen Shot 2022-04-15 at 11 24 45" src="https://user-images.githubusercontent.com/56476673/163548228-4ab6f8ea-837b-4b6a-8f5e-a9a5ca6fed09.png">
-<img width="1169" alt="Screen Shot 2022-04-15 at 11 25 18" src="https://user-images.githubusercontent.com/56476673/163548230-19a8fa9c-2a7a-4fe8-8b2c-db10566b1f0e.png">
-<img width="1169" alt="Screen Shot 2022-04-15 at 11 25 50" src="https://user-images.githubusercontent.com/56476673/163548233-cf34efa9-b7c9-41b2-804e-e5fcaa873465.png">
 
 ## Gantt Chart
-<img width="1434" alt="Screen Shot 2022-04-15 at 11 28 59" src="https://user-images.githubusercontent.com/56476673/163548460-d0cc9524-a42a-4755-8e37-3998d4cc0bd4.png">
-<img width="1434" alt="Screen Shot 2022-04-15 at 11 30 35" src="https://user-images.githubusercontent.com/56476673/163548462-652e4e28-97e1-4cd5-87f5-5e5ac369d98c.png">
-<img width="1434" alt="Screen Shot 2022-04-15 at 11 31 16" src="https://user-images.githubusercontent.com/56476673/163548464-6174c65b-d100-4e17-a156-983cc9b3ac1f.png">
-<img width="1434" alt="Screen Shot 2022-04-15 at 11 31 58" src="https://user-images.githubusercontent.com/56476673/163548467-a1e0e91d-4861-4e70-8062-b661bd734c72.png">
-<img width="1434" alt="Screen Shot 2022-04-15 at 11 33 26" src="https://user-images.githubusercontent.com/56476673/163548471-85c1c1e1-3e96-45ff-ac60-b6a4fb941ecc.png">
-<img width="1434" alt="Screen Shot 2022-04-15 at 11 34 10" src="https://user-images.githubusercontent.com/56476673/163548474-dfd5f7a5-4fe3-47ab-b8f5-ec63cbeef65f.png">
+
+<img width="1421" alt="Screen Shot 2022-10-10 at 22 52 26" src="https://user-images.githubusercontent.com/56476673/194943196-3a8ed0e5-85ea-4bfd-8a35-e3d6132bb3b5.png">
+<img width="1421" alt="Screen Shot 2022-10-10 at 22 54 44" src="https://user-images.githubusercontent.com/56476673/194943198-0c2fc98e-0e24-4370-a5dd-bbd62dd2bb71.png">
+<img width="1421" alt="Screen Shot 2022-10-10 at 22 55 12" src="https://user-images.githubusercontent.com/56476673/194943201-81c36e5c-db46-425e-9155-8332aef3e9f6.png">
+<img width="1421" alt="Screen Shot 2022-10-10 at 22 55 41" src="https://user-images.githubusercontent.com/56476673/194943203-1f1f2eee-5913-41a6-bf60-bed7135adc1e.png">
+<img width="1421" alt="Screen Shot 2022-10-10 at 22 56 20" src="https://user-images.githubusercontent.com/56476673/194943206-66a135cb-5b21-4a01-8285-004338a3d0eb.png">
+<img width="1421" alt="Screen Shot 2022-10-10 at 22 57 02" src="https://user-images.githubusercontent.com/56476673/194943209-ecb62a1e-7188-469c-a30c-89a69a23b92c.png">
+<img width="1421" alt="Screen Shot 2022-10-10 at 22 57 24" src="https://user-images.githubusercontent.com/56476673/194943211-e15d302f-3f8a-4f5b-a1a1-673812c44286.png">
 
