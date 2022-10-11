@@ -149,6 +149,16 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Attended the first meeting | 90 minutes | meeting | |
 | Revision of Requirements. New members in the team took notes and wrote questions. I answered these questions and made an action plan | 90 minutes | Design | [#243](https://github.com/bounswe/bounswe2022group7/issues/243) |
 | Preparing Customer Questions. I used the notes I took in [#243](https://github.com/bounswe/bounswe2022group7/issues/243) to prepare questions for the TA. | 60 minutes | Documentation | [#242](https://github.com/bounswe/bounswe2022group7/issues/242) |
+| Mock up revision meeting | 70 minutes | meeting | [#247](https://github.com/bounswe/bounswe2022group7/issues/247) |
+</details>
+
+<details>
+<summary><strong>Week 2</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended weekly meeting on tuesday | 90 minutes | meeting |  |
+| Prepared meeting report for our meeting on tuesday | 60 minutes | documentation | [#249](https://github.com/bounswe/bounswe2022group7/issues/249) |
 </details>
 
 # Template
