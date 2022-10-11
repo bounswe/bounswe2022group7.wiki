@@ -19,6 +19,7 @@ Here you can find weekly effort reports of Sabri Mete Akyüz
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Attended weekly meeting on tuesday | 90 minutes | meeting |  |
+| Research to gather information to decide which tech stack to use for backend | 60 minutes | Research |  |
 </details>
 
 # Template
