@@ -48,8 +48,8 @@ Note Taker: Can Atakan Uğur
 | Create the new internal Discord channel | Güney İzol | 05/10/2022, 23:59 | [#246](https://github.com/bounswe/bounswe2022group7/issues/246) |
 | Talk with the TA about Github Projects and issue templates | Cahid Arda Öz | 05/10/2022, 23:59 | - |
 | Update the communication plan | Demet Yayla | 05/10/2022, 23:59 | [#244](https://github.com/bounswe/bounswe2022group7/issues/244) |
-| Review and update the Requirements | Sabri Mete Akyüz, Başak Önder, Cahid Arda Öz | 05/10/2022, 23:59 | - |
-| Review and update the mock-ups | Erim Erkin Doğan, Musa Şimşek, Cahid Arda Öz | 08/10/2022, 23:59 | - |
+| Review and update the Requirements | Sabri Mete Akyüz, Başak Önder, Cahid Arda Öz | 05/10/2022, 23:59 | [#243](https://github.com/bounswe/bounswe2022group7/issues/243) |
+| Review and update the mock-ups | Erim Erkin Doğan, Musa Şimşek, Cahid Arda Öz | 08/10/2022, 23:59 | [#247](https://github.com/bounswe/bounswe2022group7/issues/247) |
 | Review and update the Use Case Diagram | Ali Can Milani, Güney İzol | 08/10/2022, 23:59 | [#248](https://github.com/bounswe/bounswe2022group7/issues/248) |
 | Review and update the Class Diagram | Can Atakan Uğur, Demet Yayla | 08/10/2022, 23:59 | [#239](https://github.com/bounswe/bounswe2022group7/issues/239) |
 | Review and update the Sequence Diagrams | Everyone, on their own diagrams | 09/10/2022, 23:59 | Each member should track the work with their own issues. |
