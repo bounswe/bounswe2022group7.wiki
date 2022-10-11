@@ -1,4 +1,6 @@
 Here you can find weekly effort reports of Ali Can Milani
+
+## Cmpe 352
 <details>
 <summary><strong>Week 1</strong></summary>
 
@@ -122,4 +124,27 @@ Here you can find weekly effort reports of Ali Can Milani
 | Testing endpoints using Postman | 1 hour | Testing | [#211]( https://github.com/bounswe/bounswe2022group7/issues/211), [Postman Results Page](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App---Postman-Results) |
 | Unit testing for Copyright Report endpoints | 2.5 hour | Testing | [#212](https://github.com/bounswe/bounswe2022group7/issues/212) |
 | Reviewing the art items implementations and merging them | 0.5 hours | Review | [#173](https://github.com/bounswe/bounswe2022group7/issues/173), [#206](https://github.com/bounswe/bounswe2022group7/pull/206)
+</details>
+
+***
+
+## Cmpe 451
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|  |  |  |  |
+</details>
+
+***
+
+## Template
+
+<details>
+<summary><strong>Template</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|  |  |  |  |
 </details>
