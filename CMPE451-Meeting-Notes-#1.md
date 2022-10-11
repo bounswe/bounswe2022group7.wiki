@@ -54,7 +54,7 @@ Note Taker: Can Atakan Uğur
 | Review and update the Class Diagram | Can Atakan Uğur, Demet Yayla | 08/10/2022, 23:59 | [#239](https://github.com/bounswe/bounswe2022group7/issues/239) |
 | Review and update the Sequence Diagrams | Everyone, on their own diagrams | 09/10/2022, 23:59 | Each member should track the work with their own issues. |
 | Review and update the Project Plan | Can Atakan Uğur and the Team Leaders* | 10/10/2022, 23:59 | [#241](https://github.com/bounswe/bounswe2022group7/issues/241) |
-| Think of and prepare questions for the Customer Meeting | Cahid Arda Öz, with everyone's contribution | 10/10/2022, 23:59 | - |
+| Think of and prepare questions for the Customer Meeting | Cahid Arda Öz, with everyone's contribution | 10/10/2022, 23:59 | [#242](https://github.com/bounswe/bounswe2022group7/issues/242) |
 
 * For the Team Leaders, please check the relevant table below.
 
