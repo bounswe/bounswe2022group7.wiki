@@ -135,7 +135,8 @@ Here you can find weekly effort reports of Ali Can Milani
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting of the Group | 1.5 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%231) |
-| Review and Update the Use Case Diagram | 1 hour | Documentation | [#248](https://github.com/bounswe/bounswe2022group7/issues/248) |
+| Examining our Repository and our Project | 1 hour | Review| |
+| Reviewing and Update the Use Case Diagram | 1 hour | Documentation | [#248](https://github.com/bounswe/bounswe2022group7/issues/248) |
 </details>
 
 ***
