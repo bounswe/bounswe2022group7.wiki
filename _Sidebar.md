@@ -43,6 +43,7 @@
 - [Musa Şimşek](https://github.com/bounswe/bounswe2022group7/wiki/Musa-%C5%9Eim%C5%9Fek)
 - [Sabri Mete Akyüz](https://github.com/bounswe/bounswe2022group7/wiki/Sabri-Mete-Akyüz)
 - [M. Ekrem Gezgen](https://github.com/bounswe/bounswe2022group7/wiki/M.Ekrem-GEZGEN)
+
 **Former Team Members**
 
 - [~Aziza Mankenova~](https://github.com/bounswe/bounswe2022group7/wiki/Aziza-Mankenova)
