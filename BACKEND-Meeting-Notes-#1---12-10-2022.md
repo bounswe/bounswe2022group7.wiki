@@ -56,7 +56,6 @@ Note Taker: Demet Yayla
 - Rename ForumPost as Post
 - Remove DiscussionForumPage
 - Remove ReplyThread and reorganize the dangling connections.
-- 
 
 ## Conclusions
 - The updates for the communication plan are done.
