@@ -13,13 +13,14 @@ Note Taker: Can Atakan Uğur
 - [X] Demet Yayla
 - [X] Ali Can Milani
 - [X] Musa Şimşek
+- [ ] Enes Aydoğduoğlu
 - [X] Erim Erkin Doğan
 - [X] Güney İzol
-- [X] Aziza Mankenova
 - [X] Atilla Türkmen
 - [X] Can Atakan Uğur
 - [X] Başak Önder
 - [X] Sabri Mete Akyüz
+- [ ] Muhammet Ekrem Gezgen
 
 
 ## Agenda
