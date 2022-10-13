@@ -1,5 +1,7 @@
 Here you can find the weekly effort reports of Can Atakan Uğur.
 
+# CMPE 352
+
 <details>
 <summary><strong>Week 1</strong></summary>
 <br/>
@@ -265,4 +267,44 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 **Summary:** For Milestone 2 deliverable, I pushed my limits both in implementation and documentation. I completed my part in full including testing and documentation. Reviewed the repository, the code, and the application. Documented my work clearly, with details in every step. Played a crucial role while preparing the group deliverables. Apart from those, prepared a detailed and explanatory individual report with utmost meticulosity.
 
 </details>
+
+
+# CMPE 451
+
+<details>
+<summary><strong>Week 1</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+|Team Meeting #1 | 1 hour 30 minutes | Meeting | [Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%231)|
+|Prepare meeting notes for Team Meeting #1| 40 minutes| Documentation | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%231) and the [issue](https://github.com/bounswe/bounswe2022group7/issues/238) for this task. |
+|Update the Class Diagram with Demet Yayla| 1 hour 30 minutes | Meeting & Design | [Revision](https://github.com/bounswe/bounswe2022group7/wiki/Class-Diagram/04bda57e0d18677bd7d7c60d80e98828d021a563) and the [issue](https://github.com/bounswe/bounswe2022group7/issues/245) for tracking|
+|Update the Project Plan | 2 hours 30 minutes | Planning | [Revision](https://github.com/bounswe/bounswe2022group7/wiki/Project-Plan/03d61571239dc664fe6035cd0ea91bb4c6a4b91c) and the [issue](https://github.com/bounswe/bounswe2022group7/issues/245) for tracking|
+|Review if our new team members are added to our Wiki page and make revisions if necessary | 40 minutes | Documentation | [Issue](https://github.com/bounswe/bounswe2022group7/issues/237) and [commit](https://github.com/bounswe/bounswe2022group7/commit/91bf9189b72cecf585fb77281768bd5bac8dbc47) for updating README |
+|Review the Customer Questions| 20 minutes | Design | [Issue comment](https://github.com/bounswe/bounswe2022group7/issues/242#issuecomment-1273758425)|
+|Review the updates in the Sequence Diagram for Discussion Posts | 20 minutes | Design | [Issue comment](https://github.com/bounswe/bounswe2022group7/issues/245#issuecomment-1277495036) | 
+
+
+**Total Time:** 7h 30m
+
+**Summary:** It was a quick start for the new semester. I participated in the revision of new documents and onboarding process for our new friends. I made updates according to our new Requirements and closely followed the process. Therefore, I was able to remember the details of our project and I am now ready for the development.
+
+</details>
+
+<details>
+<summary><strong>Week 2</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+| | | | |
+
+**Total Time:** 
+
+**Summary:** 
+
+</details>
+
+
 
