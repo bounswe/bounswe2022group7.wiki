@@ -22,7 +22,6 @@ Note Taker: Cahid Arda Öz
 - [X] Enes Aydoğduoğlu
 - [X] Erim Erkin Doğan
 - [X] Güney İzol
-- [X] Aziza Mankenova
 - [X] Atilla Türkmen
 - [X] Can Atakan Uğur
 - [X] Başak Önder
