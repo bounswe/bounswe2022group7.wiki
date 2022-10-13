@@ -59,23 +59,27 @@
 
 - [Ali Can Milani](https://github.com/bounswe/bounswe2022group7/wiki/Ali-Can-Milani-(Effort-Tracking))
 - [Atilla Türkmen](https://github.com/bounswe/bounswe2022group7/wiki/Atilla-T%C3%BCrkmen-(Effort-Tracking))
-- [Aziza Mankenova](https://github.com/bounswe/bounswe2022group7/wiki/Aziza-Mankenova-(Effort-Tracking))
 - [Başak Önder](https://github.com/bounswe/bounswe2022group7/wiki/Ba%C5%9Fak-%C3%96nder-(Effort-Tracking))
 - [Cahid Arda Öz](https://github.com/bounswe/bounswe2022group7/wiki/Cahid-Arda-%C3%96z-(Effort-Tracking))
 - [Can Atakan Uğur](https://github.com/bounswe/bounswe2022group7/wiki/Can-Atakan-U%C4%9Fur-(Effort-Tracking))
 - [Demet Yayla](https://github.com/bounswe/bounswe2022group7/wiki/Demet-Yayla-(Effort-Tracking))
 - [Erim Erkin Doğan](https://github.com/bounswe/bounswe2022group7/wiki/Erim-Erkin-Do%C4%9Fan-(Effort-Tracking))
 - [Güney İzol](https://github.com/bounswe/bounswe2022group7/wiki/G%C3%BCney-%C4%B0zol-(Effort-Tracking))
-- [Hasan Bingölbali](https://github.com/bounswe/bounswe2022group7/wiki/Hasan-Bing%C3%B6lbali-(Effort-Tracking))
-- [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2022group7/wiki/Mehmet-Emin-%C4%B0pekdal-(Effort-Tracking))
 - [Musa Şimşek](https://github.com/bounswe/bounswe2022group7/wiki/Musa-%C5%9Eim%C5%9Fek-(Effort-Tracking))
-- [Rafet Oğuz Pançuk](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk-(Effort-Tracking))
 - [Sabri Mete Akyüz](https://github.com/bounswe/bounswe2022group7/wiki/Sabri-Mete-Akyüz-(Effort-Tracking))
+
+**Former Team Members**
+- [~Aziza Mankenova~](https://github.com/bounswe/bounswe2022group7/wiki/Aziza-Mankenova-(Effort-Tracking))
+- [~Hasan Bingölbali~](https://github.com/bounswe/bounswe2022group7/wiki/Hasan-Bing%C3%B6lbali-(Effort-Tracking))
+- [~Mehmet Emin İpekdal~](https://github.com/bounswe/bounswe2022group7/wiki/Mehmet-Emin-%C4%B0pekdal-(Effort-Tracking))
+- [~Rafet Oğuz Pançuk~](https://github.com/bounswe/bounswe2022group7/wiki/Rafet-O%C4%9Fuz-Pan%C3%A7uk-(Effort-Tracking))
+
 
 </details>
 
 <details>
-<summary><h3> 🛠 Practice App - ArtShare</h3></summary>
+<summary><strong> 🛠 Practice App - ArtShare</strong></summary>
+<br/>
 
 - [ArtShare Application Link](http://3.121.123.234/)
 - [Practice App - Requirements](https://github.com/bounswe/bounswe2022group7/wiki/Practice-App-Requirements)
