@@ -87,3 +87,26 @@ Here you can find weekly effort reports of Musa Şimşek
 | Revision of Scenarios and Mockups | 70 minutes | Design | [#247](https://github.com/bounswe/bounswe2022group7/issues/247) |
 
 </details>
+
+
+<details>
+
+<summary><strong>Week 2</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended the meeting on Tuesdays | 90 minutes | meeting |  |
+| Completed tutorials of this week needed for mobile developing | 150 minutes | practice |  |
+</details>
+
+
+
+
+# Template
+<details>
+<summary><strong>Template</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|  |  |  |  |
+</details>
