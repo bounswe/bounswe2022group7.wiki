@@ -160,6 +160,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Attended weekly meeting on tuesday | 90 minutes | meeting |  |
 | Prepared meeting report for our meeting on tuesday | 60 minutes | documentation | [#249](https://github.com/bounswe/bounswe2022group7/issues/249) |
 </details>
+| Attended the frontend team meeting and wrote [the report on wiki](https://github.com/bounswe/bounswe2022group7/wiki/FRONTEND-Meeting-Notes-%231---15-10-2022). Planned the system requirements revision during the meeting. | 120 minutes | Meeting & Documentation | [#254](https://github.com/bounswe/bounswe2022group7/issues/254) |
 
 # Template
 
