@@ -40,9 +40,9 @@ Note Taker: Demet Yayla
 | Item | Responsible Person | Due Date | Relevant Issue |
 | - | - | - | - |
 |Class diagram will be fixed according to Class Diagram Updates.|Demet Yayla|15/10/2022 23.59| |
-|Event class is to be written.||16/10/2022 23.59||
-|ArtItem class is to be written.||16/10/2022 23.59||
-|PhysicalExhibition class is to be written.||16/10/2022 23.59||
+|Event class is to be written.|Demet Yayla|16/10/2022 23.59||
+|ArtItem class is to be written.|Demet Yayla|16/10/2022 23.59||
+|PhysicalExhibition class is to be written.|Demet Yayla|16/10/2022 23.59||
 |OnlineGallery class is to be written.||16/10/2022 23.59||
 |ArtItemInfo class is to be written.||16/10/2022 23.59||
 |EventInfo class is to be written.||16/10/2022 23.59||
