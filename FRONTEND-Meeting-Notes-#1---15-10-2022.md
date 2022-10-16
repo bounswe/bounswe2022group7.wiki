@@ -58,9 +58,9 @@ Action Items
 
 ## Action Items
 
-| Item | Responsible Person | Due Date | Relevant Issue |
+| Item | Responsible Person | Due Date | Relevant Issue | 
 | - | - | - | - |
-| Implementing the changes planned in the system requirements section | Güney İzol | 17.10.2022 |  |
+| Implementing the changes planned in the system requirements section | Güney İzol | 17.10.2022 | [#254](https://github.com/bounswe/bounswe2022group7/issues/254) |
 
 ## Conclusions
 
