@@ -37,20 +37,20 @@ Note Taker: Demet Yayla
 
 ## Action Items
 
-| Item | Responsible Person | Due Date | Relevant Issue |
-| - | - | - | - |
-|Class diagram will be fixed according to Class Diagram Updates.|Demet Yayla|15/10/2022 23.59| |
-|Event class is to be written.|Demet Yayla|16/10/2022 23.59||
-|ArtItem class is to be written.|Demet Yayla|16/10/2022 23.59||
-|PhysicalExhibition class is to be written.|Demet Yayla|16/10/2022 23.59||
-|OnlineGallery class is to be written.||16/10/2022 23.59||
-|ArtItemInfo class is to be written.||16/10/2022 23.59||
-|EventInfo class is to be written.||16/10/2022 23.59||
-|Reply class is to be written.||16/10/2022 23.59||
-|ReplyReport is to be written||16/10/2022 23.59||
-|Backend code initialization is to be done.|Sabri Mete Akyüz|14/10/2022 23.59||
-|Dockerization of backend.|Başak Önder|16/10/2022 23.59||
-|Set the database and do the dockerization for it.||15/10/2022 23.59||
+| Item | Responsible Person | Due Date |
+| - | - | - |
+|Class diagram will be fixed according to Class Diagram Updates.|Demet Yayla|15/10/2022 23.59|
+|Event class is to be written.|Demet Yayla|16/10/2022 23.59|
+|ArtItem class is to be written.|Demet Yayla|16/10/2022 23.59|
+|PhysicalExhibition class is to be written.|Demet Yayla|16/10/2022 23.59|
+|OnlineGallery class is to be written.||16/10/2022 23.59|
+|ArtItemInfo class is to be written.||16/10/2022 23.59|
+|EventInfo class is to be written.||16/10/2022 23.59|
+|Reply class is to be written.||16/10/2022 23.59|
+|ReplyReport is to be written||16/10/2022 23.59|
+|Backend code initialization is to be done.|Sabri Mete Akyüz|14/10/2022 23.59|
+|Dockerization of backend.|Başak Önder|16/10/2022 23.59|
+|Set the database and do the dockerization for it.||15/10/2022 23.59|
 
 ## Class Diagram Updates:
 - Rename ForumPost as Post
