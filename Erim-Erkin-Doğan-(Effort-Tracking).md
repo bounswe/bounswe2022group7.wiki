@@ -188,3 +188,14 @@ PR and code reviews | 4 hours | Review | PRs: [#179](https://github.com/bounswe/
 
 
 </details>
+
+<details>
+<summary><strong>Week 2</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Relevant Links** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended weekly meeting on tuesday | 90 minutes | Meeting | [CMPE451 Meeting Notes #2](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%232)|
+| Front-end team meeting, revision of system requirements | 60 minutes | Meetin, Documentation | [#247](https://github.com/bounswe/bounswe2022group7/issues/254), [FRONTEND Meeting Notes #1](https://github.com/bounswe/bounswe2022group7/wiki/FRONTEND-Meeting-Notes-%231---15-10-2022) |
+
+
+</details>
