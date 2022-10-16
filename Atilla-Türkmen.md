@@ -1,5 +1,5 @@
 ## About
-3rd year Computer Engineering student at Boğaziçi University.
+Computer Engineering student at Boğaziçi University.
 
 ## Contacts
 - Email: atilla.turkmen@boun.edu.tr
