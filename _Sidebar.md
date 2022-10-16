@@ -34,7 +34,7 @@
   - [FRONTEND Meeting Notes #1 - 15/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/FRONTEND-Meeting-Notes-%231---15-10-2022)
 
   <u>Mobile Team Meetings</u>
-  - ...
+  - [MOBILE Meeting Notes #1 - 16/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE--Meeting-Notes-%231)
 
 </details>
 
