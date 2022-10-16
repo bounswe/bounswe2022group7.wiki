@@ -45,8 +45,8 @@ Note Taker: Demet Yayla
 |PhysicalExhibition class is to be written.|Demet Yayla|16/10/2022 23.59|
 |OnlineGallery class is to be written.|Başak Önder|18/10/2022 23.59|
 |ArtItemInfo class is to be written.|Başak Önder|18/10/2022 23.59|
-|EventInfo class is to be written.|Sabri Mete Akyüz|16/10/2022 23.59|
-|Comment class is to be written.|Sabri Mete Akyüz|16/10/2022 23.59|
+|EventInfo class is to be written.||16/10/2022 23.59|
+|Comment class is to be written.||16/10/2022 23.59|
 |CommentReport is to be written||16/10/2022 23.59|
 |Backend code initialization is to be done.|Sabri Mete Akyüz|14/10/2022 23.59|
 |Dockerization of backend.|Başak Önder|18/10/2022 23.59|
