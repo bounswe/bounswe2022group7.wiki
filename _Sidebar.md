@@ -22,10 +22,20 @@
 - [Meeting Notes #15 - 18/05/2022](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2315)
 
 **CMPE 451**
-- [CMPE451 Meeting Notes #1 - 04/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%231)
-- [CMPE451 Meeting Notes #2 - 11/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%232)
-- [BACKEND Meeting Notes #3 - 12/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%231---12-10-2022)
-- [FRONTEND Meeting Notes #1 - 15/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/FRONTEND-Meeting-Notes-%231---15-10-2022)
+
+  <u>General Meetings</u>
+  - [CMPE451 Meeting Notes #1 - 04/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%231)
+  - [CMPE451 Meeting Notes #2 - 11/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%232)
+
+  <u>Backend Team Meetings</u>
+  - [BACKEND Meeting Notes #3 - 12/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%231---12-10-2022)
+
+  <u>Frontend Team Meetings</u>
+  - [FRONTEND Meeting Notes #1 - 15/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/FRONTEND-Meeting-Notes-%231---15-10-2022)
+
+  <u>Mobile Team Meetings</u>
+  - ...
+
 </details>
 
 <details>
