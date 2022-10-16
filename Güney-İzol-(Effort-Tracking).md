@@ -1,4 +1,6 @@
 Here you can find weekly effort reports of Güney İzol
+# CMPE 352
+
 <details>
 <summary><strong>Week 1</strong></summary>
 
@@ -125,5 +127,27 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 | -------- | ------------ | ---------------- |
 | Keep learning Flask framework | 5 hours | Implementation |
 | [Change](https://github.com/bounswe/bounswe2022group7/pull/160) signup and login endpoints from session-based authentication to token-based authentication | 3 hours | Implementation |
+
+</details>
+
+# CMPE 451
+
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Review the use case diagram | 1 hour | Documentation |
+| Set up and configure the frontend development branch | 4 hours | Development & Configuration |
+
+</details>
+
+<details>
+<summary><strong>Week 2</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Implement an example React component and a corresponding test with Jest | 3 hours | Development |
+| Implement the main navigation of the Home Page | 2 hours | Development |
 
 </details>
