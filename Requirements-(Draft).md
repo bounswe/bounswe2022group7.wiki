@@ -185,13 +185,13 @@
 * 1.2.1.3: System shall keep track of *number of followers, number of copyrighted items and number of art exhibitions*. Using these data, system shall calculate a **popularity level**.
 * 1.2.1.6: System shall enable or disable a user's certain activities according to the user's level.
 
-### 1.2.3 Events
+### 1.2.2 Events
 
-* 1.2.3.1: System shall keep track of the geotagging information of the physically held events. This information will be used to infer the location of the events by search engine.
+* 1.2.2.1: System shall keep track of the geotagging information of the physically held events. This information will be used to infer the location of the events by search engine.
 
-### 1.2.5 Account Verification
+### 1.2.3 Account Verification
 
-* 1.2.5.1: When a user or an artist applies to be verified, system shall be able to verify their account based on calculated artistic values. (See the glossary for the definition of artistic values and the factors that affect the calculations.)
+* 1.2.3.1: When a user or an artist applies to be verified, system shall be able to verify their account based on calculated artistic values. (See the glossary for the definition of artistic values and the factors that affect the calculations.)
 
 ### 1.2.6 Bidding
 * 1.2.6.1: System shall provide a deadline mechanism for the completion of the asset exchange between the artist and the user who made the winning offer.
