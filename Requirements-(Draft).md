@@ -48,7 +48,7 @@
 * **Registered User/Artist**: Users or artists who have signed in with an email address and password to the platform.
 * **User Level**: A number every user has that is calculated by using the user's interaction and popularity levels.
 * **Verified Account**: A user account verified on the user's demand according to the calculated artistic values.
-* **Comment**: A comment of strings. It either represents a comment in comments section which belongs to an art item, an exhibition or a post on the discussion forum
+* **Comment**: A comment of strings. It either represents a comment in comments section which belongs to an art item, an exhibition or a post on the discussion page
 * **Reply**: A comment written by a registered user under a comment referencing the parent comment.
 
 
@@ -80,10 +80,10 @@
 ### 1.1.4 Comments
 
 * 1.1.4.1: Registered users and artists shall be able to view and reply to comments that belong to art items or exhibitions
-* 1.1.4.2: Registered users and artists shall be able to create comments on the discussion forum.
-   * 1.1.4.2.1: Registered users and artists shall be able to edit their comments in the discussion forum.
-   * 1.1.4.2.2: Registered users and artists shall be able to remove their comments in the discussion forum.
-* 1.1.4.3: Registered users and artists shall be able to reply to comments in the discussion forum.
+* 1.1.4.2: Registered users and artists shall be able to create comments on the discussion page.
+   * 1.1.4.2.1: Registered users and artists shall be able to edit their comments in the discussion page.
+   * 1.1.4.2.2: Registered users and artists shall be able to remove their comments in the discussion page.
+* 1.1.4.3: Registered users and artists shall be able to reply to comments in the discussion page.
    * 1.1.4.3.1: Registered users and artists shall be able to edit their replies under comments.
    * 1.1.4.3.2: Registered users and artists shall be able to remove their replies under comments.
    * 1.1.4.3.3: Registered users and artists shall be able to upvote and downvote replies.
@@ -164,7 +164,7 @@
 * 1.1.13.3: Registered users shall be able to bookmark discussion comments, art items, exhibitions and online galleries.
 
 ### 1.1.14 Search and Filter
-* 1.1.14.1: Guest and registered users shall be able to use the search bar to semantically search for exhibitions, art items, users, comments on the discussion forum
+* 1.1.14.1: Guest and registered users shall be able to use the search bar to semantically search for exhibitions, art items, users, comments on the discussion page
 * 1.1.14.2: Guest and registered users shall be able to filter the search results based on artist, location, date.
 
 ### 1.1.15 Admin User
