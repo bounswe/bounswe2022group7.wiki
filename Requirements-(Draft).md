@@ -183,26 +183,11 @@
     * 1.2.1.2.1: Replies under threads shall be tracked.
     * 1.2.1.2.2: threads about exhibitions, online galleries, collections or pieces of art shall be tracked.
 * 1.2.1.3: System shall keep track of *number of followers, number of copyrighted items and number of art exhibitions*. Using these data, system shall calculate a **popularity level**.
-* 1.2.1.4: System shall calculate a user **level** for each user using the interaction and popularity levels. The level shall be invisible to everybody but the user itself.
-* 1.2.1.5: System shall keep track of users' activities.
 * 1.2.1.6: System shall enable or disable a user's certain activities according to the user's level.
-
-### 1.2.2 Threads
-
-* 1.2.2.1: System shall include a text editor for creating entries on the threads.
 
 ### 1.2.3 Events
 
 * 1.2.3.1: System shall keep track of the geotagging information of the physically held events. This information will be used to infer the location of the events by search engine.
-* 1.2.3.2: System shall only allow the users who created the event to edit it.
-* 1.2.3.3: System shall only allow the users who created the event to remove it. 
-* 1.2.3.4: System shall keep track of participating users.
-
-### 1.2.4 Copyright
-
-* 1.2.4.1: System shall be able to issue copyright protection for the art items
-* 1.2.4.2: System shall be able to provide the users with a way to send their reports about copyright infringements.
-* 1.2.4.3: After considerations, system shall immediately remove the post that is deemed to be violating the copyrights of the original artist.
 
 ### 1.2.5 Account Verification
 
