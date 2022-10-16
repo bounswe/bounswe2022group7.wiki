@@ -5,7 +5,7 @@
     * [1.1.1. Sign Up](#111-sign-up)
     * [1.1.2. Sign In](#112-sign-in)
     * [1.1.3. Guest Users](#113-guest-users)
-    * [1.1.4. Threads](#114-threads)
+    * [1.1.4. Comments](#114-Comments)
     * [1.1.5. Events](#115-events)
     * [1.1.6. Copyright](#116-copyright)
     * [1.1.7. Account Verification](#117-account-verification)
@@ -20,7 +20,7 @@
 
   * [1.2. System Requirements](#12-system-requirements)
     * [1.2.1. Registered User/Artist Data](#121-registered-userartist-data)
-    * [1.2.2. Threads](#122-threads)
+    * [1.2.2. Comments](#122-comments)
     * [1.2.3. Events](#123-events)
     * [1.2.4. Copyright](#124-copyright)
     * [1.2.5. Account Verification](#125-account-verification)
@@ -48,8 +48,8 @@
 * **Registered User/Artist**: Users or artists who have signed in with an email address and password to the platform.
 * **User Level**: A number every user has that is calculated by using the user's interaction and popularity levels.
 * **Verified Account**: A user account verified on the user's demand according to the calculated artistic values.
-* **Thread**: A thread of strings. It either represents a comment section which belongs to an art item, an exhibition or a post on the discussion forum
-* **Reply**: A reply written by a registered user under a thread.
+* **Comment**: A comment of strings. It either represents a comment in comments section which belongs to an art item, an exhibition or a post on the discussion forum
+* **Reply**: A comment written by a registered user under a comment referencing the parent comment.
 
 
 
@@ -77,15 +77,15 @@
 * 1.1.3.2: Guest Users shall be able to use the search/filter functionality.
 * 1.1.3.3: Guest Users shall not be able to make any changes in the state of the system.
 
-### 1.1.4 Threads
+### 1.1.4 Comments
 
-* 1.1.4.1: Registered users and artists shall be able to view and reply to threads that belong to art items or exhibitions
-* 1.1.4.2: Registered users and artists shall be able to create threads on the discussion forum.
-   * 1.1.4.2.1: Registered users and artists shall be able to edit their threads in the discussion forum.
-   * 1.1.4.2.2: Registered users and artists shall be able to remove their threads in the discussion forum.
-* 1.1.4.3: Registered users and artists shall be able to reply to threads in the discussion forum.
-   * 1.1.4.3.1: Registered users and artists shall be able to edit their replies under threads.
-   * 1.1.4.3.2: Registered users and artists shall be able to remove their replies under threads.
+* 1.1.4.1: Registered users and artists shall be able to view and reply to comments that belong to art items or exhibitions
+* 1.1.4.2: Registered users and artists shall be able to create comments on the discussion forum.
+   * 1.1.4.2.1: Registered users and artists shall be able to edit their comments in the discussion forum.
+   * 1.1.4.2.2: Registered users and artists shall be able to remove their comments in the discussion forum.
+* 1.1.4.3: Registered users and artists shall be able to reply to comments in the discussion forum.
+   * 1.1.4.3.1: Registered users and artists shall be able to edit their replies under comments.
+   * 1.1.4.3.2: Registered users and artists shall be able to remove their replies under comments.
    * 1.1.4.3.3: Registered users and artists shall be able to upvote and downvote replies.
 
 ### 1.1.5 Events
@@ -154,17 +154,17 @@
 
 ### 1.1.13 Annotations
 * 1.1.13.1: Registered users shall be able to annotate text segments with corresponding links.
-    * 1.1.13.1.2: Registered users shall be able to annotate text segments in replies in threads sections.
+    * 1.1.13.1.2: Registered users shall be able to annotate text segments in replies in comments.
     * 1.1.13.1.3: Artists shall be able to annotate text segments in their own exhibition descriptions and online gallery descriptions.
     * 1.1.13.1.4: Artists shall be able to annotate text segments in their own art item descriptions.
 * 1.1.13.2: Registered users shall be able to annotate various content by adding custom labels.
-    * 1.1.13.2.1: Registered users shall be able to label discussion threads.
+    * 1.1.13.2.1: Registered users shall be able to label discussion comments.
     * 1.1.13.2.2: Artists shall be able to label their own exhibition and online galleries.
     * 1.1.13.2.3: Artists shall be able to label their own art items.
-* 1.1.13.3: Registered users shall be able to bookmark discussion threads, art items, exhibitions and online galleries.
+* 1.1.13.3: Registered users shall be able to bookmark discussion comments, art items, exhibitions and online galleries.
 
 ### 1.1.14 Search and Filter
-* 1.1.14.1: Guest and registered users shall be able to use the search bar to semantically search for exhibitions, art items, users, threads on the discussion forum
+* 1.1.14.1: Guest and registered users shall be able to use the search bar to semantically search for exhibitions, art items, users, comments on the discussion forum
 * 1.1.14.2: Guest and registered users shall be able to filter the search results based on artist, location, date.
 
 ### 1.1.15 Admin User
@@ -172,7 +172,7 @@
 * 1.1.15.1: Admin user shall be able to view the copyright infringement reports.
 * 1.1.15.2: Admin user shall be able to accept or reject a copyright infringement report. When the report is accepted, the art item will be removed.
 * 1.1.15.3: Admin user shall be able to remove events from the platform.
-* 1.1.15.4: Admin user shall be able to remove replies from threads.
+* 1.1.15.4: Admin user shall be able to remove replies from comments.
 
 ## 1.2 System Requirements
 
@@ -180,8 +180,8 @@
 
 * 1.2.1.1: System shall keep track of the artists followed by the user or artist.
 * 1.2.1.2: System shall track certain activities and calculate **interaction level**. 
-    * 1.2.1.2.1: Replies under threads shall be tracked.
-    * 1.2.1.2.2: threads about exhibitions, online galleries, collections or pieces of art shall be tracked.
+    * 1.2.1.2.1: Replies under comments shall be tracked.
+    * 1.2.1.2.2: comments about exhibitions, online galleries, collections or pieces of art shall be tracked.
 * 1.2.1.3: System shall keep track of *number of followers, number of copyrighted items and number of art exhibitions*. Using these data, system shall calculate a **popularity level**.
 * 1.2.1.6: System shall enable or disable a user's certain activities according to the user's level.
 
@@ -216,14 +216,14 @@
 
 ### 1.2.9 Annotations
 * 1.2.9.1: System shall allow registered users to create hyperlink for a text segment that they write.
-    * 1.2.9.1.2: System shall allow registered users to create hyperlink for a text segment that they write in threads.
+    * 1.2.9.1.2: System shall allow registered users to create hyperlink for a text segment that they write in comments.
     * 1.2.9.1.3: System shall allow artists to create hyperlink for a text segment they write in their own exhibitions' descriptions and online galleries' descriptions.
     * 1.2.9.1.4: System shall allow artists to create hyperlink for a text segment they write in their own art items' descriptions.
 * 1.2.9.2: System shall allow registered users to annotate content with customized textual data.
-    * 1.2.9.2.1: System shall allow registered users to annotate discussion threads they create with corresponding customized textual data.
+    * 1.2.9.2.1: System shall allow registered users to annotate discussion comments they create with corresponding customized textual data.
     * 1.2.9.2.2: System shall allow registered users to annotate the exhibitions and online galleries they create with corresponding customized textual data.
     * 1.2.9.2.3: System shall allow registered users to annotate their own art items with corresponding customized textual data.
-* 1.2.9.1.3: System shall allow registered users to bookmark discussion threads, art items, exhibitions and online galleries. 
+* 1.2.9.1.3: System shall allow registered users to bookmark discussion comments, art items, exhibitions and online galleries. 
 
 ### 1.2.10 Search and Filter
 * 1.2.10.1: System shall include a semantic search system that associates a query with content on the website based on similarity. Content of the website refers to the exhibitions, art items, uesrs and discussions.
