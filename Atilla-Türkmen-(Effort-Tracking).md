@@ -1,4 +1,7 @@
 Here you can find weekly effort reports of Atilla Türkmen
+
+## CmpE 352
+
 <details>
 <summary><strong>Week 1</strong></summary>
 
@@ -125,4 +128,27 @@ Here you can find weekly effort reports of Atilla Türkmen
 |Attended [15. Team Meeting](https://github.com/bounswe/bounswe2022group7/wiki/Meeting-Notes-%2315)|80 mins|Meeting|-|
 |Fill personal contribution table in group deliverable|30 mins|Documentation|[Issue](https://github.com/bounswe/bounswe2022group7/issues/230)|
 |Make individual deliverable|180 mins|Documentation||
+</details>
+
+## CmpE 451
+
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended the first meeting|90 minutes|Meeting|[Meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%231)|
+|Updated the project plan|120 minutes|Planning|[241](https://github.com/bounswe/bounswe2022group7/issues/241)|
+</details>
+
+<details>
+<summary><strong>Week 2</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended weekly meeting on tuesday|90 mins|Meeting|[Meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%232)| 
+|Android Studio and Flutter setup|30 mins|Workflow|-| 
+|Created android branch and a new flutter project|20 mins|Development|[255](https://github.com/bounswe/bounswe2022group7/issues/255)| 
+|Attended mobile team meeting|60 mins|Meeting|-| 
+|Created folder structure and implemented an example page navigation|60 mins|Development|[258](https://github.com/bounswe/bounswe2022group7/issues/258)| 
 </details>
