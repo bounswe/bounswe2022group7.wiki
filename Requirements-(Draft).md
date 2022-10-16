@@ -193,41 +193,23 @@
 
 * 1.2.3.1: When a user or an artist applies to be verified, system shall be able to verify their account based on calculated artistic values. (See the glossary for the definition of artistic values and the factors that affect the calculations.)
 
-### 1.2.6 Bidding
-* 1.2.6.1: System shall provide a deadline mechanism for the completion of the asset exchange between the artist and the user who made the winning offer.
-    * 1.2.6.1.1: After the auction, system shall make artist and client agree on the deadline of the transfer.
-    * 1.2.6.1.2: System shall punish the bidder if s/he does not complete the payment until the deadline.
-* 1.2.6.1.2: After the completion of the exchange, the artist shall be able to mark the auction as "Sold".
-* 1.2.6.1.3: System shall show that the auction is now completed if it is marked as "Sold" by the artist.
+### 1.2.4 Bidding
+* 1.2.4.1: System shall end the auction after some time, say 1 day
 
-### 1.2.7 Recommendation
+### 1.2.5 Recommendation
 
-* 1.2.7.1: System shall be able to recommend users artworks or artists based on their activities
-* 1.2.7.2: System shall be able to recommend the user events using the data about the events attended by the user.
+* 1.2.5.1: System shall be able to recommend users artworks or artists based on their activities
+* 1.2.5.2: System shall be able to recommend the user events using the data about the events attended by the user.
 
-### 1.2.8 Artistic Value Calculation
-* 1.2.8.1: System shall calculate artistic values of its users so that additional functionalities are provided to those users who have sufficient artistic value.
-    * 1.2.8.1.1: The artistic value calculations include the number of online galleries hosted and the interaction those online galleries have got
-    * 1.2.8.1.2: The artistic value calculations include the number of physical exhibitions attended and the interest in those physical exhibitions
-    * 1.2.8.1.3: The artistic value calculations include the number of artworks published on the online platform and the interaction those artworks have got
-    * 1.2.8.1.4: The artistic value calculations include the participation in the discussions that take place on the online platform
+### 1.2.6 Artistic Value Calculation
+* 1.2.6.1: System shall calculate artistic values of its users so that additional functionalities are provided to those users who have sufficient artistic value.
+    * 1.2.6.1.1: The artistic value calculations include the number of online galleries hosted and the interaction those online galleries have got
+    * 1.2.6.1.2: The artistic value calculations include the number of physical exhibitions attended and the interest in those physical exhibitions
+    * 1.2.6.1.3: The artistic value calculations include the number of artworks published on the online platform and the interaction those artworks have got
+    * 1.2.6.1.4: The artistic value calculations include the participation in the discussions that take place on the online platform
 
-* 1.2.8.2: Custom coefficients shall be used to calculate a user's activity points.
+* 1.2.6.2: Custom coefficients shall be used to calculate a user's activity points.
 
-### 1.2.9 Annotations
-* 1.2.9.1: System shall allow registered users to create hyperlink for a text segment that they write.
-    * 1.2.9.1.2: System shall allow registered users to create hyperlink for a text segment that they write in comments.
-    * 1.2.9.1.3: System shall allow artists to create hyperlink for a text segment they write in their own exhibitions' descriptions and online galleries' descriptions.
-    * 1.2.9.1.4: System shall allow artists to create hyperlink for a text segment they write in their own art items' descriptions.
-* 1.2.9.2: System shall allow registered users to annotate content with customized textual data.
-    * 1.2.9.2.1: System shall allow registered users to annotate discussion comments they create with corresponding customized textual data.
-    * 1.2.9.2.2: System shall allow registered users to annotate the exhibitions and online galleries they create with corresponding customized textual data.
-    * 1.2.9.2.3: System shall allow registered users to annotate their own art items with corresponding customized textual data.
-* 1.2.9.1.3: System shall allow registered users to bookmark discussion comments, art items, exhibitions and online galleries. 
-
-### 1.2.10 Search and Filter
-* 1.2.10.1: System shall include a semantic search system that associates a query with content on the website based on similarity. Content of the website refers to the exhibitions, art items, uesrs and discussions.
-* 1.2.10.2: System shall be able to filter semantic search results based on different features. These features shall include: location, date, artist.
 
 # 2\. Non-Functional Requirements
 
