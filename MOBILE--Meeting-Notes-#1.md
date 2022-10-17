@@ -35,10 +35,10 @@ Note Taker: Can Atakan Uğur
 | Item | Responsible Person | Due Date | Relevant Issue |
 | - | - | - | - |
 | Make research on Testing in Flutter | Musa Şimşek | 17/10/2022, 18:00 | |
-| Implement Home Page | Can Atakan Uğur | 17/10/2022, 23:59 | |
-| Implement Login Page | Ali Can Milani | 17/10/2022, 23:59 | |
-| Implement Register Page | Atilla Türkmen | 17/10/2022, 23:59 | |
-| Implement Profile Page | Musa Şimşek | 17/10/2022, 23:59 | |
+| Implement Home Page | Can Atakan Uğur, *Musa Şimşek (Reviewer)* | 17/10/2022, 23:59 | |
+| Implement Login Page | Ali Can Milani, *Atilla Türkmen (Reviewer)* | 17/10/2022, 23:59 | |
+| Implement Register Page | Atilla Türkmen, *Ali Can Milani (Reviewer)* | 17/10/2022, 23:59 | |
+| Implement Profile Page | Musa Şimşek, *Can Atakan Uğur (Reviewer)*| 17/10/2022, 23:59 | |
 | Write tests for their implementation | Everyone, for their own code | 17/10/2022, 23:59 | |
 
 
