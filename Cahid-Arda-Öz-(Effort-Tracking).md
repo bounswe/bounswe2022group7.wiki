@@ -163,6 +163,15 @@ Here you can find weekly effort reports of Cahid Arda Öz
 
 </details>
 
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Research on annotations. Found [annotator](http://annotatorjs.org/) after some going down the rabbit whole and used the demo in its release to test the text annotations. Attempted to use image annotations. Found [a document](https://it-dev.mpiwg-berlin.mpg.de/tracs/Annotations/wiki/json-annotation-format) showing how image annotations are saved as JSON. | 90 minutes | Research | - |
+
+</details>
+
 # Template
 
 <details>
