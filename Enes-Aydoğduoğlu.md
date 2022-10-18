@@ -1,4 +1,4 @@
-#About
+# About
 
 Hi! My name is Enes Aydoğduoğlu. I am a senior computer engineering student at Bogazici University.
 
