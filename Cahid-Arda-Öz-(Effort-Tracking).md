@@ -169,8 +169,8 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Research on annotations. Found [annotator](http://annotatorjs.org/) after some going down the rabbit whole and used the demo in its release to test the text annotations. Attempted to use image annotations. Found [a document](https://it-dev.mpiwg-berlin.mpg.de/tracs/Annotations/wiki/json-annotation-format) showing how image annotations are saved as JSON. | 90 minutes | Research | - |
-| Implemented router for the frontend | 180 minutes | Implementation | [#268](https://github.com/bounswe/bounswe2022group7/issues/#268), [#269](https://github.com/bounswe/bounswe2022group7/pull/269) |
-| Implemented comment section for the frontend | 180 minutes | Implementation | [#270](https://github.com/bounswe/bounswe2022group7/issues/#270), [#269](https://github.com/bounswe/bounswe2022group7/pull/269) |
+| Implemented router for the frontend | 180 minutes | Implementation | [#268](https://github.com/bounswe/bounswe2022group7/issues/268), [#269](https://github.com/bounswe/bounswe2022group7/pull/269) |
+| Implemented comment section for the frontend | 180 minutes | Implementation | [#270](https://github.com/bounswe/bounswe2022group7/issues/270), [#269](https://github.com/bounswe/bounswe2022group7/pull/269) |
 
 </details>
 
