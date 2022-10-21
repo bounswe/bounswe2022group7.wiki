@@ -149,6 +149,14 @@ Here you can find weekly effort reports of Atilla Türkmen
 |Attended weekly meeting on tuesday|90 mins|Meeting|[Meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%232)| 
 |Android Studio and Flutter setup|30 mins|Workflow|-| 
 |Created android branch and a new flutter project|20 mins|Development|[255](https://github.com/bounswe/bounswe2022group7/issues/255)| 
-|Attended mobile team meeting|60 mins|Meeting|-| 
+|Attended mobile team meeting|60 mins|Meeting|[Meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE--Meeting-Notes-%231)| 
 |Created folder structure and implemented an example page navigation|60 mins|Development|[258](https://github.com/bounswe/bounswe2022group7/issues/258)| 
+</details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Implemented the register page of the mobile application|180 mins|Development|[263](https://github.com/bounswe/bounswe2022group7/issues/263)| 
 </details>
