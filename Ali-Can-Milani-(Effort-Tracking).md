@@ -146,6 +146,8 @@ Here you can find weekly effort reports of Ali Can Milani
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting of the Group | 1.5 hour | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%232) |
 | Setting up Android Studio and Flutter | 1 hour | Workflow| |
+| Learning Flutter | 2.5 hour | Research| |
+
 </details>
 
 <details>
@@ -154,6 +156,8 @@ Here you can find weekly effort reports of Ali Can Milani
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Reviewing and merging the register page | 1 hour | Workflow|  [#263](https://github.com/bounswe/bounswe2022group7/issues/263), [#267](https://github.com/bounswe/bounswe2022group7/pull/267) |
+| Implementing the Login Page | 2.5 hours | Workflow | [#280](https://github.com/bounswe/bounswe2022group7/issues/280), [#281](https://github.com/bounswe/bounswe2022group7/pull/281) |
+
 </details>
 
 ***
