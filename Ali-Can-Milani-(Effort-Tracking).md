@@ -148,6 +148,14 @@ Here you can find weekly effort reports of Ali Can Milani
 | Setting up Android Studio and Flutter | 1 hour | Workflow| |
 </details>
 
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|  |  |  |  |
+</details>
+
 ***
 
 ## Template
