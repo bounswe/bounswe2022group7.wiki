@@ -153,7 +153,7 @@ Here you can find weekly effort reports of Ali Can Milani
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-|  |  |  |  |
+| Reviewing and merging the register page | 1 hour | Workflow|  [#263](https://github.com/bounswe/bounswe2022group7/issues/263), [#267](https://github.com/bounswe/bounswe2022group7/pull/267) |
 </details>
 
 ***
