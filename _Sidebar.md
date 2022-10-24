@@ -37,6 +37,8 @@
 
   <u>Mobile Team Meetings</u>
   - [MOBILE Meeting Notes #1 - 16/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE--Meeting-Notes-%231)
+  - [MOBILE Meeting Notes #2 - 24/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%232)
+
 
 </details>
 
