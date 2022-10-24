@@ -172,6 +172,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Implemented router for the frontend | 180 minutes | Implementation | [#268](https://github.com/bounswe/bounswe2022group7/issues/268), [#269](https://github.com/bounswe/bounswe2022group7/pull/269) |
 | Implemented comment section for the frontend | 180 minutes | Implementation | [#270](https://github.com/bounswe/bounswe2022group7/issues/270), [#269](https://github.com/bounswe/bounswe2022group7/pull/269) |
 | Implemented signup and signin pages. Had to learn about handling user inputs and button submits with react hooks. | 180 minutes | Implementation | [#284](https://github.com/bounswe/bounswe2022group7/issues/284), [#288](https://github.com/bounswe/bounswe2022group7/pull/288) |
+| Extended the Comment component by replacing it with UserCard component. Created the art item page with mock data using the UserCard component to demonstrate it. Had to learn more about hooks and how buttons work |  240 minutes | Implementation | [#289](https://github.com/bounswe/bounswe2022group7/issues/289) |
 
 </details>
 
