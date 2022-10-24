@@ -68,7 +68,7 @@
 * 1.1.1.8: Users shall be able to delete their accounts without any requisites, anytime.
 
 ### 1.1.2. Sign In
-* 1.1.2.1: Users shall be able to sign in using their email and password combination, or username and password combination.
+* 1.1.2.1: Users shall be able to sign in using their email and password combination.
 * 1.1.2.2: Users shall be able to sign out without a restriction.
 * 1.1.2.3: Users shall be able to use "Remember Me" option when signing in. This way, they will automatically be signed in when they access the platform.
 
