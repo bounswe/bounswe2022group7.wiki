@@ -26,6 +26,7 @@
   <u>General Meetings</u>
   - [CMPE451 Meeting Notes #1 - 04/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%231)
   - [CMPE451 Meeting Notes #2 - 11/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%232)
+  - [CMPE451 Meeting Notes #3 - 25/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%233)
 
   <u>Backend Team Meetings</u>
   - [BACKEND Meeting Notes #1 - 12/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%231---12-10-2022)
