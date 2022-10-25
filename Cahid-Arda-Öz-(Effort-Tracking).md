@@ -176,6 +176,17 @@ Here you can find weekly effort reports of Cahid Arda Öz
 
 </details>
 
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Implemented authentication and token handling. Had to learn more about hooks, contexts and routers. |  240 minutes | Implementation | [#290](https://github.com/bounswe/bounswe2022group7/issues/290), [#291](https://github.com/bounswe/bounswe2022group7/pull/291) |
+
+</details>
+
+
 # Template
 
 <details>
