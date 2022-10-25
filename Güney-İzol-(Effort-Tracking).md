@@ -149,5 +149,16 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 | -------- | ------------ | ---------------- |
 | Implement an example React component and a corresponding test with Jest | 3 hours | Development |
 | Implement the main navigation of the Home Page | 2 hours | Development |
+| Create a basic home page layout including art item and event components | 5 hours | Development |
+
+</details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Reviewing the routing of the pages | 2 hours | Development |
+| Make our home page responsive | 6 hours | Development |
 
 </details>
