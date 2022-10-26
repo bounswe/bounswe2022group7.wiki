@@ -49,8 +49,6 @@
 * **User Level**: A number every user has that is calculated by using the user's interaction and popularity levels.
 * **Verified Account**: A user account verified on the user's demand according to the calculated artistic values.
 * **Comment**: A comment of strings. It either represents a comment in comments section which belongs to an art item, an exhibition or a post on the discussion page
-* **Reply**: A comment written by a registered user under a comment referencing the parent comment.
-
 
 
 # 1. Functional Requirements
@@ -79,14 +77,11 @@
 
 ### 1.1.4 Comments
 
-* 1.1.4.1: Registered users and artists shall be able to view and reply to comments that belong to art items or exhibitions
+* 1.1.4.1: Registered users and artists shall be able to view comments that belong to art items or exhibitions
 * 1.1.4.2: Registered users and artists shall be able to create comments on the discussion page.
    * 1.1.4.2.1: Registered users and artists shall be able to edit their comments in the discussion page.
    * 1.1.4.2.2: Registered users and artists shall be able to remove their comments in the discussion page.
-* 1.1.4.3: Registered users and artists shall be able to reply to comments in the discussion page.
-   * 1.1.4.3.1: Registered users and artists shall be able to edit their replies under comments.
-   * 1.1.4.3.2: Registered users and artists shall be able to remove their replies under comments.
-   * 1.1.4.3.3: Registered users and artists shall be able to upvote and downvote replies.
+
 
 ### 1.1.5 Events
 
