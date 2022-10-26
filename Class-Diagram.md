@@ -1,2 +1,1 @@
-
-![UML class - REVISED VERS (1)](https://user-images.githubusercontent.com/64031659/196028627-53b6b59b-0c2e-4a22-9035-6cc106e16934.png)
+![UML class - REVISED VERS 160PPI](https://user-images.githubusercontent.com/56476673/198052539-ce32c6d5-64a2-41dd-bbdd-96f220134b8e.png)
