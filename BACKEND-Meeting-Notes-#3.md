@@ -38,5 +38,6 @@ Note Taker: Demet Yayla
 |Setting up authentication mechanism for backend.|Sabri Mete Akyüz|28/10/2022 23.59|
 |Finalizing database connection of backend code to our MYSQL server. |Demet Yayla|26/10/2022 23.59|
 ||Başak Önder|28/10/2022 23.59|
+|Filling out the following entity classes.|Demet Yayla, Başak Önder||
 
 
