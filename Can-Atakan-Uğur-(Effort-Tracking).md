@@ -298,15 +298,48 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
+|Team Meeting #2 | 1 hour 30 minutes | Meeting | [Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%232)|
 | Mobile Team Meeting #1 | 1 hour | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE--Meeting-Notes-%231)|
 | Prepare Mobile Team Meeting Notes # 1 | 40 minutes | Documentation |[Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE--Meeting-Notes-%231) and [the issue](https://github.com/bounswe/bounswe2022group7/issues/260) |
 | Implement Home Page for Mobile | 7 hours | Implementation |**Tracking issue:** [#265](https://github.com/bounswe/bounswe2022group7/issues/265)<br> **Pull request:** [PR #266](https://github.com/bounswe/bounswe2022group7/pull/266) <br>**Some significant commits:**<br> [867e235](https://github.com/bounswe/bounswe2022group7/pull/266/commits/867e235f2096cbd794b0b6eaa749427b6f32eb27), [c43d610](https://github.com/bounswe/bounswe2022group7/pull/266/commits/c43d610ae650ad9a81307c8b13e5ffc76c30ce32), [ef16183d](https://github.com/bounswe/bounswe2022group7/pull/266/commits/ef16183d85dee47cab88820143b9a46ee0e5269d) |
 
-**Total Time:** 8h 40m
+**Total Time:** 10h 10m
 
 **Summary:** This week was an introduction to Flutter for me and I am very happy to be able to deliver such a nice looking homepage. I think we had some coordination issues between different teams (and even among our own sub-team) but we should be able to work better as we proceed with the development.
 
 </details>
 
+<details>
+<summary><strong>Week 3</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+| Mobile Team Meeting #2 | 40 minutes | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%232)|
+| Prepare Mobile Team Meeting Notes # 2 | 1 hour | Documentation |[Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%232) and [the issue](https://github.com/bounswe/bounswe2022group7/issues/285) |
+| Review the Profile Page for Mobile | 1 hour 30 minutes | Implementation |- [Pull Request Review](https://github.com/bounswe/bounswe2022group7/pull/279#pullrequestreview-1152315023) *(requested changes)* <br> - [Merge Commit](https://github.com/bounswe/bounswe2022group7/commit/6e3923d3888c5f28a7fe4564daf7230022d855f7) <br> - [Issue conversations](https://github.com/bounswe/bounswe2022group7/issues/262) are also available. |
+| Review the User Provider implementation for Mobile | 40 minutes | Implementation |- [Pull Request Review](https://github.com/bounswe/bounswe2022group7/pull/293#pullrequestreview-1154478646) *(approval)* <br> - [Issue comment](https://github.com/bounswe/bounswe2022group7/issues/292#issuecomment-1290278956)|
 
 
+**Total Time:** 3h 50m
+
+**Summary:** Since the Mobile Team was ahead of the Project Plan and I have completed my part earlier than expected, this week, I mostly focused on the reviews of my friends' code. Next week, we are planning to catch-up with the back-end team as well, so that everything should be integrated to each other.
+
+</details>
+
+
+<details>
+<summary><strong>Week 4</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+| | | | []() |
+
+
+
+**Total Time:** 
+
+**Summary:** 
+
+</details>
