@@ -1,1 +1,1 @@
-![UML class - REVISED VERS 160PPI](https://user-images.githubusercontent.com/56476673/198052539-ce32c6d5-64a2-41dd-bbdd-96f220134b8e.png)
+![UML Class - Milestone 1](https://user-images.githubusercontent.com/56476673/198356534-69e438e3-b04c-4cea-8354-a3820c79615d.png)
