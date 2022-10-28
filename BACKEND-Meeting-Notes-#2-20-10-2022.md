@@ -47,10 +47,10 @@ Note Taker: Basak Onder
 |Authentication part is to be implemented.|Sabri Mete Akyüz|25/10/2022 23.59|
 |Visitor class is to be written.|Basak Onder|25/10/2022 23.59|
 |Guest class is to be written.|Basak Onder|25/10/2022 23.59|
-|RegisteredUser is to be written||25/10/2022 23.59|
-|EventInfo class is to be written.||25/10/2022 23.59|
-|Comment class is to be written.||25/10/2022 23.59|
-|CommentReport is to be written||25/10/2022 23.59|
+|RegisteredUser is to be written|Muhammet Ekrem Gezgen|25/10/2022 23.59|
+|EventInfo class is to be written.|Muhammet Ekrem Gezgen|25/10/2022 23.59|
+|Comment class is to be written.|Muhammet Ekrem Gezgen|25/10/2022 23.59|
+|CommentReport is to be written|Muhammet Ekrem Gezgen|25/10/2022 23.59|
 
 ## Conclusions
 - Corresponding classes and endpoints to implement are decided and divided between the team.
