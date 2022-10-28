@@ -1,4 +1,7 @@
 Here you can find weekly effort reports of "Name Surname"
+
+# CMPE352
+
 <details>
 <summary><strong>Week 1</strong></summary>
 
@@ -138,3 +141,61 @@ Here you can find weekly effort reports of "Name Surname"
 |Worked on posting to forum and viewing a forum in Practice-App.|15 hours|Coding|#161|
 
 </details>
+
+
+# CMPE451
+
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended the first meeting.|90 mins|meeting||
+|Revision of the class diagram with Can Atakan Uğur.|1 hour 30 mins|design| [#245](https://github.com/bounswe/bounswe2022group7/issues/245)|
+|Review sequence diagrams for Discussion Forum|1 hour 30 mins|design| [#245](https://github.com/bounswe/bounswe2022group7/issues/245)|
+|Update communication plan according to weekly meeting resolutions.|10 mins|Design|[#244](https://github.com/bounswe/bounswe2022group7/issues/244)|
+|Review and update project plan with Can Atakan Uğur and team leaders.|1 hour|meeting|[#241](https://github.com/bounswe/bounswe2022group7/issues/241)|
+
+</details>
+
+
+<details>
+<summary><strong>Week 2</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended weekly meeting on tuesday.|90 mins|meeting||
+|Revision of the class diagram with Can Atakan Uğur.|1 hour 30 mins|design| [#245](https://github.com/bounswe/bounswe2022group7/issues/245)|
+|Review sequence diagrams for Discussion Forum|1 hour 30 mins|design| [#312](https://github.com/bounswe/bounswe2022group7/issues/312)|
+|Attended [weekly meeting for backend team](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%231---12-10-2022)|1 hour|meeting||
+|Wrote and tidied [backend meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%231---12-10-2022)|documentation|30 min||
+|Implemented Event, ArtItem, PhysicalExhibition classes.|2 hours|implementation|[#256](https://github.com/bounswe/bounswe2022group7/issues/256)|
+</details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended weekly meeting on tuesday.|90 mins|meeting||
+|Attended [weekly meeting for backend team](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%232-20-10-2022)|1 hour|meeting||
+|I wrote endpoint that returns all the events and endpoint returning all art items for both generic and non-generic users.|3 hours|implementation|[#287](https://github.com/bounswe/bounswe2022group7/issues/287)|
+</details>
+
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended weekly meeting on tuesday.|90 mins|meeting||
+|Attended [weekly meeting for backend team](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%233)|1 hour|meeting||
+|Wrote and tidied [backend meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%233)|documentation|30 min||
+|Corrected database connection error.|30 mins|Implementaiton|[#295](https://github.com/bounswe/bounswe2022group7/issues/295)|
+|Corrected runtime and compilation errors on backend with my teammates,especially hibernate related errors while creating database tables. Created event and art item example instances. Checked the execution via Postman. Created repository classes and missing entity classes along the way such that we didn't get compilation errors (but not implementing them)|8 hours|implementation|[303](https://github.com/bounswe/bounswe2022group7/pull/303)|
+|Research on inheritence using hibernate and spring.|1 hour|research|[#310](https://github.com/bounswe/bounswe2022group7/issues/310)|
+|Created EventInfo class.|10 mins|implementation|[303](https://github.com/bounswe/bounswe2022group7/pull/303)|
+|Wrote endpoint for getting single event given event's id.|3 hours|implementation|[#301](https://github.com/bounswe/bounswe2022group7/issues/301)|,
+|||||
+</details>
+
