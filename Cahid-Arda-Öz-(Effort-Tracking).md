@@ -183,6 +183,8 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Implemented authentication and token handling. Had to learn more about hooks, contexts and routers. |  240 minutes | Implementation | [#290](https://github.com/bounswe/bounswe2022group7/issues/290), [#291](https://github.com/bounswe/bounswe2022group7/pull/291) |
+| Research and testing text/image annotations. Planned future steps for adding Annotations. | 240 minutes | Research | [#297](https://github.com/bounswe/bounswe2022group7/issues/297) |
+| General Meeting 4, discussion with team members. Preparing meeting notes | 150 minutes | Meeting |  [#327](https://github.com/bounswe/bounswe2022group7/issues/327) |
 
 </details>
 
