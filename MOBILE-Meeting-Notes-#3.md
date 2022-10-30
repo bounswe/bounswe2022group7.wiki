@@ -29,7 +29,7 @@ Note Taker: Ali Can Milani
 | - | - | - | - |
 |Prepare Home Page end point connection |Ali Can Milani, *(Reviewer Can Atakan Uğur)* |29/10/2022, 23:59 | |
 |Prepare LogIn and LogOut end point connection |Musa Şimşek, *(Reviewer Atilla Türkmen)* |29/10/2022, 23:59 | |
-|Prepare Register end point connection |Atilla Türkmen, *(Reviewer Ali Can Milani)* |29/10/2022, 23:59 | |
-|Prepare Log Out PopUp |Atilla Türkmen, *(Reviewer Ali Can Milani)* |29/10/2022, 23:59 | |
+|Prepare Register end point connection |Atilla Türkmen, *(Reviewer Ali Can Milani)* |29/10/2022, 23:59 | [#318](https://github.com/bounswe/bounswe2022group7/issues/318) |
+|Prepare Log Out PopUp |Atilla Türkmen, *(Reviewer Ali Can Milani)* |29/10/2022, 23:59 | [#321](https://github.com/bounswe/bounswe2022group7/issues/321) |
 |Prepare Event Page end point connection |Can Atakan Uğur, *(Reviewer Musa Şimşek)* |29/10/2022, 23:59 | [#330](https://github.com/bounswe/bounswe2022group7/issues/330)|
 |Prepare Art Item Page end point connection |Can Atakan Uğur, *(Reviewer Musa Şimşek)* |29/10/2022, 23:59 | |
