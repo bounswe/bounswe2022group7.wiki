@@ -2,7 +2,7 @@
 ```
 Date: 27/10/2022
 Time: 20:30
-Online/Offline: Onli,ne
+Online/Offline: Online
 Location: Discord
 Duration: 45 minutes
 Note Taker: Ali Can Milani
