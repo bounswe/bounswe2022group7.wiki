@@ -48,5 +48,5 @@ Here you can find weekly effort reports of Başak Önder
 | Trying the dockerization and debugging its OS related problems | 120 minutes | Debugging| |
 | Review of multiple PR's of backend team | 60 minutes | Review| |
 | Revision of the Class Diagram Update | 30 minutes | Revision | [#296](https://github.com/bounswe/bounswe2022group7/issues/296) |
-|Research with backend teammates of errors related with creating database tables and how to implement inheritance relation and its corresponding Sql results as we want. | 180 minutes | Research | |
+|Research with backend teammates of errors related with creating database tables and how to implement inheritance relation and its corresponding Sql results as we want. | 240 minutes | Research | |
 </details>
