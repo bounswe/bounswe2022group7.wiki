@@ -22,6 +22,29 @@ Here you can find weekly effort reports of Sabri Mete Akyüz
 | Research to gather information to decide which tech stack to use for backend | 60 minutes | Research |  |
 </details>
 
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended weekly meeting for backend team on wednesday | 60 minutes | meeting |  |
+| Do research for initializing backend | 60 minutes | Research |  |
+| Initialize the backend with Kotlin + Springboot | 180 minutes | Implementation | [#251](https://github.com/bounswe/bounswe2022group7/issues/251) |
+</details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended weekly meeting on tuesday | 100 minutes | Meeting |  |
+| Write meeting notes and create wiki page |45 minutes | Documentation |  |
+| Do research for authentication with Springboot | 120 minutes | Research |  |
+| Implement authentication | 300 minutes | Implementation | [#271](https://github.com/bounswe/bounswe2022group7/issues/271) |
+| Implement login and signup endpoints | 120 minutes | Implementation | [#308](https://github.com/bounswe/bounswe2022group7/issues/308) |
+| Reviewing backend PR's of others and help them to fix the bugs | 120 minutes | Review |  |
+</details>
+
 # Template
 
 <details>
