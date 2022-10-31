@@ -41,7 +41,7 @@ This page contains the sequence diagrams created for our platform.
 
 # 6 - Annotation
 
-![6  Annotation](https://user-images.githubusercontent.com/57228345/163859683-dc18fcc0-6447-4c2d-be86-42fa6ac3c6a2.png)
+![Sequence diagram - 6  Annotation](https://user-images.githubusercontent.com/56476673/198987698-e1ceef92-630a-4f7d-8ebe-ee3f64773772.png)
 
 *Can Atakan Uğur*
 
