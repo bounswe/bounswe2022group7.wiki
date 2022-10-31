@@ -169,7 +169,7 @@ Here you can find weekly effort reports of Ali Can Milani
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting of the Mobile Team | 45 minutes| Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%233) |
 | Creating Mobile Meeting Notes #3 | 1 hour | Documentation | [#304](https://github.com/bounswe/bounswe2022group7/issues/304) |
-| Implementing the Home page endpoint integrations | 5 hours | Workflow | [#351](https://github.com/bounswe/bounswe2022group7/issues/351) |
+| Implementing the Home page endpoint integrations | 5 hours | Workflow | [#351](https://github.com/bounswe/bounswe2022group7/issues/351), [#362](https://github.com/bounswe/bounswe2022group7/pull/362) |
 
 </details>
 
