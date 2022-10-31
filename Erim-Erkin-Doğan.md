@@ -1,12 +1,13 @@
 ## About
 
-I am currently in my 3rd year studying Computer Engineering in Bogazici University. I am generally interested in server infastructure, computer hardware and automation. This is my perfonal wiki page for CmpE 352.
+I am a senior Computer Engineering in Bogazici University. I am generally interested in server infastructure, computer hardware and automation. 
 
 ## Skills
 - C++
 - Python
 - Java
 - Swift, iOS development
+- React, javascript
 
 
 ## Contact Info
