@@ -210,3 +210,16 @@ PR and code reviews | 4 hours | Review | PRs: [#179](https://github.com/bounswe/
 
 </details>
 
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Relevant Links** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| AWS Infrastructure setup (Database, ECS, ECR, S3) and initial frontend deployment to AWS | 250 minutes | Infrastructure | [Relevant comment #282](https://github.com/bounswe/bounswe2022group7/issues/282#issuecomment-1290534198), [Relevant comment 2 #282](https://github.com/bounswe/bounswe2022group7/issues/282#issuecomment-1290736219)|
+| Attended general team meeting #3 | 100 minutes | Meeting | [CMPE451 Meeting Notes #3](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%233)|
+| Setting up backend dockerization and fixing bugs related to docker implementation | 180 minutes | Infrastructure | [PR #276](https://github.com/bounswe/bounswe2022group7/pull/276#issuecomment-1295310673), [Relevant PR Comment](https://github.com/bounswe/bounswe2022group7/pull/276#issuecomment-1295310673)
+| Attended general team meeting #4 | 100 minutes | Meeting | [CMPE451 Meeting Notes #4](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%234)|
+| Integrating frontend sign-in and sign-up pages with backend, adding verification | 150 minutes | Implementation | [#338](https://github.com/bounswe/bounswe2022group7/issues/338), [PR #346](https://github.com/bounswe/bounswe2022group7/pull/346) |
+| Deploying the last version of backend and frontend to AWS, setting up reverse proxy and connection between applications | 300 minutes | Infrastructure | [#282](https://github.com/bounswe/bounswe2022group7/issues/282), [Relevant Comment](https://github.com/bounswe/bounswe2022group7/issues/282#issuecomment-1297217372), [PR #354](https://github.com/bounswe/bounswe2022group7/pull/354), [PR #355](https://github.com/bounswe/bounswe2022group7/pull/355)
+
+</details>
