@@ -38,11 +38,13 @@ Here you can find weekly effort reports of Başak Önder
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
+| Attended weekly team meeting on Tuesday| 100 minutes | Meeting| |
 | Attended the backend [team meeting](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%233). | 60 minutes | Meeting| |
-| Implementation of RegisteredUser class | 30 minutes | Implementation | [#299](https://github.com/bounswe/bounswe2022group7/issues/299) |
+| Implementation of RegisteredUser class | 45 minutes | Implementation | [#299](https://github.com/bounswe/bounswe2022group7/issues/299) |
 | Implementation of Single Art Item endpoint | 30 minutes | Implementation | [#302](https://github.com/bounswe/bounswe2022group7/issues/302) |
-| Implementation of RegisteredUser class | 30 minutes | Implementation | [#305](https://github.com/bounswe/bounswe2022group7/issues/305) |
-| Update of endpoints by deprecating hard coded data| 15 minutes | Implementation | [#306](https://github.com/bounswe/bounswe2022group7/issues/306) |
-| Debugging the nested classes bug fix while trying to return the objects through endpoints, then update the classes structure regarding to the solution| 90 minutes | Debugging & Implementation | [#323](https://github.com/bounswe/bounswe2022group7/issues/323) |
+| Implementation of RegisteredUser class | 45 minutes | Implementation | [#305](https://github.com/bounswe/bounswe2022group7/issues/305) |
+| Update of endpoints by deprecating hard coded data| 30 minutes | Implementation | [#306](https://github.com/bounswe/bounswe2022group7/issues/306) |
+| Debugging the nested classes bug fix while trying to return the objects through endpoints, then update the classes structure regarding to the solution| 120 minutes | Debugging & Implementation | [#323](https://github.com/bounswe/bounswe2022group7/issues/323) |
+| Trying the dockerization and debugging its OS related problems | 120 minutes | Debugging| |
 
 </details>
