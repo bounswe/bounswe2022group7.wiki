@@ -157,6 +157,19 @@ Here you can find weekly effort reports of Ali Can Milani
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Reviewing and merging the register page | 1 hour | Workflow|  [#263](https://github.com/bounswe/bounswe2022group7/issues/263), [#267](https://github.com/bounswe/bounswe2022group7/pull/267) |
 | Implementing the Login Page | 2.5 hours | Workflow | [#280](https://github.com/bounswe/bounswe2022group7/issues/280), [#281](https://github.com/bounswe/bounswe2022group7/pull/281) |
+| Meeting of the Mobile Team | 40 minutes| Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%232) |
+| Meeting of the Group | 1.5 hours | Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%233) |
+
+</details>
+
+ <details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Meeting of the Mobile Team | 45 minutes| Meeting |  [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%233) |
+| Creating Mobile Meeting Notes #3 | 1 hour | Documentation | [#304](https://github.com/bounswe/bounswe2022group7/issues/304) |
+| Implementing the Home page endpoint integrations | 5 hours | Workflow | [#351](https://github.com/bounswe/bounswe2022group7/issues/351) |
 
 </details>
 
