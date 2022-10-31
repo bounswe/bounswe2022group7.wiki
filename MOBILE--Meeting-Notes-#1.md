@@ -36,8 +36,8 @@ Note Taker: Can Atakan Uğur
 | - | - | - | - |
 | Make research on Testing in Flutter | Musa Şimşek | 17/10/2022, 18:00 | |
 | Implement Home Page | Can Atakan Uğur, *Musa Şimşek (Reviewer)* | 17/10/2022, 23:59 | |
-| Implement Login Page | Ali Can Milani, *Atilla Türkmen (Reviewer)* | 17/10/2022, 23:59 | |
-| Implement Register Page | Atilla Türkmen, *Ali Can Milani (Reviewer)* | 17/10/2022, 23:59 | |
+| Implement Login Page | Ali Can Milani, *Atilla Türkmen (Reviewer)* | 17/10/2022, 23:59 | [#280](https://github.com/bounswe/bounswe2022group7/issues/280) |
+| Implement Register Page | Atilla Türkmen, *Ali Can Milani (Reviewer)* | 17/10/2022, 23:59 | [#263](https://github.com/bounswe/bounswe2022group7/issues/263) |
 | Implement Profile Page | Musa Şimşek, *Can Atakan Uğur (Reviewer)*| 17/10/2022, 23:59 | |
 | Write tests for their implementation | Everyone, for their own code | 17/10/2022, 23:59 | |
 
