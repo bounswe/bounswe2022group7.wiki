@@ -17,7 +17,7 @@ Here you can find weekly effort reports of Başak Önder
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Attended weekly meeting on tuesday | 90 minutes | Meeting |  |
 | Research to gather information to decide which tech stack to use for backend | 45 minutes | Research |  |
-| Attended the backend team meeting (https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%231---12-10-2022). Discussed the structure of the backend by using Class Diagrams. Chose the techs that we use | 60 minutes | Meeting |  |
+| Attended the [backend team meeting](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%231---12-10-2022). Discussed the structure of the backend by using Class Diagrams. Chose the techs that we use | 60 minutes | Meeting |  |
 | Because of I had never used Kotlin before, I research about its usage, watch some videos, and tried several hands-on practice to experience it | 120 minutes | Research |  |
 | Research on Docker and started to implement the functionality of Dockerization of backend and Sql database | 120 minutes | Research & Implementation | [#252](https://github.com/bounswe/bounswe2022group7/issues/252) |
 </details>
