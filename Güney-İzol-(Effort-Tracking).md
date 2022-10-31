@@ -158,7 +158,16 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 
 | **Task** | **Duration** | **Type of Work** |
 | -------- | ------------ | ---------------- |
-| Reviewing the routing of the pages | 2 hours | Development |
+| Review the routing of the pages | 2 hours | Development |
 | Make our home page responsive | 6 hours | Development |
+
+</details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Fetch data for home page and display them | 10 hours | Development |
 
 </details>
