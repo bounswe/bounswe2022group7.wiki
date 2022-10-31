@@ -32,3 +32,17 @@ Here you can find weekly effort reports of Başak Önder
 | Revision of the Mock Ups | 30 minutes | Revision | [#247](https://github.com/bounswe/bounswe2022group7/issues/247) |
 | Research about the troubles of Dockerization and finish its implementation | 180 minutes | Research & Implementation | [#252](https://github.com/bounswe/bounswe2022group7/issues/252) |
 </details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Attended the backend [team meeting] (https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%233). | 60 minutes | Meeting| |
+| Implementation of RegisteredUser class | 30 minutes | Implementation | [#299](https://github.com/bounswe/bounswe2022group7/issues/299) |
+| Implementation of Single Art Item endpoint | 30 minutes | Implementation | [#302](https://github.com/bounswe/bounswe2022group7/issues/302) |
+| Implementation of RegisteredUser class | 30 minutes | Implementation | [#305](https://github.com/bounswe/bounswe2022group7/issues/305) |
+| Update of endpoints by deprecating hard coded data| 15 minutes | Implementation | [#306](https://github.com/bounswe/bounswe2022group7/issues/306) |
+| Debugging the nested classes bug fix while trying to return the objects through endpoints, then update the classes structure regarding to the solution| 90 minutes | Debugging & Implementation | [#323](https://github.com/bounswe/bounswe2022group7/issues/323) |
+
+</details>
