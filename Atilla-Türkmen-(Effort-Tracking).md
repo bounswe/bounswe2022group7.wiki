@@ -159,4 +159,26 @@ Here you can find weekly effort reports of Atilla Türkmen
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 |Implemented the register page of the mobile application|180 mins|Development|[263](https://github.com/bounswe/bounswe2022group7/issues/263)| 
+|Attended mobile team meeting #2|40 mins|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%232)|
+|Reviewed login page UI implementation by Alican|20 mins|Review|[280](https://github.com/bounswe/bounswe2022group7/issues/280)| 
+|Implemented Saving User Information in Local Storage|150 mins|Implementation|[292](https://github.com/bounswe/bounswe2022group7/issues/292)| 
+</details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended weekly meeting on tuesday|100 mins|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%234)| 
+|Attended mobile team meeting #3|45 mins|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%233)| 
+|Added additional fields to the register form and made the UI consistent with login page|120 mins|Implementation|[294](https://github.com/bounswe/bounswe2022group7/issues/294)| 
+|Reviewed home page UI implementation by Atakan|30 mins|Review|[313](https://github.com/bounswe/bounswe2022group7/issues/313)| 
+|Connected register form to the backend|240 mins|Implementation|[318](https://github.com/bounswe/bounswe2022group7/issues/318)| 
+|Implemented tests for register form|90 mins|Implementation|[359](https://github.com/bounswe/bounswe2022group7/issues/359)| 
+|Implemented a confirmation pop up on logout|60 mins|Implementation|[321](https://github.com/bounswe/bounswe2022group7/issues/321)| 
+|Reviewed login backend connection implementation by Musa|30 mins|Review|[PR 340](https://github.com/bounswe/bounswe2022group7/pull/340)| 
+|Reviewed app name change by Atakan|15 mins|Review|[PR 350](https://github.com/bounswe/bounswe2022group7/issues/350)| 
+|Implemented art item network connection|120 mins|Implementation|[339](https://github.com/bounswe/bounswe2022group7/issues/339)| 
+|Create .env file for server connection configuration|40 mins|Implementation|[357](https://github.com/bounswe/bounswe2022group7/issues/357)| 
+|Test all app functionality that will be shown in customer meeting|30 mins|Test|[334](https://github.com/bounswe/bounswe2022group7/issues/334)| 
 </details>
