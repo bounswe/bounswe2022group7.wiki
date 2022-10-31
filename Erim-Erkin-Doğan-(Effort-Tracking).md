@@ -199,3 +199,14 @@ PR and code reviews | 4 hours | Review | PRs: [#179](https://github.com/bounswe/
 
 
 </details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Relevant Links** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Research and setup frontend dockerization | 240 minutes | Implementation & Research | [#282](https://github.com/bounswe/bounswe2022group7/issues/282), [#283](https://github.com/bounswe/bounswe2022group7/issues/283), [PR #286](https://github.com/bounswe/bounswe2022group7/pull/286) |
+| Researched our deployment options | 90 minutes | Research | [Relevant comment on #282](https://github.com/bounswe/bounswe2022group7/issues/282#issuecomment-1290240025)|
+
+</details>
+
