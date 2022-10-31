@@ -39,6 +39,7 @@ Here you can find weekly effort reports of Sabri Mete Akyüz
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Attended weekly meeting on tuesday | 100 minutes | Meeting |  |
 | Write meeting notes and create wiki page |45 minutes | Documentation |  |
+| Help my team to correct runtime and compilation errors on backend especially hibernate related errors while creating database tables.|240 minutes|Implementation|[#303](https://github.com/bounswe/bounswe2022group7/pull/303)|
 | Do research for authentication with Springboot | 120 minutes | Research |  |
 | Implement authentication | 300 minutes | Implementation | [#271](https://github.com/bounswe/bounswe2022group7/issues/271) |
 | Implement login and signup endpoints | 120 minutes | Implementation | [#308](https://github.com/bounswe/bounswe2022group7/issues/308) |
