@@ -171,7 +171,7 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Research on annotations. Found [annotator](http://annotatorjs.org/) after some going down the rabbit whole and used the demo in its release to test the text annotations. Attempted to use image annotations. Found [a document](https://it-dev.mpiwg-berlin.mpg.de/tracs/Annotations/wiki/json-annotation-format) showing how image annotations are saved as JSON. | 90 minutes | Research | - |
 | Implemented router for the frontend | 180 minutes | Implementation | [#268](https://github.com/bounswe/bounswe2022group7/issues/268), [#269](https://github.com/bounswe/bounswe2022group7/pull/269) |
 | Implemented comment section for the frontend | 180 minutes | Implementation | [#270](https://github.com/bounswe/bounswe2022group7/issues/270), [#269](https://github.com/bounswe/bounswe2022group7/pull/269) |
-| Implemented signup and signin pages. Had to learn about handling user inputs and button submits with react hooks. | 180 minutes | Implementation | [#284](https://github.com/bounswe/bounswe2022group7/issues/284), [#288](https://github.com/bounswe/bounswe2022group7/pull/288) |
+| Implemented static signup and signin pages. Had to learn about handling user inputs and button submits with react hooks. | 180 minutes | Implementation | [#284](https://github.com/bounswe/bounswe2022group7/issues/284), [#288](https://github.com/bounswe/bounswe2022group7/pull/288) |
 | Extended the Comment component by replacing it with UserCard component. Created the art item page with mock data using the UserCard component to demonstrate it. Had to learn more about hooks and how buttons work |  240 minutes | Implementation | [#289](https://github.com/bounswe/bounswe2022group7/issues/289) |
 
 </details>
@@ -187,6 +187,19 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | General Meeting 4, discussion with team members. Preparing meeting notes | 150 minutes | Meeting |  [#327](https://github.com/bounswe/bounswe2022group7/issues/327) |
 | Finding out, debugging and reporting an error in the database | 240 minutes | Debugging | [#344](https://github.com/bounswe/bounswe2022group7/issues/344) |
 | Integrating art item page to the endpoints | 120 minutes | Implementation | [#343](https://github.com/bounswe/bounswe2022group7/issues/343) |
+| Updating app name in the frontend and tracking the change in mobile | 20 minutes | Implementation | [#350](https://github.com/bounswe/bounswe2022group7/issues/350) |
+| Planning and preparing for the presentation as a presenter | 90 minutes | Presentation | [#353](https://github.com/bounswe/bounswe2022group7/issues/353) |
+| Creating tag for the first milestone | 120 minutes | Organisation | [#368](https://github.com/bounswe/bounswe2022group7/issues/368) |
+
+</details>
+
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Meeting for planning the group report in first milestone | 60 minutes | Meeting | - |
 
 </details>
 
