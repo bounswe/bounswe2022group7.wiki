@@ -189,5 +189,7 @@ Here you can find weekly effort reports of Atilla Türkmen
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting for planning the group report in first milestone | 60 minutes | Meeting | - |
+| Write an evaluation of tools and processes used in mobile application | 20 minutes | Documentation | [375](https://github.com/bounswe/bounswe2022group7/issues/375) |
+| Write my responsibilities for milestone group review | 60 minutes | Documentation | [373](https://github.com/bounswe/bounswe2022group7/issues/373) |
 
 </details>
