@@ -35,7 +35,6 @@
   - [BACKEND Meeting Notes #3 - 25/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%233)
 
 
-
   <u>Frontend Team Meetings</u>
   - [FRONTEND Meeting Notes #1 - 15/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/FRONTEND-Meeting-Notes-%231---15-10-2022)
 
@@ -130,7 +129,6 @@
 - [Use Case Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Use-Case-Diagram)
 - [Class Diagram](https://github.com/bounswe/bounswe2022group7/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group7/wiki/Sequence-Diagrams)
-- [Endpoint Table for Backend Requests](https://github.com/bounswe/bounswe2022group7/wiki/Endpoints)
 
 ### 🙋❓ Customer Meeting
 - [Project Analysis and Possible Customer Questions](https://github.com/bounswe/bounswe2022group7/wiki/Project-Analysis-and-Possible-Customer-Questions)
