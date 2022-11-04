@@ -182,3 +182,12 @@ Here you can find weekly effort reports of Atilla Türkmen
 |Create .env file for server connection configuration|40 mins|Implementation|[357](https://github.com/bounswe/bounswe2022group7/issues/357)| 
 |Test all app functionality that will be shown in customer meeting|30 mins|Test|[334](https://github.com/bounswe/bounswe2022group7/issues/334)| 
 </details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Meeting for planning the group report in first milestone | 60 minutes | Meeting | - |
+
+</details>
