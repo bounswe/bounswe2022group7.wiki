@@ -4,18 +4,58 @@ Here you can find weekly effort reports of Enes Aydoğduoğlu
 
 <details>
 <summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Reviewing work on Github to find out the scope of the project | 120 minutes | Review |  |
+| Reviewing Requirements|60 minutes|Review||
+| Reviewing Class Diagram|45 minutes|Review||
+| Reviewing Use-Case Diagram|45 minutes|Review||
+| Reviewing Sequence Diagrams|30 minutes|Review||
+
+
 </details>
 
 <details>
 <summary><strong>Week 2</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attending Weekly Group Meeting|90 minutes|Meeting||
+|Attending Front-End Team Meeting and revision of the requirements|120 minutes|Meeting,Review,Documentation|[#254](https://github.com/bounswe/bounswe2022group7/issues/254)|
+|Asking questions to teammates about the project to understand app's functionalities|60 minutes|||
+
 </details>
 
 <details>
 <summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Installing necessary tools for coding|180 minutes|Installation||
+|Attended weekly meetings|180 minutes|Meeting||
+|Development for Front-end|90 minutes|Implementation||
+|Filling out My Personal Page|30 minutes|Documentation||
+|Creating my Effort-Tracking Page|30 minutes|Documentation||
+
 </details>
 
 <details>
 <summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attending Weekly Meetings|180 minutes|Meeting||
+|Reviewing PR's|60 minutes|Review||
+|Adding Event Page to frontend (not successful)|240 minutes|Implementation|[356](https://github.com/bounswe/bounswe2022group7/issues/356)|
+|Writing individual milestone report|45 minutes|Documentation||
+|Writing my own responsibilities for Part 6 and 7 of Milestone Group Review|45 minutes|Documentation|[#373](https://github.com/bounswe/bounswe2022group7/issues/373)|
+|Preparing Part 2 of Customer Milestone-1 Group Review |60 Minutes|Documentation|[#371](https://github.com/bounswe/bounswe2022group7/issues/371)|
+
+</details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
 </details>
 
 ## Template
