@@ -334,12 +334,31 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
-| | | | []() |
+|Team Meeting #3 | 1 hour 40 minutes | Meeting | [Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%233)|
+|Team Meeting #4 | 1 hour 40 minutes | Meeting | [Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%234)|
+| Mobile Team Meeting #3 | 45 minutes | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%233)|
+| Extra Mobile Team meetings for organization | 2 hours | Meeting |  We held some occasional meetings among our sub-team. I participated in those and even had a session in which I helped Ali Can Milani for his environment setup. |
+| Revise and update the Sequence Diagram for Annotations | 40 minutes | Design | [#240](https://github.com/bounswe/bounswe2022group7/issues/240), [Revision](https://github.com/bounswe/bounswe2022group7/wiki/Sequence-Diagrams/2344643f2abdfa2eee7fe913c178b1565187a77c) |
+| Fix Comment and Discussion Post structure designs | 1 hour | Design | [#296](https://github.com/bounswe/bounswe2022group7/issues/296)|
+| Customize the Home Page for Guest Users | 40 minutes | Implementation | [#313](https://github.com/bounswe/bounswe2022group7/issues/313)|
+| Implement Event Page with endpoint integrations | 10 hours | Implementation | This part of the implementation took an extremely long time as we were not able to have a consistent format with the back-end team. The design of the models took so much time. Also, I needed to learn many things about Flutter as well. <br><br> [#316](https://github.com/bounswe/bounswe2022group7/issues/316), [#330](https://github.com/bounswe/bounswe2022group7/issues/330), [PR #348](https://github.com/bounswe/bounswe2022group7/pull/348) |
+| Add tests for the Event Page | 1 hour 30 minutes | Testing | [#361](https://github.com/bounswe/bounswe2022group7/issues/361), [PR #364](https://github.com/bounswe/bounswe2022group7/pull/364) |
+| Implement Art Item Page UI and models | 5 hours | Implementation | [#316](https://github.com/bounswe/bounswe2022group7/issues/316), [#331](https://github.com/bounswe/bounswe2022group7/issues/331), [PR #365](https://github.com/bounswe/bounswe2022group7/pull/365) |
+| Merge the development on android into the develop branch | 30 minutes | Implementation | [PR #328](https://github.com/bounswe/bounswe2022group7/pull/328) |
+| Update the App Name and design for Mobile | 40 minutes | Implementation |  [#350](https://github.com/bounswe/bounswe2022group7/issues/350), [PR #352](https://github.com/bounswe/bounswe2022group7/pull/352) |
+| Prepare for the Customer Presentation and present it | 1 hour | Presentation | [#353](https://github.com/bounswe/bounswe2022group7/issues/353) |
+| Prepare the Use Case and Class Diagram deliverables and upload them | 30 minutes | Milestone Report | [#329](https://github.com/bounswe/bounswe2022group7/issues/329) |
+| Write Individual Contributions in Milestone Report | 1 hour 30 minutes | Milestone Report |[Commit](52a9e2ed232dc2c0ebf1df930b082795c1cbc86b)|
+| *Review the merging of the development on front-end into the develop* branch | 20 minutes | Implementation | [PR #324](https://github.com/bounswe/bounswe2022group7/pull/324) |
+| *Review Art Item endpoint integrations* | 20 minutes | Implementation | [#339](https://github.com/bounswe/bounswe2022group7/issues/339), [Issue comment](https://github.com/bounswe/bounswe2022group7/issues/339#issuecomment-1297655311) |
+| *Review the back-end connections for the Register form* | 20 minutes | Implementation | [#318](https://github.com/bounswe/bounswe2022group7/issues/318), [PR #320](https://github.com/bounswe/bounswe2022group7/pull/320) |
+| *Review the tests for Register Page* | 20 minutes | Testing | [#359](https://github.com/bounswe/bounswe2022group7/issues/359), [PR #360](https://github.com/bounswe/bounswe2022group7/pull/363) |
+| *Review Home Page endpoint  integrations* | 40 minutes | Implementation | [#351](https://github.com/bounswe/bounswe2022group7/issues/351), [PR #362](https://github.com/bounswe/bounswe2022group7/pull/362), [Requested changes](https://github.com/bounswe/bounswe2022group7/pull/362#pullrequestreview-1162617659), [Issue comment](https://github.com/bounswe/bounswe2022group7/issues/351#issuecomment-1297754241) |
+| *Review .env file configuration* | 20 minutes | Implementation | [#357](https://github.com/bounswe/bounswe2022group7/issues/357), [PR #363](https://github.com/bounswe/bounswe2022group7/pull/363) |
+| *Review the tag created for our release* | 20 minutes | Implementation | [#368](https://github.com/bounswe/bounswe2022group7/issues/368), [Issue comment](https://github.com/bounswe/bounswe2022group7/issues/368#issuecomment-1299670259) |
 
+**Total Time:** 31h 45m
 
-
-**Total Time:** 
-
-**Summary:** 
+**Summary:** An extraordinary week! I worked extremely hard in order for our team to be able to deliver the product before the Milestone and I believe my performance was exceptional. That being said, I think another reason for many team members being have to work that hard was that we were not on the same page with the back-end team until the very last days. We needed more precise endpoints with detailed documentation, and tests and hopefully with no bugs. We could not plan our implementation phase as detailed as we were supposed to, especially for the back-end team, and this was the result.
 
 </details>
