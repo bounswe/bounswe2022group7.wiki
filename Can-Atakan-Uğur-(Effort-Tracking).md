@@ -348,7 +348,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 | Update the App Name and design for Mobile | 40 minutes | Implementation |  [#350](https://github.com/bounswe/bounswe2022group7/issues/350), [PR #352](https://github.com/bounswe/bounswe2022group7/pull/352) |
 | Prepare for the Customer Presentation and present it | 1 hour | Presentation | [#353](https://github.com/bounswe/bounswe2022group7/issues/353) |
 | Prepare the Use Case and Class Diagram deliverables and upload them | 30 minutes | Milestone Report | [#329](https://github.com/bounswe/bounswe2022group7/issues/329) |
-| Write Individual Contributions in Milestone Report | 1 hour 30 minutes | Milestone Report |[Commit](52a9e2ed232dc2c0ebf1df930b082795c1cbc86b)|
+| Write Individual Contributions in Milestone Report | 1 hour 30 minutes | Milestone Report |[Commit](https://github.com/bounswe/bounswe2022group7/commit/52a9e2ed232dc2c0ebf1df930b082795c1cbc86b)|
 | *Review the merging of the development on front-end into the develop* branch | 20 minutes | Implementation | [PR #324](https://github.com/bounswe/bounswe2022group7/pull/324) |
 | *Review Art Item endpoint integrations* | 20 minutes | Implementation | [#339](https://github.com/bounswe/bounswe2022group7/issues/339), [Issue comment](https://github.com/bounswe/bounswe2022group7/issues/339#issuecomment-1297655311) |
 | *Review the back-end connections for the Register form* | 20 minutes | Implementation | [#318](https://github.com/bounswe/bounswe2022group7/issues/318), [PR #320](https://github.com/bounswe/bounswe2022group7/pull/320) |
