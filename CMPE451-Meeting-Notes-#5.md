@@ -68,11 +68,15 @@ Note Taker: Cahid Arda Öz
 
 ## Endpoints Planned for Second Milestone
 
-Following is a table showing the endpoints and pages we add until the next milestone. **First week, we are handling the first five**.
+Following is a table showing the endpoints and pages we add until the next milestone. **At the end of this week, we will have finished the first nine**. Some are already somewhat handled.
 
 | Endpoint | Page | Type | Token | Functionality |
 | - | - | - | - | - |
 | ? | - | GET | Required | Return username of the token |
+| home/artitem | Home | GET | Optional | Return generic art items if there is no token. Return art items for user if there is a token | 
+| home/event | Home | GET | Optional | Return generic events if there is no token. Return events for user if there is a token |
+| artitem | Art Item Page | GET | Not Required | Get art item information |
+| event | Event Page | GET | Not Required | Get event information |
 | artitem | Create art item page | POST | Required | Create a new art item as the user who generated the token |
 | event | Create physical event page | POST | Required | Create a physical event as the user who generated the token |
 | artitem | - | DELETE | Required | Delete art item. Succesful if only if the token matches the user who owns the art item |
