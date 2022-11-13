@@ -97,6 +97,53 @@ Here you can find weekly effort reports of Musa Şimşek
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Attended the meeting on Tuesdays | 90 minutes | meeting |  |
 | Completed tutorials of this week needed for mobile developing | 150 minutes | practice |  |
+| Attended mobile team meeting | 60 minutes | meeting | [Meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE--Meeting-Notes-%231) |
+</details>
+
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- |
+| Attended mobile team meeting | 40 minutes | meeting | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%232)##  |
+| A research on testing Flutter apps | 120 minutes | research/documentation | [#261](https://github.com/bounswe/bounswe2022group7/issues/261) |
+| Implemented Profile Page | 210 minutes | implementation | [#262](https://github.com/bounswe/bounswe2022group7/issues/262) |
+| Reviewed the Home Page implementation | 20 minutes | review | [#265](https://github.com/bounswe/bounswe2022group7/issues/265) |
+</details>
+
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| attended weekly general meeting | 100 minutes | meeting | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%234) |
+| attended mobile team meeting | 45 minutes | meeting | [Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%233) |
+| reviewed Register Page updates | 15 minutes | review | [#294](https://github.com/bounswe/bounswe2022group7/issues/294) |
+| integrated Login and Logout operations with backend | 80 minutes | implementation | [#314](https://github.com/bounswe/bounswe2022group7/issues/314) |
+| reviewed the backend integration of Event Page | 25 minutes | review | [#330](https://github.com/bounswe/bounswe2022group7/issues/330) |
+| update of the application according to the change in CurrentUser structure | 60 minutes | implementation | [#333](https://github.com/bounswe/bounswe2022group7/issues/333) |
+| reviewed tests written for application | 15 minutes | review | [#334](https://github.com/bounswe/bounswe2022group7/issues/334) |
+</details>
+
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| attended the meeting for group report | 60 minutes | meeting | - |
+| reviewed evaluation of tools and processes | 5 minutes | review | [#375](https://github.com/bounswe/bounswe2022group7/issues/375) |
+</details>
+
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| attended weekly general meeting | 100 minutes | meeting | [meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%235) |
 </details>
 
 
