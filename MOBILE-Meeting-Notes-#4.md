@@ -32,12 +32,12 @@ Note Taker: Can Atakan Uğur
 ## Action Items
 | **Item** | **Responsible Person** | **Due Date** | **Remarks** |
 | - | - | - | - |
-|Fix the bug in the Event Page widget test |Can Atakan Uğur <br> *(Reviewer Atilla Türkmen)* |15/11/2022, 15:00 | [#405](https://github.com/bounswe/bounswe2022group7/issues/405) |
-|Remove the additional information fields in the Register Page |Musa Şimşek <br> *(Reviewer Can Atakan Uğur)* |15/11/2022, 23:59 | |
-|Prepare Art Item creation UI |Atilla Türkmen <br> *(Reviewer Ali Can Milani)* |15/11/2022, 23:59 | [#403](https://github.com/bounswe/bounswe2022group7/issues/403) |
-|Prepare Event creation UI |Ali Can Milani <br> *(Reviewer Atilla Türkmen)* |15/11/2022, 23:59 | |
-|Update Post model in order to provide a better Home Page |Can Atakan Uğur <br> *(Reviewer Musa Şimşek)* |15/11/2022, 23:59 | |
+|Fix the bug in the Event Page widget test |Can Atakan Uğur <br> *(Reviewer: Atilla Türkmen)* |15/11/2022, 15:00 | [#405](https://github.com/bounswe/bounswe2022group7/issues/405) |
+|Remove the additional information fields in the Register Page |Musa Şimşek <br> *(Reviewer: Can Atakan Uğur)* |15/11/2022, 23:59 | |
+|Prepare Art Item creation UI |Atilla Türkmen <br> *(Reviewer: Ali Can Milani)* |15/11/2022, 23:59 | [#403](https://github.com/bounswe/bounswe2022group7/issues/403) |
+|Prepare Event creation UI |Ali Can Milani <br> *(Reviewer: Atilla Türkmen)* |15/11/2022, 23:59 | |
+|Update Post model in order to provide a better Home Page |Can Atakan Uğur <br> *(Reviewer: Musa Şimşek)* |15/11/2022, 23:59 | |
 |Make research on the implementation of the Annotation functionality |Everyone |15/11/2022, 15:00 ||
 |Make research on the implementation of the Geotagging functionality |Everyone |18/11/2022, 15:00 ||
-|Handling network connections for Art Item Creation Page |Can Atakan Uğur <br> *(Reviewer Musa Şimşek)* | - | This task is suspended until the back-end team completes the development in the relevant endpoints. **Afterwards, it should be completed ASAP.**|
-|Handling network connections for Event Creation Page |Ali Can Milani <br> *(Reviewer Atilla Türkmen)* | - | This task is suspended until the back-end team completes the development in the relevant endpoints. **Afterwards, it should be completed ASAP.**|
+|Handling network connections for Art Item Creation Page |Can Atakan Uğur <br> *(Reviewer: Musa Şimşek)* | - | This task is suspended until the back-end team completes the development in the relevant endpoints. **Afterwards, it should be completed ASAP.**|
+|Handling network connections for Event Creation Page |Ali Can Milani <br> *(Reviewer: Atilla Türkmen)* | - | This task is suspended until the back-end team completes the development in the relevant endpoints. **Afterwards, it should be completed ASAP.**|
