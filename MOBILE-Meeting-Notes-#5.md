@@ -29,7 +29,7 @@ Note Taker: Atilla Türkmen
 ## Action Items
 | **Item** | **Responsible Person** | **Due Date** |
 | - | - | - |
-|Removing optional fields from signup page|Musa <br> *(Reviewer: Atilla)*|18/11/2022, 23:59|
+|Removing optional fields from signup page|Musa <br> *(Reviewer: Atakan)*|18/11/2022, 23:59|
 |Finishing the profile page|Musa <br> *(Reviewer: Alican)* |21/11/2022, 23:59|
 |Change image widgets in view art item page|Atilla <br> *(Reviewer: Musa)* |21/11/2022, 23:59|
 |Adding geotagging functionality to create event page and view event page|Atilla<br> *(Reviewer: Atakan)*|21/11/2022, 23:59|
