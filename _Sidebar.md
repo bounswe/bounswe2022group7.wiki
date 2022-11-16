@@ -46,6 +46,7 @@
   - [MOBILE Meeting Notes #2 - 24/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%232)
   - [MOBILE Meeting Notes #3 - 27/10/2022](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%233)
   - [MOBILE Meeting Notes #4 - 14/11/2022](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%234)
+  - [MOBILE Meeting Notes #5 - 16/11/2022](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%235)
 
 </details>
 
