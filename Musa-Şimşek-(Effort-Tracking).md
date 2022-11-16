@@ -145,8 +145,19 @@ Here you can find weekly effort reports of Musa Şimşek
 | -------- | ------------ | ---------------- |  ---------------- | 
 | attended weekly general meeting | 100 minutes | meeting | [meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%235) |
 | attended mobile team meeting | 45 minutes | meeting | [meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%234) |
+| removal of optional fields form signup page | 180 minutes | implementation | [#410](https://github.com/bounswe/bounswe2022group7/issues/410) |
 </details>
 
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| attended weekly general meeting | 100 minutes | meeting | [meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%236) |
+| attended mobile team meeting | 20 minutes | meeting | [meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%235) |
+| removal of optional fields form signup page | 120 minutes | implementation | [#410](https://github.com/bounswe/bounswe2022group7/issues/410) |
+</details>
 
 
 
