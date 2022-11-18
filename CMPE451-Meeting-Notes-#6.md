@@ -52,7 +52,7 @@ Note Taker: Başak Önder
 
 
 ## Endpoints Planned for Second Milestone
-Some of the discussed endpoints have some changes, here is the table showing the updated endpoints and pages we add until the next milestone. **At the end of this week, we will have finished the first thirteen**. Some are already somewhat handled. 
+Some of the discussed endpoints have some changes, here is the table showing the updated endpoints and pages we add until the next milestone. **At the end of this week, we will have finished the first fourteen**. Some are already somewhat handled. 
 
 | Endpoint | Page | Type | Token | Functionality |
 | - | - | - | - | - |
@@ -66,7 +66,8 @@ Some of the discussed endpoints have some changes, here is the table showing the
 | event/online | Create online gallery event page | POST | Required | Create a online gallery as the user who generated the token |
 | artitem | - | DELETE | Required | Delete art item. Succesful if only if the token matches the user who owns the art item |
 | event | - | DELETE | Required | Delete physical event. Succesful if only if the token matches the user who created the event |
-| profile | Profile Page | GET | Not Required | Return public profile information of the user (bookmarks, art items, events, followed users, follows) |
+| profile| Profile Page | GET | Required | Return the whole information of the user corresponding to the token |
+| profile/{username} | Profile Page | GET | Not Required | Return public profile information of the user corresponding to the username |
 | settings | Settings Page | GET | Required | Get settings of the user. These will be displayed in the settings page of the user who is logged in. | 
 | settings | Settings Page | POST | Required | Update settings of the user who is logged in |
 | follow | Any page where we can click follow user | POST | Required | Follow a user |
