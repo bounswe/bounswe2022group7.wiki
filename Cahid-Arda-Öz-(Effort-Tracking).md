@@ -200,9 +200,29 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting for planning the group report in first milestone | 60 minutes | Meeting | - |
+| Taking notes during the group meeting and [uploading them to wiki](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%235). | 120 minutes | Documentation | - |
 
 </details>
 
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Adding Form Layout to Sign-up and Sign-in Pages | 120 minutes | Implementation | [#387](https://github.com/bounswe/bounswe2022group7/pull/387) |
+| Learning about storing images as Base64, testing it on frontend and reviewing it on backend and mobile. | 240 minutes | Research | [#389](https://github.com/bounswe/bounswe2022group7/issues/389) |
+
+</details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Create event and create art item implementation for frontend | 120 minutes | Implementation | [#401](https://github.com/bounswe/bounswe2022group7/issues/401) |
+| Adding a layout for content on the app, fixing endpoints of homepage and improved error page. | 120 minutes | Implementation | [#417](https://github.com/bounswe/bounswe2022group7/pull/417) |
+|  |  |  |  |
+</details>
 
 # Template
 
