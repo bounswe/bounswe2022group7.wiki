@@ -68,8 +68,8 @@ Some of the discussed endpoints have some changes, here is the table showing the
 | event | - | DELETE | Required | Delete physical event. Succesful if only if the token matches the user who created the event |
 | profile| Profile Page | GET | Required | Return the whole information of the user corresponding to the token |
 | profile/{username} | Profile Page | GET | Not Required | Return public profile information of the user corresponding to the username |
-| profile/settings | Settings Page | GET | Required | Get settings of the user. These will be displayed in the settings page of the user who is logged in. | 
-| profile/settings | Settings Page | POST | Required | Update settings of the user who is logged in |
+| settings | Settings Page | GET | Required | Get settings of the user. These will be displayed in the settings page of the user who is logged in. | 
+| settings | Settings Page | POST | Required | Update settings of the user who is logged in |
 | follow | Any page where we can click follow user | POST | Required | Follow a user |
 | annotation | ... | ... | Required | Refer to [these docs](http://docs.annotatorjs.org/en/latest/modules/storage.html#storage-api) for frontend text annotations. There will be more for image annotations in frontend. Mobile will possibly request more endpoints |
 | discussionForum | Discussion Forum | GET | Not Required | Get list of discussion posts on the platform |
