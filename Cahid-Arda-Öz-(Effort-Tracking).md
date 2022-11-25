@@ -224,6 +224,14 @@ Here you can find weekly effort reports of Cahid Arda Öz
 |  |  |  |  |
 </details>
 
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Completed integration of the new art item and new physical event pages with the endpoints | 300 minutes | Implementation | [#401](https://github.com/bounswe/bounswe2022group7/issues/401) |
+</details>
+
 # Template
 
 <details>
