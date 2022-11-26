@@ -229,7 +229,10 @@ Here you can find weekly effort reports of Cahid Arda Öz
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| Completed integration of the new art item and new physical event pages with the endpoints | 300 minutes | Implementation | [#401](https://github.com/bounswe/bounswe2022group7/issues/401) |
+| Completed integration of the new art item and new physical event pages with the endpoints | 420 minutes | Implementation | [#401](https://github.com/bounswe/bounswe2022group7/issues/401), [#459](https://github.com/bounswe/bounswe2022group7/pull/459) |
+| Integrated comment section with the endpoints | 120 minutes | Implementation | [#460](https://github.com/bounswe/bounswe2022group7/issues/460) |
+| Reported owner null bug in art item creation | 30 minutes | Reporting | [#457](https://github.com/bounswe/bounswe2022group7/issues/457) |
+| Reported duplicate comments bug | 30 minutes | Reporting | [#458](https://github.com/bounswe/bounswe2022group7/issues/458) |
 </details>
 
 # Template
