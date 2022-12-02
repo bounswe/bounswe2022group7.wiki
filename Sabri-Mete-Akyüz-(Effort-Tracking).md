@@ -46,6 +46,17 @@ Here you can find weekly effort reports of Sabri Mete Akyüz
 | Reviewing backend PR's of others and help them to fix the bugs | 120 minutes | Review |  |
 </details>
 
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Meeting for planning the group report in first milestone | 60 minutes | Meeting | - |
+| Attended weekly [group meeting](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%235). | 100 minutes | Meeting | - |
+| Attended backend [group meeting](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%234). | 30 minutes | Meeting | - |
+
+</details>
+
 # Template
 
 <details>
