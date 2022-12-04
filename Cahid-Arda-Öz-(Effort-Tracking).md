@@ -229,12 +229,15 @@ Here you can find weekly effort reports of Cahid Arda Öz
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| Completed integration of the new art item and new physical event pages with the endpoints | 420 minutes | Implementation | [#401](https://github.com/bounswe/bounswe2022group7/issues/401), [#459](https://github.com/bounswe/bounswe2022group7/pull/459) |
-| Integrated comment section with the endpoints | 240 minutes | Implementation | [#460](https://github.com/bounswe/bounswe2022group7/issues/460) |
-| Reported owner null bug in art item creation | 30 minutes | Reporting | [#457](https://github.com/bounswe/bounswe2022group7/issues/457) |
-| Reported duplicate comments bug | 30 minutes | Reporting | [#458](https://github.com/bounswe/bounswe2022group7/issues/458) |
-| Reported discussion page GET token requirement bug | 15 minutes | Reporting | [#469](https://github.com/bounswe/bounswe2022group7/issues/469) |
-| Reported bugs in comment list fields of event and discussion page endpoints | 15 minutes | Reporting | [#470](https://github.com/bounswe/bounswe2022group7/issues/470) |
+| Completed integration of the new art item and new physical event pages with the endpoints | 420 minutes | Implementation | [#401](https://github.com/bounswe/bounswe2022group7/issues/401), [PR #459](https://github.com/bounswe/bounswe2022group7/pull/459) |
+| Integrated comment section with the endpoints | 240 minutes | Implementation | [#460](https://github.com/bounswe/bounswe2022group7/issues/460), [PR #476](https://github.com/bounswe/bounswe2022group7/pull/476) |
+| Reported owner null bug in art item creation | 30 minutes | Bug Reporting | [#457](https://github.com/bounswe/bounswe2022group7/issues/457) |
+| Reported duplicate comments bug | 30 minutes | Bug Reporting | [#458](https://github.com/bounswe/bounswe2022group7/issues/458) |
+| Reported discussion page GET token requirement bug | 15 minutes | Bug Reporting | [#469](https://github.com/bounswe/bounswe2022group7/issues/469) |
+| Reported bugs in comment list fields of event and discussion page endpoints | 15 minutes |  Bug Reporting | [#470](https://github.com/bounswe/bounswe2022group7/issues/470) |
+| Removed poster id field from the discussion post in the backend | 45 minutes |  Bug Reporting | [PR #474](https://github.com/bounswe/bounswe2022group7/pull/474) |
+| Merged updates in develop branch into master for deployment | 15 minutes | - | [PR #478](https://github.com/bounswe/bounswe2022group7/pull/478) |
+| Added color theme to the app. Styled event, art item and discussion pages. Styled comment section component. Added start&end time selection to create physical event page | 300 minutes | Implementation | [#490](https://github.com/bounswe/bounswe2022group7/issues/490), [PR #491](https://github.com/bounswe/bounswe2022group7/pull/491) |
 
 </details>
 
