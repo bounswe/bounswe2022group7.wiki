@@ -50,3 +50,54 @@ Here you can find weekly effort reports of Başak Önder
 | Revision of the Class Diagram Update | 30 minutes | Revision | [#296](https://github.com/bounswe/bounswe2022group7/issues/296) |
 |Research with backend teammates of errors related with creating database tables and how to implement inheritance relation and its corresponding Sql results as we want. | 240 minutes | Research | |
 </details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Meeting for planning the group report in first milestone | 60 minutes | Meeting | - |
+| Attended weekly [group meeting](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%235). | 100 minutes | Meeting | - |
+| Attended backend [group meeting](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%234). | 30 minutes | Meeting | - |
+| Edited the endpoints to return HTTP Error and Success responses with corressponding messages | 45 minutes | Implementation | [#376](https://github.com/bounswe/bounswe2022group7/issues/376) |
+| Changed the age field of user to dateOfBirth because of the Customer Feedback during Milestone 1 | 15 minutes | Implementation | [#377](https://github.com/bounswe/bounswe2022group7/issues/377) |
+| Started to implementing the necessary classes for Milestone 2 | 120 minutes | Implementation | [#382](https://github.com/bounswe/bounswe2022group7/issues/382) |
+| Review of Swagger PR | 30 minutes | Review |[PR#404](https://github.com/bounswe/bounswe2022group7/pull/404) |
+
+</details>
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Continued to implementing the necessary classes for Milestone 2 | 120 minutes | Implementation | [#382](https://github.com/bounswe/bounswe2022group7/issues/382) |
+| Researched about Json Indicators and edited the Json Responses to remove duplicate fields and deprecate user credentials | 150 minutes | Implementation & Research & Debugging | [#388](https://github.com/bounswe/bounswe2022group7/issues/388) |
+| Research about image storing as Base64 string,  | 60 minutes | Research | [#389](https://github.com/bounswe/bounswe2022group7/issues/389) |
+| Creating a new image class and implementing POST/GET/DELETE endpoints for images | 90 minutes | Implementation | [#389](https://github.com/bounswe/bounswe2022group7/issues/389) |
+| Review of two PR's of backend team | 60 minutes | Review | |
+
+</details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Implementation of CREATE/DELETE endpoints for art item/physical exhibition/online gallery. | 120 minutes | Implementation | [#394](https://github.com/bounswe/bounswe2022group7/issues/394) |
+| Implementation of GET/POST endpoints for discussion posts and comments. | 150 minutes | Implementation | [#438](https://github.com/bounswe/bounswe2022group7/issues/438) |
+| Review of two PR's of backend team | 40 minutes | Review | |
+
+</details>
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Edited the POST image endpoint, remove base64 string from here to reduce response time | 20 minutes | Implementation | [#453](https://github.com/bounswe/bounswe2022group7/issues/453) |
+| Fix Namings for Endpoint About Discussion "Forum" to "Page" | 20 minutes | Implementation | [#454](https://github.com/bounswe/bounswe2022group7/issues/454) |
+| Debugged the error of creation of several comments at once | 45 minutes | Debugging | [#458](https://github.com/bounswe/bounswe2022group7/issues/458) |
+| Debugged the error of backend building on CI and rebased the PR of @CahidArda to not to take up time of from frontend building. | 30 minutes | Debugging | [#458](https://github.com/bounswe/bounswe2022group7/issues/458) |
+| Review of multiple PR's of backend team | 120 minutes | Review | |
+</details>
