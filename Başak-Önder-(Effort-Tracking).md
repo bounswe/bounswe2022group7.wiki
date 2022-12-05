@@ -58,7 +58,7 @@ Here you can find weekly effort reports of Başak Önder
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Meeting for planning the group report in first milestone | 60 minutes | Meeting | - |
 | Attended weekly [group meeting](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%235). | 100 minutes | Meeting | - |
-| Attended backend [group meeting](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%234). | 30 minutes | Meeting | - |
+| Attended backend group meeting and took the [meeting notes](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%234). | 30 minutes | Meeting | - |
 | Edited the endpoints to return HTTP Error and Success responses with corressponding messages | 45 minutes | Implementation | [#376](https://github.com/bounswe/bounswe2022group7/issues/376) |
 | Changed the age field of user to dateOfBirth because of the Customer Feedback during Milestone 1 | 15 minutes | Implementation | [#377](https://github.com/bounswe/bounswe2022group7/issues/377) |
 | Started to implementing the necessary classes for Milestone 2 | 120 minutes | Implementation | [#382](https://github.com/bounswe/bounswe2022group7/issues/382) |
@@ -74,7 +74,7 @@ Here you can find weekly effort reports of Başak Önder
 | Attended weekly [group meeting](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%236). | 100 minutes | Meeting | - |
 | Continued to implementing the necessary classes for Milestone 2 | 120 minutes | Implementation | [#382](https://github.com/bounswe/bounswe2022group7/issues/382) |
 | Researched about Json Indicators and edited the Json Responses to remove duplicate fields and deprecate user credentials | 150 minutes | Implementation & Research & Debugging | [#388](https://github.com/bounswe/bounswe2022group7/issues/388) |
-| Research about image storing as Base64 string,  | 60 minutes | Research | [#389](https://github.com/bounswe/bounswe2022group7/issues/389) |
+| Research about image storing as Base64 string  | 60 minutes | Research | [#389](https://github.com/bounswe/bounswe2022group7/issues/389) |
 | Creating a new image class and implementing POST/GET/DELETE endpoints for images | 90 minutes | Implementation | [#389](https://github.com/bounswe/bounswe2022group7/issues/389) |
 | Review of two PR's of backend team | 60 minutes | Review | |
 
