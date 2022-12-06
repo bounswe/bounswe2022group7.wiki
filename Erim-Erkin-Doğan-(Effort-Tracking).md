@@ -223,3 +223,35 @@ PR and code reviews | 4 hours | Review | PRs: [#179](https://github.com/bounswe/
 | Deploying the last version of backend and frontend to AWS, setting up reverse proxy and connection between applications | 300 minutes | Infrastructure | [#282](https://github.com/bounswe/bounswe2022group7/issues/282), [Relevant Comment](https://github.com/bounswe/bounswe2022group7/issues/282#issuecomment-1297217372), [PR #354](https://github.com/bounswe/bounswe2022group7/pull/354), [PR #355](https://github.com/bounswe/bounswe2022group7/pull/355)
 
 </details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| Task | Duration | Type of Work | Issues |
+| -- | -- | -- | -- |
+| Planning meeting for group review report | 60 minutes | Meeting | - |
+| Filling the group review report | 80 minutes | Documentation | - |
+
+</details>
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| Task | Duration | Type of Work | Issues |
+| -- | -- | -- | -- |
+| Setting up swagger for API documentation | 180 minutes | Configuration | [#399](https://github.com/bounswe/bounswe2022group7/issues/399), [PR #404](https://github.com/bounswe/bounswe2022group7/pull/404) |
+| Creating CI workflow for Android application | 120 minutes | Infastructure Setup | [#408](https://github.com/bounswe/bounswe2022group7/issues/408) PRs: [#411](https://github.com/bounswe/bounswe2022group7/pull/411), [#412](https://github.com/bounswe/bounswe2022group7/pull/412) |
+
+</details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| Task | Duration | Type of Work | Issues |
+| -- | -- | -- | -- |
+| Revised the sign-up experience | 400 minutes | Implementation | [#418](https://github.com/bounswe/bounswe2022group7/issues/399), [PR #452](https://github.com/bounswe/bounswe2022group7/pull/452) |
+| Fixing FormLayout's lower resolution behaviour | 150 minutes | Implementation, Hotfix | [#422](https://github.com/bounswe/bounswe2022group7/issues/422), [PR #429](https://github.com/bounswe/bounswe2022group7/pull/429) |
+| Fixing Android CI's behavior | 30 minutes | Hotfix, Configuration | [#425](https://github.com/bounswe/bounswe2022group7/issues/425), [PR #426](https://github.com/bounswe/bounswe2022group7/pull/426) |
+ | Reviewing Pull Requests | 40 minutes| Review | [#417](https://github.com/bounswe/bounswe2022group7/pull/417), [#421](https://github.com/bounswe/bounswe2022group7/pull/421) | 
+
+</details>
