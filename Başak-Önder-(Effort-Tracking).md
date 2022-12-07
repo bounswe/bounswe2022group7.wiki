@@ -76,7 +76,7 @@ Here you can find weekly effort reports of Başak Önder
 | Researched about Json Indicators and edited the Json Responses to remove duplicate fields and deprecate user credentials | 150 minutes | Implementation & Research & Debugging | [#388](https://github.com/bounswe/bounswe2022group7/issues/388) |
 | Research about image storing as Base64 string  | 60 minutes | Research | [#389](https://github.com/bounswe/bounswe2022group7/issues/389) |
 | Creating a new image class and implementing POST/GET/DELETE endpoints for images | 90 minutes | Implementation | [#389](https://github.com/bounswe/bounswe2022group7/issues/389) |
-| Review of two PR's of backend team | 60 minutes | Review | |
+| Review of multiple PR's of backend team | 60 minutes | Review | |
 
 </details>
 
@@ -88,7 +88,7 @@ Here you can find weekly effort reports of Başak Önder
 | Attended weekly [group meeting](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%237). | 60 minutes | Meeting | - |
 | Implementation of CREATE/DELETE endpoints for art item/physical exhibition/online gallery. | 120 minutes | Implementation | [#394](https://github.com/bounswe/bounswe2022group7/issues/394) |
 | Implementation of GET/POST endpoints for discussion posts and comments. | 150 minutes | Implementation | [#438](https://github.com/bounswe/bounswe2022group7/issues/438) |
-| Review of two PR's of backend team | 40 minutes | Review | |
+| Review of multiple PR's of backend team | 40 minutes | Review | |
 
 </details>
 
