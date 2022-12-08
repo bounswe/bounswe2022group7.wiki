@@ -144,14 +144,9 @@
 * 1.1.12.2: Registered users and artists shall be notified about activities done by followed users.
 
 ### 1.1.13 Annotations
-* 1.1.13.1: Registered users shall be able to annotate text segments with corresponding links.
-    * 1.1.13.1.2: Registered users shall be able to annotate text segments in replies in comments.
-    * 1.1.13.1.3: Artists shall be able to annotate text segments in their own exhibition descriptions and online gallery descriptions.
-    * 1.1.13.1.4: Artists shall be able to annotate text segments in their own art item descriptions.
-* 1.1.13.2: Registered users shall be able to annotate various content by adding custom labels.
-    * 1.1.13.2.1: Registered users shall be able to label discussion comments.
-    * 1.1.13.2.2: Artists shall be able to label their own exhibition and online galleries.
-    * 1.1.13.2.3: Artists shall be able to label their own art items.
+
+* 1.1.13.1: Users shall be able to annotate text content on the platform.
+* 1.1.13.2: Users shall be able to annotate images on the platform.
 * 1.1.13.3: Registered users shall be able to bookmark discussion comments, art items, exhibitions and online galleries.
 
 ### 1.1.14 Search and Filter
