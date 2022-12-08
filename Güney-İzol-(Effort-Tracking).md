@@ -171,3 +171,39 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 | Fetch data for home page and display them | 10 hours | Development |
 
 </details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Annotation Research | 10 hours | Research |
+
+</details>
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Annotation web service implementation | 12 hours | Development |
+
+</details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Annotation web service implementation | 8 hours | Development |
+
+</details>
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Image annotation frontend implementation | 13 hours | Development |
+
+</details>
