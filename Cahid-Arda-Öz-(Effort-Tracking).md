@@ -238,6 +238,9 @@ Here you can find weekly effort reports of Cahid Arda Öz
 | Removed poster id field from the discussion post in the backend | 45 minutes |  Bug Reporting | [PR #474](https://github.com/bounswe/bounswe2022group7/pull/474) |
 | Merged updates in develop branch into master for deployment | 15 minutes | - | [PR #478](https://github.com/bounswe/bounswe2022group7/pull/478) |
 | Added color theme to the app. Styled event, art item and discussion pages. Styled comment section component. Added start&end time selection to create physical event page | 300 minutes | Implementation | [#490](https://github.com/bounswe/bounswe2022group7/issues/490), [PR #491](https://github.com/bounswe/bounswe2022group7/pull/491) |
+| CommentSection Component unit tests | 60 minutes | Implementation | [PR #521](https://github.com/bounswe/bounswe2022group7/pull/521) |
+| Mock Text Annotation for Frontend | 60 minutes | Implementation | [PR #522](https://github.com/bounswe/bounswe2022group7/pull/522) |
+| Tag for milestone 2 | 60 minutes | Documentation | [#526](https://github.com/bounswe/bounswe2022group7/issues/526) |
 
 </details>
 
