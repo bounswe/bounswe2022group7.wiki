@@ -59,7 +59,7 @@ Here you can find weekly effort reports of Enes Aydoğduoğlu
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-|  |  |  |  |
+| Milestone 1|  |  |  |
 
 </details>
 
@@ -68,7 +68,8 @@ Here you can find weekly effort reports of Enes Aydoğduoğlu
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-|  |  |  |  |
+|Weekly Team Meeting |100 minutes|Meeting |[Notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%235)|
+|Run project successfully after Milestone-1|180 Minutes|||
 
 </details>
 
@@ -77,7 +78,9 @@ Here you can find weekly effort reports of Enes Aydoğduoğlu
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-|  |  |  |  |
+| Weekly Team Meeting |100 minutes|Meeting |[Notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%236)|
+|Update Project Plan|90 Minutes|Documentation|[#402](https://github.com/bounswe/bounswe2022group7/issues/402)|
+|Implementing Profile Page|60 Minutes|Implementation|[#400](https://github.com/bounswe/bounswe2022group7/issues/400)|
 
 </details>
 
@@ -86,7 +89,9 @@ Here you can find weekly effort reports of Enes Aydoğduoğlu
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-|  |  |  |  |
+| Weekly Team Meeting |100 minutes|Meeting |[Notes](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%237)|
+|Update Project Plan|90 Minutes|Documentation|[#402](https://github.com/bounswe/bounswe2022group7/issues/402)|
+|Implementing Profile Page|60 Minutes|Implementation|[#400](https://github.com/bounswe/bounswe2022group7/issues/400)|
 
 </details>
 
@@ -95,7 +100,9 @@ Here you can find weekly effort reports of Enes Aydoğduoğlu
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-|  |  |  |  |
+| Weekly Team Meeting |100 minutes|Meeting ||
+|Update Project Plan|360 Minutes|Documentation|[#402](https://github.com/bounswe/bounswe2022group7/issues/402)|
+|Implementing Profile Page|400 Minutes|Implementation|[PR#513](https://github.com/bounswe/bounswe2022group7/pull/513),[PR#514](https://github.com/bounswe/bounswe2022group7/pull/514),[PR#516](https://github.com/bounswe/bounswe2022group7/pull/516),[#400](https://github.com/bounswe/bounswe2022group7/issues/400)|
 
 </details>
 
@@ -104,7 +111,8 @@ Here you can find weekly effort reports of Enes Aydoğduoğlu
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-|  |  |  |  |
+| Milestone 2 |  |  |  |
+|Preparing individual milestone-2 report|60 minutes|Documentation||
 
 </details>
 
