@@ -193,3 +193,34 @@ Here you can find weekly effort reports of Atilla Türkmen
 | Write my responsibilities for milestone group review | 60 minutes | Documentation | [373](https://github.com/bounswe/bounswe2022group7/issues/373) |
 
 </details>
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Research about base 64 image implementation | 60 minutes | Research | [389](https://github.com/bounswe/bounswe2022group7/issues/389) |
+| Implementing Create Art Item Page UI | 120 minutes | Implementation | [403](https://github.com/bounswe/bounswe2022group7/issues/403) |
+| Reviewed a test fix by Atakan | 15 minutes | Review | [407](https://github.com/bounswe/bounswe2022group7/pull/407) |
+
+</details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Implementing Geotagging in Create Event Page | 120 minutes | Implementation | [439](https://github.com/bounswe/bounswe2022group7/issues/439) |
+| Implementing Create Art Item Page Network Functionality | 60 minutes | Implementation | [484](https://github.com/bounswe/bounswe2022group7/issues/484) |
+
+</details>
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Error Fix when Backend Sends JPG Images | 45 minutes | Implementation | [493](https://github.com/bounswe/bounswe2022group7/issues/493) |
+| Implementing Text Annotation UI | 300 minutes | Implementation | [495](https://github.com/bounswe/bounswe2022group7/issues/495) |
+
+</details>
