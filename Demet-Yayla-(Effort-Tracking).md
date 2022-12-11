@@ -177,8 +177,8 @@ Here you can find weekly effort reports of "Name Surname"
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-|Attended weekly meeting on tuesday.|90 mins|meeting||
-|Attended [weekly meeting for backend team](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%232-20-10-2022)|1 hour|meeting||
+|Meeting for planning the group report in first milestone.|60 mins|meeting||
+|Attended weekly [group meeting](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%235).|100 mins|meeting||
 |I wrote endpoint that returns all the events and endpoint returning all art items for both generic and non-generic users.|3 hours|implementation|[#287](https://github.com/bounswe/bounswe2022group7/issues/287)|
 </details>
 
@@ -195,7 +195,51 @@ Here you can find weekly effort reports of "Name Surname"
 |Corrected runtime and compilation errors on backend with my teammates,especially hibernate related errors while creating database tables. Created event and art item example instances. Checked the execution via Postman. Created repository classes and missing entity classes along the way such that we didn't get compilation errors (but not implementing them)|8 hours|implementation|[303](https://github.com/bounswe/bounswe2022group7/pull/303)|
 |Research on inheritence using hibernate and spring.|1 hour|research|[#310](https://github.com/bounswe/bounswe2022group7/issues/310)|
 |Created EventInfo class.|10 mins|implementation|[303](https://github.com/bounswe/bounswe2022group7/pull/303)|
-|Wrote endpoint for getting single event given event's id.|3 hours|implementation|[#301](https://github.com/bounswe/bounswe2022group7/issues/301)|,
-|||||
+|Wrote endpoint for getting single event given event's id.|3 hours|implementation|[#301](https://github.com/bounswe/bounswe2022group7/issues/301)|
+|Writing Part 3 of Milestone Group Review |2 hours|documentation|[#370](https://github.com/bounswe/bounswe2022group7/issues/370)|
 </details>
 
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended weekly meeting on tuesday.|90 mins|meeting||
+|Attended [weekly meeting for backend team](https://github.com/bounswe/bounswe2022group7/wiki/BACKEND-Meeting-Notes-%233)|1 hour|meeting||
+|Create and Delete endpoints for event and art item classes|15 hours|implementation & research|[#394](https://github.com/bounswe/bounswe2022group7/issues/394)|
+</details>
+
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended weekly meeting on tuesday.|90 mins|meeting||
+|Author Field Missing For Comments in Comment List|3 hours|implementation|[#3420](https://github.com/bounswe/bounswe2022group7/issues/420)|
+|Viewing and Deleting the Settings Page|2 hours|implementation|[#437](https://github.com/bounswe/bounswe2022group7/issues/437)|
+|Following user endpoint|90 mins|implementation|[#447](https://github.com/bounswe/bounswe2022group7/issues/447)|
+</details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended weekly meeting on tuesday.|90 mins|meeting||
+|Research and try on integration testing|6 hours|implementation & research|[#358](https://github.com/bounswe/bounswe2022group7/issues/358)|
+|Bug fix: Owner field null in Create Art Item Endpoint|1 hour|implementation|[#457](https://github.com/bounswe/bounswe2022group7/issues/457)|
+|Convert from string to list|90 mins|implementation & research|[#450](https://github.com/bounswe/bounswe2022group7/issues/450)|
+|Discussion Post Upvote Downvote Transform as In Comment|90 mins|implementation|[#467](https://github.com/bounswe/bounswe2022group7/issues/467)|
+</details>
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended weekly meeting on tuesday.|90 mins|meeting||
+|Sample data formation for milestone.|3 hours|implementation|[#496](https://github.com/bounswe/bounswe2022group7/issues/496)|
+|Review the scenario for milestone 2.|20 mins|documentation|[#497](https://github.com/bounswe/bounswe2022group7/issues/497)|
+|Project Progress Documentation Related to Requirements for milestone 2 report|4 hours|documentation|[#515](https://github.com/bounswe/bounswe2022group7/issues/515)|
+</details>
