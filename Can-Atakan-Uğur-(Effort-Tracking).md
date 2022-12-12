@@ -448,3 +448,19 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 </details>
 
+
+<details>
+<summary><strong>Week 9</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+| Fill the individual contribution parts in the Milestone 2 Group Report | 1 hour | Documentation | [0b39dd](https://github.com/bounswe/bounswe2022group7/commit/0b39dd0904eb502faed28636b6e519cfb4297d19), [043844](https://github.com/bounswe/bounswe2022group7/commit/043844d34f9b03834f2f3c0e1ebf30fadb05c911) |
+| Fill the Mobile Annotations part in the Milestone 2 Group Report | 30 minutes | Documentation | [#512](https://github.com/bounswe/bounswe2022group7/issues/512)|
+
+**Total Time:** 
+
+**Summary:** 
+
+</details>
+
