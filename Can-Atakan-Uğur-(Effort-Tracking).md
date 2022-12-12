@@ -362,3 +362,25 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 **Summary:** An extraordinary week! I worked extremely hard in order for our team to be able to deliver the product before the Milestone and I believe my performance was exceptional. That being said, I think another reason for many team members being have to work that hard was that we were not on the same page with the back-end team until the very last days. We needed more precise endpoints with detailed documentation, and tests and hopefully with no bugs. We could not plan our implementation phase as detailed as we were supposed to, especially for the back-end team, and this was the result.
 
 </details>
+
+
+<details>
+<summary><strong>Week 5</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+| Mobile Team Meeting #4 | 45 minutes | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%234) <br>|
+| Prepare Mobile Team Meeting Notes #4 | 40 minutes | Documentation |[Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE--Meeting-Notes-%234) and [the issue](https://github.com/bounswe/bounswe2022group7/issues/409) |
+| Review Android CI workflow | 20 minutes | Implementation | [PR #412](https://github.com/bounswe/bounswe2022group7/pull/412)|
+| Review the Removal of Optional Fields in Signup Page | 20 minutes | Implementation |[#410](https://github.com/bounswe/bounswe2022group7/issues/410)|
+| Fix a bug in the Event Page widget test | 40 minutes | Implementation | [#405](https://github.com/bounswe/bounswe2022group7/issues/405)|
+| Start to work on Home Page updates related to Posts | 1 hour | Implementation | |
+
+
+**Total Time:** 3h 45m
+
+**Summary:** A relatively relaxed week after Milestone 1. Although we had a great customer presentation, we also had some significant feedback and started to implement them. I could not allocate as much time as I planned for this week but reviewed my team's work and started to work on my part.
+
+</details>
+
