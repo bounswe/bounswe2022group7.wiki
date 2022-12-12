@@ -395,7 +395,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 |Team Meeting #6 | 1 hour 40 minutes | Meeting | [Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%236)|
 | Mobile Team Meeting #5 | 20 minutes | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%235) <br>|
 | Complete post widgets in Homepage | 6 hours | Implementation | [#442](https://github.com/bounswe/bounswe2022group7/issues/442), [PR #444](https://github.com/bounswe/bounswe2022group7/pull/444)|
-| Start to work on fixes for Homepage endpoint and images | 3 hours | Implementation | [#445](https://github.com/bounswe/bounswe2022group7/issues/442), [PR #471](https://github.com/bounswe/bounswe2022group7/pull/471)|
+| Start to work on fixes for Homepage endpoint and images | 3 hours | Implementation | [#445](https://github.com/bounswe/bounswe2022group7/issues/445), [PR #471](https://github.com/bounswe/bounswe2022group7/pull/471)|
 | Review the Geotagging feature | 30 minutes | Implementation | [#439](https://github.com/bounswe/bounswe2022group7/issues/439), [PR #443](https://github.com/bounswe/bounswe2022group7/pull/443)|
 
 **Total Time:** 11h 30m
@@ -412,7 +412,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
 |Team Meeting #7 | 1 hour | Meeting | [Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%237)|
-| Complete the fixes for Homepage endpoint and images | 3.5 hours | Implementation | [#445](https://github.com/bounswe/bounswe2022group7/issues/442), [PR #471](https://github.com/bounswe/bounswe2022group7/pull/471) <br> <br> My pull request was not merged into the develop since the issue with the homepage was fixed in a different branch, in a different way. I contributed to the final functions that are used in the fixed Homepage. Additionally, participated in the discussions about the Homepage's situation and provided my team with code segments, referring to my commits in this branch. |
+| Complete the fixes for Homepage endpoint and images | 3.5 hours | Implementation | [#445](https://github.com/bounswe/bounswe2022group7/issues/445), [PR #471](https://github.com/bounswe/bounswe2022group7/pull/471) <br> <br> My pull request was not merged into the develop since the issue with the homepage was fixed in a different branch, in a different way. I contributed to the final functions that are used in the fixed Homepage. Additionally, participated in the discussions about the Homepage's situation and provided my team with code segments, referring to my commits in this branch. |
 | Contribute to fixing the image processing issue | 40 minutes | Implementation | [Commit](https://github.com/bounswe/bounswe2022group7/commit/8d79b5fd26ce676918dc16a84ff8772fea0afad9), [PR #494](https://github.com/bounswe/bounswe2022group7/pull/494)|
 | Review the Art Item model fix | 40 minutes | Implementation | [#484](https://github.com/bounswe/bounswe2022group7/issues/484), [PR #485](https://github.com/bounswe/bounswe2022group7/pull/485), [Approval with feedback](https://github.com/bounswe/bounswe2022group7/pull/485#pullrequestreview-1203465465) |
 | Review the updates in develop branch into master for deployment | 20 minutes | Implementation | [PR #478](https://github.com/bounswe/bounswe2022group7/pull/478) |
@@ -424,3 +424,27 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 **Summary:** This week, I managed to complete the tasks about Homepage. Although my pull request was not merged since we were not coordinated well and multiple people in the Mobile Team worked on a similar task, our team utilized my code. Additionally, I provided code segments and functions for the developments in other branches. After the fixes for the Homepage were done, I started to work on the new feature that I was assigned to integrate which is User Settings Page.
 
 </details>
+
+
+<details>
+<summary><strong>Week 8</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+|Team Meeting #8 | 1 hour | Meeting | Meeting notes are not available for this meeting as only the current situation in our development was reviewed. |
+|Complete User Profile Settings implementation | 8 hours | Implementation | [#481](https://github.com/bounswe/bounswe2022group7/issues/481), [PR #505](https://github.com/bounswe/bounswe2022group7/pull/505)|
+| Add widget tests for Settings Page | 2 hours | Testing | [#528](https://github.com/bounswe/bounswe2022group7/issues/528), [PR #529](https://github.com/bounswe/bounswe2022group7/pull/529)|
+| Implement the UI for Image Annotations | 6 hours | Implementation | [#507](https://github.com/bounswe/bounswe2022group7/issues/507), [PR #524](https://github.com/bounswe/bounswe2022group7/pull/524)|
+| Review the Comment feature | 2 hours | Implementation | [#486](https://github.com/bounswe/bounswe2022group7/issues/486), [PR #519](https://github.com/bounswe/bounswe2022group7/pull/519), [Requested changes](https://github.com/bounswe/bounswe2022group7/pull/519#pullrequestreview-1205223883), [Final approval](https://github.com/bounswe/bounswe2022group7/pull/519#pullrequestreview-1205555360)|
+| Review the Follow feature | 30 minutes | Implementation | [#435](https://github.com/bounswe/bounswe2022group7/issues/435), [PR #499](https://github.com/bounswe/bounswe2022group7/pull/499), [Approval with feedback](https://github.com/bounswe/bounswe2022group7/pull/499#pullrequestreview-1203698532) |
+| Review the updated Project Plan | 1 hour | Planning | [Tracking issue](https://github.com/bounswe/bounswe2022group7/issues/402) |
+| Prepare the scenario for the presentation and present the mobile part | 1.5 hours | Planning & Presentation | [Issue comment](https://github.com/bounswe/bounswe2022group7/issues/497#issuecomment-1336476540)| 
+
+
+**Total Time:** 21h
+
+**Summary:** Another busy week before the customer presentation! I was able to deliver most of my work and I tracked the development in the Mobile Team very closely by providing feedback, requesting changes and approving with additional remarks etc. Even though I could not complete implementing the UI for Annotations, I was able to show the most crucial parts in the customer presentation. We also had a successful customer presentation for Milestone 2 as well. 
+
+</details>
+
