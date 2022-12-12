@@ -403,3 +403,24 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 **Summary:** This week, I focused on my parts for finalizing our Homepage. I completed the implementation of the Post model, which is the parent of Event and ArtItem models in this newly formed inheritance relationship. I still need to complete some additional fixes such as correcting the way we handle images and updating the endpoint integrations for our team.
 
 </details>
+
+
+<details>
+<summary><strong>Week 7</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+|Team Meeting #7 | 1 hour | Meeting | [Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%237)|
+| Complete the fixes for Homepage endpoint and images | 3.5 hours | Implementation | [#445](https://github.com/bounswe/bounswe2022group7/issues/442), [PR #471](https://github.com/bounswe/bounswe2022group7/pull/471) <br> <br> My pull request was not merged into the develop since the issue with the homepage was fixed in a different branch, in a different way. I contributed to the final functions that are used in the fixed Homepage. Additionally, participated in the discussions about the Homepage's situation and provided my team with code segments, referring to my commits in this branch. |
+| Contribute to fixing the image processing issue | 40 minutes | Implementation | [Commit](https://github.com/bounswe/bounswe2022group7/commit/8d79b5fd26ce676918dc16a84ff8772fea0afad9), [PR #494](https://github.com/bounswe/bounswe2022group7/pull/494)|
+| Review the Art Item model fix | 40 minutes | Implementation | [#484](https://github.com/bounswe/bounswe2022group7/issues/484), [PR #485](https://github.com/bounswe/bounswe2022group7/pull/485), [Approval with feedback](https://github.com/bounswe/bounswe2022group7/pull/485#pullrequestreview-1203465465) |
+| Review the updates in develop branch into master for deployment | 20 minutes | Implementation | [PR #478](https://github.com/bounswe/bounswe2022group7/pull/478) |
+|Start implementing user profile settings | 2 hour | Implementation | [#481](https://github.com/bounswe/bounswe2022group7/issues/481), [PR #505](https://github.com/bounswe/bounswe2022group7/pull/505)|
+
+
+**Total Time:** 8h 10m
+
+**Summary:** This week, I managed to complete the tasks about Homepage. Although my pull request was not merged since we were not coordinated well and multiple people in the Mobile Team worked on a similar task, our team utilized my code. Additionally, I provided code segments and functions for the developments in other branches. After the fixes for the Homepage were done, I started to work on the new feature that I was assigned to integrate which is User Settings Page.
+
+</details>
