@@ -370,6 +370,7 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 
 | **Task** | **Duration** | **Type of Work** | **Remarks** |
 | -------- | ------------ | ---------------- | ---------------- |
+|Team Meeting #5 | 1 hour 40 minutes | Meeting | [Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%235)|
 | Mobile Team Meeting #4 | 45 minutes | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%234) <br>|
 | Prepare Mobile Team Meeting Notes #4 | 40 minutes | Documentation |[Meeting Notes](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE--Meeting-Notes-%234) and [the issue](https://github.com/bounswe/bounswe2022group7/issues/409) |
 | Review Android CI workflow | 20 minutes | Implementation | [PR #412](https://github.com/bounswe/bounswe2022group7/pull/412)|
@@ -378,9 +379,27 @@ Here you can find the weekly effort reports of Can Atakan Uğur.
 | Start to work on Home Page updates related to Posts | 1 hour | Implementation | |
 
 
-**Total Time:** 3h 45m
+**Total Time:** 5h 25m
 
 **Summary:** A relatively relaxed week after Milestone 1. Although we had a great customer presentation, we also had some significant feedback and started to implement them. I could not allocate as much time as I planned for this week but reviewed my team's work and started to work on my part.
 
 </details>
 
+
+<details>
+<summary><strong>Week 6</strong></summary>
+<br/>
+
+| **Task** | **Duration** | **Type of Work** | **Remarks** |
+| -------- | ------------ | ---------------- | ---------------- |
+|Team Meeting #6 | 1 hour 40 minutes | Meeting | [Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/CMPE451-Meeting-Notes-%236)|
+| Mobile Team Meeting #5 | 20 minutes | Meeting |[Meeting Information](https://github.com/bounswe/bounswe2022group7/wiki/MOBILE-Meeting-Notes-%235) <br>|
+| Complete post widgets in Homepage | 6 hours | Implementation | [#442](https://github.com/bounswe/bounswe2022group7/issues/442), [PR #444](https://github.com/bounswe/bounswe2022group7/pull/444)|
+| Start to work on fixes for Homepage endpoint and images | 3 hours | Implementation | [#445](https://github.com/bounswe/bounswe2022group7/issues/442), [PR #471](https://github.com/bounswe/bounswe2022group7/pull/471)|
+| Review the Geotagging feature | 30 minutes | Implementation | [#439](https://github.com/bounswe/bounswe2022group7/issues/439), [PR #443](https://github.com/bounswe/bounswe2022group7/pull/443)|
+
+**Total Time:** 11h 30m
+
+**Summary:** This week, I focused on my parts for finalizing our Homepage. I completed the implementation of the Post model, which is the parent of Event and ArtItem models in this newly formed inheritance relationship. I still need to complete some additional fixes such as correcting the way we handle images and updating the endpoint integrations for our team.
+
+</details>
