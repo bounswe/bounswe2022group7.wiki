@@ -243,3 +243,26 @@ Here you can find weekly effort reports of "Name Surname"
 |Review the scenario for milestone 2.|20 mins|documentation|[#497](https://github.com/bounswe/bounswe2022group7/issues/497)|
 |Project Progress Documentation Related to Requirements for milestone 2 report|4 hours|documentation|[#515](https://github.com/bounswe/bounswe2022group7/issues/515)|
 </details>
+
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Attended weekly meeting on tuesday.|90 mins|meeting||
+|Implement search|4 hours|implementation|[#547](https://github.com/bounswe/bounswe2022group7/issues/547)|
+|Research on how to implement search.|6 hours|documentation|[#547](https://github.com/bounswe/bounswe2022group7/issues/547)|
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Research on how to automatize indexing when running the application|5 hours|implementation|[#547](https://github.com/bounswe/bounswe2022group7/issues/547)|
+Attended weekly meeting on tuesday.|90 mins|meeting||
+|Seperate search endpoints for features.|1 hour|documentation|[#547](https://github.com/bounswe/bounswe2022group7/issues/547)|
+|Try to write unit tests (I failed and gave up)|2 hours|implementation|[branch](https://github.com/bounswe/bounswe2022group7/tree/dev/backend/tests)|
+</details>
+
