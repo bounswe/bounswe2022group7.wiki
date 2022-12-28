@@ -116,6 +116,41 @@ Here you can find weekly effort reports of Enes Aydoğduoğlu
 
 </details>
 
+<details>
+<summary><strong>Week 11</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Weekly Team Meeting |100 minutes|Meeting ||
+| Learning how to write test for FE | 60 minutes | Research ||
+
+</details>
+
+<details>
+<summary><strong>Week 12</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Weekly Team Meeting |100 minutes|Meeting ||
+| Frontend Team Meeting | 45 minutes  | Meeting ||
+| Adding User Level to Profile Page |  | Implementation | [#579](https://github.com/bounswe/bounswe2022group7/issues/579) |
+| Displaying bookmarked events, bookmarked art items and participating events for profile page |  | Implementation | [#606](https://github.com/bounswe/bounswe2022group7/issues/606) |
+| Preparing tests for profile page |  | Implementation,Testing | [#616](https://github.com/bounswe/bounswe2022group7/issues/616) |
+| Displaying following users on profile page | | Implementation | [#625](https://github.com/bounswe/bounswe2022group7/issues/625) |
+
+</details>
+
+<details>
+<summary><strong>Week 13</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Final Milestone |  |  |  |
+| Creating Final Milestone Report Document and Setting Titles  | 60 Minutes | Documentation |  |
+| Preparing individual Final milestone report | |Documentation||
+
+</details>
+
 ## Template
 
 <details>
