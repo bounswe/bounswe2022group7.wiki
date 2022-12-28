@@ -122,7 +122,7 @@ Here you can find weekly effort reports of Enes Aydoğduoğlu
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Weekly Team Meeting |100 minutes|Meeting ||
-| Learning how to write test for FE | 60 minutes | Research ||
+| Learning how to write test for FE | 90 minutes | Research ||
 
 </details>
 
@@ -133,10 +133,10 @@ Here you can find weekly effort reports of Enes Aydoğduoğlu
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Weekly Team Meeting |100 minutes|Meeting ||
 | Frontend Team Meeting | 45 minutes  | Meeting ||
-| Adding User Level to Profile Page |  | Implementation | [#579](https://github.com/bounswe/bounswe2022group7/issues/579) |
-| Displaying bookmarked events, bookmarked art items and participating events for profile page |  | Implementation | [#606](https://github.com/bounswe/bounswe2022group7/issues/606) |
-| Preparing tests for profile page |  | Implementation,Testing | [#616](https://github.com/bounswe/bounswe2022group7/issues/616) |
-| Displaying following users on profile page | | Implementation | [#625](https://github.com/bounswe/bounswe2022group7/issues/625) |
+| Adding User Level to Profile Page | 60 Minutes | Implementation | [#579](https://github.com/bounswe/bounswe2022group7/issues/579), [PR #598](https://github.com/bounswe/bounswe2022group7/pull/598) |
+| Displaying bookmarked events, bookmarked art items and participating events for profile page | 400 Minutes | Implementation | [#606](https://github.com/bounswe/bounswe2022group7/issues/606), [PR #601](https://github.com/bounswe/bounswe2022group7/pull/601) |
+| Preparing tests for profile page | 80 Minutes | Implementation,Testing | [#616](https://github.com/bounswe/bounswe2022group7/issues/616), [PR #614](https://github.com/bounswe/bounswe2022group7/pull/614) |
+| Displaying following users on profile page | 120 Minutes | Implementation | [#625](https://github.com/bounswe/bounswe2022group7/issues/625), [PR #624](https://github.com/bounswe/bounswe2022group7/pull/624) |
 
 </details>
 
