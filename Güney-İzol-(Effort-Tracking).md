@@ -207,3 +207,38 @@ We kept working on our diagrams. We also assigned responsibilities for the miles
 | Image annotation frontend implementation | 13 hours | Development |
 
 </details>
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Annotations improvements | 5 hours | Development |
+
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| Text annotations implementation| 8 hours | Development |
+
+</details>
+
+<details>
+<summary><strong>Week 11/strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Annotations improvements | 7 hours | Development |
+
+</details>
+
+<details>
+<summary><strong>Week 12</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** |
+| -------- | ------------ | ---------------- |
+| Image & text annotations integration with annotation API | 11 hours | Development |
+
+</details>
