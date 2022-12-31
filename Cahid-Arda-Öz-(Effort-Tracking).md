@@ -244,6 +244,19 @@ Here you can find weekly effort reports of Cahid Arda Öz
 
 </details>
 
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Updating the image & text annotation editor by removing the tag field | 60 minutes | Enhancement | [#580](https://github.com/bounswe/bounswe2022group7/issues/580), [PR #586](https://github.com/bounswe/bounswe2022group7/pull/586) |
+| Adding art item auction to the frontend | 180 minutes | Implementation | [#583](https://github.com/bounswe/bounswe2022group7/issues/583), [PR #585](https://github.com/bounswe/bounswe2022group7/pull/585) |
+| Adding downvote upvote to comments | 120 minutes | Implementation | [#588](https://github.com/bounswe/bounswe2022group7/issues/588), [PR #592](https://github.com/bounswe/bounswe2022group7/pull/592) |
+| Adding online events | 180 minutes | Implementation | [#595](https://github.com/bounswe/bounswe2022group7/issues/595), [PR #597](https://github.com/bounswe/bounswe2022group7/pull/597) |
+| Add delete, participate, like, upvote functionality to content pages | 120 minutes | Implementation | [#608](https://github.com/bounswe/bounswe2022group7/issues/608), [PR #609](https://github.com/bounswe/bounswe2022group7/pull/609) |
+
+</details>
+
 # Template
 
 <details>
