@@ -92,6 +92,44 @@ Here you can find weekly effort reports of Sabri Mete Akyüz
 
 </details>
 
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Sample Data Formation For Milestone 2 | 60 minutes | Research + Execution | https://github.com/bounswe/bounswe2022group7/issues/496 |
+| Implementing Unit Tests on Backend | 390 minutes | Research + Implementation | https://github.com/bounswe/bounswe2022group7/issues/531 |
+| Upvote/Downvote Comment Feature | 90 minutes | Implementation | https://github.com/bounswe/bounswe2022group7/issues/534 |
+| Upvote/Downvote Discussion Post Feature | 45 minutes | Implementation | https://github.com/bounswe/bounswe2022group7/issues/537 |
+
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Add Removing Vote Functionality | 60 minutes | Implementation | https://github.com/bounswe/bounswe2022group7/issues/548 |
+| Art Item Like Endpoint | 60 minutes | Implementation | https://github.com/bounswe/bounswe2022group7/issues/553 |
+| Event Participation Endpoint | 60 minutes | Implementation | https://github.com/bounswe/bounswe2022group7/issues/554 |
+| Report Functionality Endpoint | 60 minutes | Implementation | https://github.com/bounswe/bounswe2022group7/issues/555 |
+| Creating DTO for Registered User | 90 minutes | Implementation | https://github.com/bounswe/bounswe2022group7/issues/558 |
+| Collaborator Implementation | 90 minutes | Implementation | https://github.com/bounswe/bounswe2022group7/issues/573 |
+
+</details>
+
+<details>
+<summary><strong>Week 11</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Sample Data Formation For The Final Milestone | 30 minutes | Research + Execution | |
+| Note taking in Final Milestone | 20 minutes | Documentation | |
+| Data Formation For Final Deliverables | 90 minutes | Research + Execution | |
+| Team Meeting to Distribute Tasks For Final Deliverables  | 30 minutes | Meeting | |
+
+</details>
+
 # Template
 
 <details>
