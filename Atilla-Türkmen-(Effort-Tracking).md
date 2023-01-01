@@ -224,3 +224,51 @@ Here you can find weekly effort reports of Atilla Türkmen
 | Implementing Text Annotation UI | 300 minutes | Implementation | [495](https://github.com/bounswe/bounswe2022group7/issues/495) |
 
 </details>
+
+</details>
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Write Status of the Deliverables of Milestone 1 | 1 hour | Documentation | [451](https://github.com/bounswe/bounswe2022group7/issues/451) |
+| Write Personal Contributions to Milestone 2 | 30 minutes | Documentation | [Report](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/milestone_report.md) |
+
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Review Settings Page Test by Atakan | 30 minutes | Review | [PR](https://github.com/bounswe/bounswe2022group7/pull/529) |
+| Weekly lab meeting | 2 hours | Meeting | |
+
+</details>
+
+<details>
+<summary><strong>Week 11</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Review event participation by Alican | 30 minutes | Review | [PR](https://github.com/bounswe/bounswe2022group7/pull/565) |
+| Weekly lab meeting | 2 hours | Meeting | |
+| Review like art item by Alican | 30 minutes | Review | [PR](https://github.com/bounswe/bounswe2022group7/pull/567) |
+
+</details>
+
+<details>
+<summary><strong>Week 12</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Connect text annotations to the backend | 3 hours | Implementation | [576](https://github.com/bounswe/bounswe2022group7/issues/576) |
+| Implement Art Item Auction | 2 hours | Implementation | [599](https://github.com/bounswe/bounswe2022group7/issues/599) |
+| Review bookmark feature by Alican | 20 minutes | Review | [PR](https://github.com/bounswe/bounswe2022group7/pull/605) |
+| Review image annotation network by Atakan | 30 minutes | Review | [PR](https://github.com/bounswe/bounswe2022group7/pull/619) |
+| Add screenshots of mobile app to the final report | 30 minutes | Documentation | [Report](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_Final/milestone_report.md) |
+| Write system manual for mobile app | 20 minutes | Documentation | [Report](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_Final/milestone_report.md) |
+| Write personal contrbutions to the final report | 30 minutes | Documentation | [Report](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_Final/milestone_report.md) |
+
+</details>
