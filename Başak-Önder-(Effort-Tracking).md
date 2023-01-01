@@ -103,3 +103,38 @@ Here you can find weekly effort reports of Başak Önder
 | Debugged the error of backend building on CI and rebased the PR of @CahidArda to not to take up time of from frontend building. | 30 minutes | Debugging | [#458](https://github.com/bounswe/bounswe2022group7/issues/458) |
 | Review of multiple PR's of backend team | 120 minutes | Review | |
 </details>
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Sample Data Formation For Milestone 2 | 60 minutes | Research & Execution | [#496](https://github.com/bounswe/bounswe2022group7/issues/496) |
+| Implementing Unit Tests on Backend | 300 minutes | Research & Implementation | [#531](https://github.com/bounswe/bounswe2022group7/issues/531) |
+
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Implementation of Recommendation Algorithm | 90 minutes | Implementation | [#550](https://github.com/bounswe/bounswe2022group7/issues/550) |
+| Update User Level with Actions | 45 minutes | Implementation | [#552](https://github.com/bounswe/bounswe2022group7/issues/552) |
+| Auction and Bidding Endpoints | 60 minutes | Implementation | [#572](https://github.com/bounswe/bounswe2022group7/issues/572) |
+| Revision of 4 backend PR | 60 minutes | Implementation | [#PR549](https://github.com/bounswe/bounswe2022group7/pull/549), [#PR560](https://github.com/bounswe/bounswe2022group7/pull/560), [#PR571](https://github.com/bounswe/bounswe2022group7/pull/571), [#PR575](https://github.com/bounswe/bounswe2022group7/pull/575) |
+
+</details>
+
+<details>
+<summary><strong>Week 11</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Sample Data Formation For The Final Milestone | 45 minutes | Research & Execution | |
+| Team Meeting to Distribute Tasks For Final Deliverables  | 30 minutes | Meeting | |
+| Data Formation For Final Deliverables | 90 minutes | Research & Execution | |
+| Writing Executive Summary for Final Deliverables | 120 minutes | Documentation | |
+
+
+</details>
