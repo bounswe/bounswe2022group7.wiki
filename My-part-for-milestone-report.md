@@ -70,10 +70,10 @@
 
 |Work|Link|
 |--------|-------|
-|Implemented Search feature| (#547)[https://github.com/bounswe/bounswe2022group7/issues/547]|
-|Reviewed issues| ()|
-|Reviewed PRs||
-|Helped with user scenarios for milestone presentation||
+|Implemented Search feature| [#547](https://github.com/bounswe/bounswe2022group7/issues/547)|
+|Reviewed issues| [#554](https://github.com/bounswe/bounswe2022group7/issues/554), [#555](https://github.com/bounswe/bounswe2022group7/issues/555),[#558](https://github.com/bounswe/bounswe2022group7/issues/558)|
+|Reviewed PRs|[#556](https://github.com/bounswe/bounswe2022group7/pull/556),[#561](https://github.com/bounswe/bounswe2022group7/pull/561),[#540](https://github.com/bounswe/bounswe2022group7/pull/540)|
+|Helped with user scenarios for milestone presentation|[#607](https://github.com/bounswe/bounswe2022group7/issues/607)|
 |Sample data formation for the application.||
 |Wrote "Process According to Requirements" part for final report||
 |Reviewed "Executive summary" part for final report.||
@@ -381,3 +381,30 @@ Each member filled their own contributions and we submitted it before the decide
 ## Can Atakan Uğur
 
 ## Demet Yayla
+### Member:
+I am Demet Yayla and am a member of group 7. I am in backend team and the leader of the backend team. 
+### Responsibilities:
+I provide the database communication with user, acting in behalf of the application in a nutshell providing domain specific functionalities. I created repositories, entity classes, data transfer objects, endpoints, configurations. I worked on testing. I also helped mainly with the formation of sample data for milestones. 
+### Main Contribution:
+#### Code related issues:
+- I implemented the search feature: [issue #547]( https://github.com/bounswe/bounswe2022group7/issues/547)
+- I did modifications requested from frontend on backend code base: [issue #590]( https://github.com/bounswe/bounswe2022group7/issues/590)
+- I reviewed [issue #554]( https://github.com/bounswe/bounswe2022group7/issues/554) related to event participation endpoints
+- I reviewed [issue #555](https://github.com/bounswe/bounswe2022group7/issues/555) related to reporting functionality endpoints
+- I reviewed [issue #558](https://github.com/bounswe/bounswe2022group7/issues/558) for creating registered user DTO
+#### Management related issues:
+- I helped with preparing scenarios for milestone presentations: [issue #607]( https://github.com/bounswe/bounswe2022group7/issues/607)
+- I was one of the notetakers for the final milestone
+- I was one of the members preparing sample data for final milestone to populate the application during demo
+- I reviewed executive summary part for the final milestone report. 
+- I wrote the “Process According to Requirements” part for the final milestone report.
+- I created sample data for the application to satisfy 100 database inputs constraint for the final milestone deliverables.
+### Pull Requests:
+- Owner of [PR #559]( https://github.com/bounswe/bounswe2022group7/pull/559)
+- Reviewer of [PR #556]( https://github.com/bounswe/bounswe2022group7/pull/556)
+- Reviewer of [PR #561]( https://github.com/bounswe/bounswe2022group7/pull/561)
+- Reviewer of [PR #540](https://github.com/bounswe/bounswe2022group7/pull/540)
+### Unit tests:
+- I tried writing integration tests before a lot. I couldn’t manage to run them, they always gave error. Then with the initial examples done by my backend team mates for unit testing, I tried to implement one that was not running in happy path but the tests didn’t give the response I expected it to give. The commit can be found in the deleted branch with name: dev/backend/tests . I gave up writing unit tests after my failure on this. I did reviews on unit tests though, can be found on the review PRs and issues I mention here.
+### Additional Information:
+- For the last milestone I mostly worked on search. I implemented two different solutions, one I cut in half since I thought it would not  be efficient with our given limited resources and started seeking smarter ways. I researched what kinds of other approaches existed that weren’t necessarily complicated. I finally decided on using full text indexing on our MySql database. I spent also a lot of time trying to automatize auto-index queries when application run for the first time and creating a db afresh. I almost managed to implement it but CICD tests exploded and I had to revert them, just providing the necessary indexing queries to be run manually if we drop the database and need to recreate it afresh.
