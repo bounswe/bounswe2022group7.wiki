@@ -68,6 +68,16 @@
 
 ### Demet Yayla
 
+|Work|Link|
+|--------|-------|
+|Implemented Search feature| (#547)[https://github.com/bounswe/bounswe2022group7/issues/547]|
+|Reviewed issues| ()|
+|Reviewed PRs||
+|Helped with user scenarios for milestone presentation||
+|Sample data formation for the application.||
+|Wrote "Process According to Requirements" part for final report||
+|Reviewed "Executive summary" part for final report.||
+
 ## 1.3. Progress According to Requirements
 
 We have changed our requirements and project plan after milestone 1. Furthermore, all deliverables were submitted in time. 
