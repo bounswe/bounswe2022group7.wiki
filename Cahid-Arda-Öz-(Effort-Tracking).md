@@ -244,6 +244,15 @@ Here you can find weekly effort reports of Cahid Arda Öz
 
 </details>
 
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Searched and found [MySQL Functionality](https://dev.mysql.com/doc/refman/8.0/en/fulltext-natural-language.html) for semantic search. Informed my friend about my findings. | 60 minutes | Reseach | - |
+</details>
+
 <details>
 <summary><strong>Week 10</strong></summary>
 
