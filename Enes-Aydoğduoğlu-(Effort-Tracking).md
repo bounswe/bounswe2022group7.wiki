@@ -146,8 +146,14 @@ Here you can find weekly effort reports of Enes Aydoğduoğlu
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
 | Final Milestone |  |  |  |
-| Creating Final Milestone Report Document and Setting Titles  | 60 Minutes | Documentation |  |
-| Preparing individual Final milestone report | |Documentation||
+| Team Meeting for Milestone Final Report| 30 Minutes | Meeting | |
+| Creating Final Milestone Report Document and Setting Titles  | 60 Minutes | Documentation | [Commit](https://github.com/bounswe/bounswe2022group7/commit/379ff571006a20ab1072f6ac45039e5dcd1a6bc8)  |
+| Adding Software Requirements Specification Parts to Final Milestone Report | 10 Minutes | Documentation | [Report Section](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_Final/milestone_report.md#22-software-requirements-specification) |
+| Adding Software Design Documents Parts to Final Milestone Report | 10 Minutes | Documentation | [Report Section](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_Final/milestone_report.md#23-software-design-documents) |
+| Adding User Scenarios And Mockups Parts to Final Milestone Report | 10 Minutes | Documentation | [Report Section](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_Final/milestone_report.md#24-user-scenarios-and-mockups) |
+| Adding Project Plan Parts to Final Milestone Report | 10 Minutes | Documentation | [Report Section](https://github.com/bounswe/bounswe2022group7/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_Final/milestone_report.md#25-project-plan)|
+| Preparing individual Final milestone report | 90 Minutes | Documentation | |
+| Data Creation for Application| 120 Minutes |||
 
 </details>
 
