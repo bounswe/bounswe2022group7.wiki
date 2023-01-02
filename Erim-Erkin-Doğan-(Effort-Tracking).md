@@ -296,7 +296,7 @@ PR and code reviews | 4 hours | Review | PRs: [#179](https://github.com/bounswe/
 | Task | Duration | Type of Work | Issues |
 | -- | -- | -- | -- |
 | Meeting for distributing the tasks for final milestone report | 30 minutes | Meeting | - |
-| Creation of final milestone tag & release | 15 minutes | Presentation | [Tag](https://github.com/bounswe/bounswe2022group7/releases/tag/customer-presentation-3) |
+| Creation of final milestone tag & release | 15 minutes | Presentation | [Release 0.9.0](https://github.com/bounswe/bounswe2022group7/releases/tag/customer-presentation-3) |
 | Writing system manual for backend, annotation and frontend applications | 120 minutes | Documentation | [Commit](https://github.com/bounswe/bounswe2022group7/commit/0bc561582b9f38a594339e3421524bc4051fec30), [commit](https://github.com/bounswe/bounswe2022group7/commit/814e72ef353a53cd647cab6ab7901f6f692d5f49) |
 | Filling individual contributions part in final milestone report | 45 minutes | Documentation | [Commit](https://github.com/bounswe/bounswe2022group7/commit/a9ed6442fb99711be28f3de40b09fd62ff290186) |
 | Populating Database for final milestone deliverable | 30 minutes | Documentation | - |
