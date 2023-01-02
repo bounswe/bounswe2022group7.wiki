@@ -255,3 +255,51 @@ PR and code reviews | 4 hours | Review | PRs: [#179](https://github.com/bounswe/
  | Reviewing Pull Requests | 40 minutes| Review | [#417](https://github.com/bounswe/bounswe2022group7/pull/417), [#421](https://github.com/bounswe/bounswe2022group7/pull/421) | 
 
 </details>
+
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| Task | Duration | Type of Work | Issues |
+| -- | -- | -- | -- |
+| Updating the homepage with new endpoints and revising homepage's visual on frontend | 420 minutes | Implementation | [#487](https://github.com/bounswe/bounswe2022group7/issues/487), [PR #498](https://github.com/bounswe/bounswe2022group7/pull/498) |
+| Revising the navigation bar design on frontend | 360 minutes | Implementation | [#487](https://github.com/bounswe/bounswe2022group7/issues/487), [PR #503](https://github.com/bounswe/bounswe2022group7/pull/503) |
+| Setup annotation microservice deployment & dockerization & fix for production build | 300 minutes | Implementation & Infrastructure | [#517](https://github.com/bounswe/bounswe2022group7/issues/517), [PR #520](https://github.com/bounswe/bounswe2022group7/pull/520), [Deployment bug](https://github.com/bounswe/bounswe2022group7/issues/523), [Fix PR](https://github.com/bounswe/bounswe2022group7/pull/525) |
+
+</details>
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| Task | Duration | Type of Work | Issues |
+| -- | -- | -- | -- |
+| Creating tag for customer presentation 2 | 15 minutes | Deployment | [#526](https://github.com/bounswe/bounswe2022group7/issues/526), [Release 0.2.0-alpha](https://github.com/bounswe/bounswe2022group7/releases/tag/customer-presentation-2) |
+| Milestone 2 report preparation | 60 minutes | Documentation | [#512](https://github.com/bounswe/bounswe2022group7/issues/512) |
+
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| Task | Duration | Type of Work | Issues |
+| -- | -- | -- | -- |
+| Implementing Copyright Infringement reports to frontend | 200 minutes | Implementation | [#581](https://github.com/bounswe/bounswe2022group7/issues/581), [PR #612](https://github.com/bounswe/bounswe2022group7/pull/612) |  
+| Adding like, participate, bookmark and follow functionalities to frontend homepage | 400 minutes | Implementation | [#582](https://github.com/bounswe/bounswe2022group7/issues/582), [PR #600](https://github.com/bounswe/bounswe2022group7/pull/600) |
+| Implementing a distiction between recommended and general homepage feed on frontend | 60 minutes | Enhancement | [#613](https://github.com/bounswe/bounswe2022group7/issues/613), [PR #615](https://github.com/bounswe/bounswe2022group7/pull/615) |
+| Implementing Search | 350 minutes | Implementation | [#617](https://github.com/bounswe/bounswe2022group7/issues/617), [PR #628](https://github.com/bounswe/bounswe2022group7/pull/628), [Hotfix PR #634](https://github.com/bounswe/bounswe2022group7/pull/634)|
+
+</details>
+
+<details>
+<summary><strong>Week 11</strong></summary>
+
+| Task | Duration | Type of Work | Issues |
+| -- | -- | -- | -- |
+| Meeting for distributing the tasks for final milestone report | 30 minutes | Meeting | - |
+| Creation of final milestone tag & release | 15 minutes | Presentation | [Tag](https://github.com/bounswe/bounswe2022group7/releases/tag/customer-presentation-3) |
+| Writing system manual for backend, annotation and frontend applications | 120 minutes | Documentation | [Commit](https://github.com/bounswe/bounswe2022group7/commit/0bc561582b9f38a594339e3421524bc4051fec30), [commit](https://github.com/bounswe/bounswe2022group7/commit/814e72ef353a53cd647cab6ab7901f6f692d5f49) |
+| Filling individual contributions part in final milestone report | 45 minutes | Documentation | [Commit](https://github.com/bounswe/bounswe2022group7/commit/a9ed6442fb99711be28f3de40b09fd62ff290186) |
+| Populating Database for final milestone deliverable | 30 minutes | Documentation | - |
+
+
+</details>
