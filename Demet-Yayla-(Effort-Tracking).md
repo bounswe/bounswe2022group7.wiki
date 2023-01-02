@@ -266,3 +266,15 @@ Attended weekly meeting on tuesday.|90 mins|meeting||
 |Try to write unit tests (I failed and gave up)|2 hours|implementation|[branch](https://github.com/bounswe/bounswe2022group7/tree/dev/backend/tests)|
 </details>
 
+<details>
+<summary><strong>Week 11</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+|Meeting for distributing the tasks for final milestone report|30 mins|Meeting||
+Attended weekly meeting on tuesday.|90 mins|meeting||
+|Filling individual contributions part in final milestone report|2 hours|documentation||
+|Writing requirements revision part for Final Milestone Report|2 hours|documentation||
+|Reviewing executive summary for final milestone report|1 hours|documentation||
+|Preparing mock data to fill db to fulfill milestone requirement of "100 mock data"|90 mins|documentation||
+</details>
